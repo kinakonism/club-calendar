@@ -1,65 +1,65 @@
 {
- "updated": "2026-11-29T10:46+09:00",
+ "updated": "2026-11-30T11:21+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 17,
-   "checked": "2026-11-29T10:46+09:00"
+   "count": 16,
+   "checked": "2026-11-30T11:21+09:00"
   },
   "circus": {
    "ok": true,
    "count": 21,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "zero": {
    "ok": true,
    "count": 70,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 43,
-   "checked": "2026-11-29T10:46+09:00"
+   "count": 46,
+   "checked": "2026-11-30T11:21+09:00"
   },
   "vent": {
    "ok": true,
    "count": 23,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 21,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 119,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "unit": {
    "ok": true,
    "count": 93,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "www": {
    "ok": true,
-   "count": 189,
-   "checked": "2026-11-29T10:46+09:00"
+   "count": 190,
+   "checked": "2026-11-30T11:21+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 118,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "cman": {
    "ok": true,
    "count": 165,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-11-29T10:46+09:00"
+   "checked": "2026-11-30T11:21+09:00"
   }
  },
  "follow": {
@@ -501,26 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "womb:102526",
-   "venue": "womb",
-   "date": "2026-10-25",
-   "url": "https://www.womb.co.jp/ja/events/102526",
-   "title": "NESTAL",
-   "open": "23:00",
-   "genres": [
-    "K-POP"
-   ],
-   "lineup": [
-    "JUNK.PARK",
-    "CHIKA",
-    "MUTSUMI PAPA"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥2000 (1DRINK付/ 1DRINK INCLUDED)",
-   "price": "DOOR: ¥2000 (1DRINK付/ 1DRINK INCLUDED)",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
   {
    "id": "dommune:2026-102601",
    "venue": "dommune",
@@ -6639,7 +6619,8 @@
     "武井信一",
     "東京ポチ袋",
     "MES",
-    "長岡亮介",
+    "長岡亮介（ペトロールズ",
+    "東京事変）",
     "小西康陽（ex-PIZZICATO FIVE",
     "PIZZICATO ONE）"
    ],
@@ -7054,6 +7035,31 @@
    "first_seen": null
   },
   {
+   "id": "womb:120126",
+   "venue": "womb",
+   "date": "2026-12-01",
+   "url": "https://www.womb.co.jp/ja/events/120126",
+   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
+   "open": "23:00",
+   "genres": [
+    "Electro House",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [
+    "JUSTIN OWEN",
+    "WONDERBOI",
+    "Cody-K",
+    "S4KU",
+    "SABLEYE",
+    "MUNAGE"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "www:020088",
    "venue": "www",
    "date": "2026-12-01",
@@ -7343,6 +7349,21 @@
    "price": "DOOR: ¥2500 / ADVANCE TICKET: ¥2000",
    "venue_name": "WOMB",
    "first_seen": null
+  },
+  {
+   "id": "www:020282",
+   "venue": "www",
+   "date": "2026-12-03",
+   "url": "https://www-shibuya.jp/schedule/020282.php",
+   "title": "AKUGETSU — AKUGETSU JAPAN 1st ONE-MAN LIVE「六変化」",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "AKUGETSU"
+   ],
+   "text": "AKUGETSU — AKUGETSU JAPAN 1st ONE-MAN LIVE「六変化」\nAKUGETSU",
+   "venue_name": "WWW X",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "www:019996",
@@ -8258,6 +8279,32 @@
    "text": "and忘年会\nきゃない",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "womb:120826",
+   "venue": "womb",
+   "date": "2026-12-08",
+   "url": "https://www.womb.co.jp/ja/events/120826",
+   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
+   "open": "23:00",
+   "genres": [
+    "Electro House",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [
+    "JUSTIN OWEN",
+    "RYOTA",
+    "WONDERBOI",
+    "Cody-K",
+    "S4KU",
+    "SABLEYE",
+    "MUNAGE"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "www:020154",
@@ -9373,6 +9420,31 @@
    "first_seen": null
   },
   {
+   "id": "womb:121526",
+   "venue": "womb",
+   "date": "2026-12-15",
+   "url": "https://www.womb.co.jp/ja/events/121526",
+   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
+   "open": "23:00",
+   "genres": [
+    "Electro House",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [
+    "JUSTIN OWEN",
+    "WONDERBOI",
+    "Cody-K",
+    "S4KU",
+    "SABLEYE",
+    "MUNAGE"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "www:020239",
    "venue": "www",
    "date": "2026-12-15",
@@ -9907,7 +9979,7 @@
     "Mitsu the Beats *90s SET",
     "WATARAI,K-BOOGIE,NORIHITO,MEEK,KOZA,Allen"
    ],
-   "text": "RETURN TO THE 90's\n\"CLASSICS\"\n2026.12/19.SAT\nopen:23:00 @clubasia\nADV TICKET : ¥3,000(DRINK別)\n▶︎ Zaiko Ticket :\nDOOR : ¥3,500(DRINK別)\n————\n【MAIN FLOOR・90's HIPHOP】\nGUEST LIVE : GAGLE\nRELEASE LIVE:RIPE STATE\n-STRANGE EP-02- Release live\nGUEST DJ : Mitsu the Beats *90s SET\nDJ:WATARAI,K-BOOGIE,NORIHITO,MEEK,KOZA,Allen\nVJ:MKNYone + Phonemics\n【2F・90's R&B】\nDJ:ICE,DJ Yoshii aka DJ Y?,KENTA,HALOON,DDT-TROPICANA,Itsuki,Liill Rina,OTK\n【1F・SOUL,FUNK】\nFOOD:OutSide,マガリビ by KIDOTAMA\n————\n《ATTENTION》",
+   "text": "RETURN TO THE 90's\n\"CLASSICS\"\nsupported by Don Julio\n2026.12/19.SAT\nopen:23:00 @clubasia\nADV TICKET : ¥3,000(DRINK別)\n▶︎ Zaiko Ticket :\nDOOR : ¥3,500(DRINK別)\n————\n【MAIN FLOOR・90's HIPHOP】\nGUEST LIVE : GAGLE\nRELEASE LIVE:RIPE STATE\n-STRANGE EP-02- Release live\nGUEST DJ : Mitsu the Beats *90s SET\nDJ:WATARAI,K-BOOGIE,NORIHITO,MEEK,KOZA,Allen\nVJ:MKNYone + Phonemics\n【2F・90's R&B】\nDJ:ICE,DJ Yoshii aka DJ Y?,KENTA,HALOON,DDT-TROPICANA,Itsuki,Liill Rina,OTK\n【1F・SOUL,FUNK】\nFOOD:OutSide,マガリビ by KIDOTAMA\n————\n《ATTENTION》",
    "venue_name": "club asia",
    "first_seen": "2026-11-22"
   },
@@ -10133,12 +10205,13 @@
     "HATSUYUKI",
     "Hisappi",
     "POSTMAN",
+    "ch1y0",
     "TENRAN",
     "MeO",
     "SHIGEKI NISHIKAWA",
     "25 and more"
    ],
-   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ERR / Kazuma / Amélie and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 and more\nESSENCE",
+   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ERR / Kazuma / Amélie and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / ch1y0 / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 and more\nESSENCE",
    "price": "DOOR：¥5,500- / FASTPASS TICKET：¥4,500-（優先入場・入場料金含む） / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -10394,6 +10467,31 @@
    "text": "『Sync』 vol.7\nHzMe",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "womb:122226",
+   "venue": "womb",
+   "date": "2026-12-22",
+   "url": "https://www.womb.co.jp/ja/events/122226",
+   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
+   "open": "23:00",
+   "genres": [
+    "Electro House",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [
+    "RYOTA",
+    "JUSTIN OWEN",
+    "Cody-K",
+    "S4KU",
+    "SABLEYE",
+    "MUNAGE"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "www:019998",
@@ -15560,7 +15658,7 @@
     "Underworld",
     "Brutalismus3000"
    ],
-   "text": "Underworld × Brutalismus3000（東京）\nUnderworld / Brutalismus3000",
+   "text": "Underworld × Brutalismus3000（東京）\nUnderworld / Brutalismus3000\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
