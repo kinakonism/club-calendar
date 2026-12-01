@@ -1,65 +1,65 @@
 {
- "updated": "2026-11-30T11:21+09:00",
+ "updated": "2026-12-01T18:41+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 16,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 18,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 22,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "zero": {
    "ok": true,
-   "count": 70,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 51,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 46,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 47,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 23,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 27,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 21,
-   "checked": "2026-11-30T11:21+09:00"
+   "checked": "2026-12-01T18:41+09:00"
   },
   "liquid": {
    "ok": true,
-   "count": 119,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 91,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 93,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 61,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "www": {
    "ok": true,
-   "count": 190,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 135,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 118,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 78,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 165,
-   "checked": "2026-11-30T11:21+09:00"
+   "count": 134,
+   "checked": "2026-12-01T18:41+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-11-30T11:21+09:00"
+   "checked": "2026-12-01T18:41+09:00"
   }
  },
  "follow": {
@@ -501,24 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "dommune:2026-102601",
-   "venue": "dommune",
-   "date": "2026-10-26",
-   "url": "https://www.dommune.com/streamings/2026/102601/",
-   "title": "DOMMUNE × MES × PARCO Presents MES「レイ/RE-I」",
-   "open": "20:00",
-   "genres": [],
-   "lineup": [
-    "MES",
-    "カワムラユキ aka Venus",
-    "黒田零",
-    "IQ3"
-   ],
-   "text": "DOMMUNE × MES × PARCO Presents MES「レイ/RE-I」●TALK：MES ●Performance：カワムラユキ aka Venus、黒田零、IQ3",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
   {
    "id": "dommune:2026-102701",
    "venue": "dommune",
@@ -6914,6 +6896,21 @@
    "first_seen": null
   },
   {
+   "id": "asia:party-hard-tuesday1201",
+   "venue": "asia",
+   "date": "2026-12-01",
+   "url": "https://clubasia.jp/events/party-hard-tuesday1201",
+   "title": "PARTY HARD TUESDAY",
+   "open": "24:00",
+   "genres": [
+    "Reggae / Dancehall"
+   ],
+   "lineup": [],
+   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\n2026年・12月スタート！\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n-———\n2026.12/1.TUESDAY\n- Sound -\n◆ FYAH MENTAL\n@fyahmental_garam\n◆ WATO from STAR LIGHT\n@djwato_starlight_kdp010\n◆SK3 from POWER PLAYERZ\n@power_playerz\n@sk3.ppz\n◆ RACY BULLET\n@masamatixxx\n@kdp405\n@kenutyo\n@dominocat66\n@racy578\n@yoko_t_racy_bullet\n@sohbadly\n@pzee03\n@shin_to_badstoned\n@kaaana0318\n@kdp_info\n@goldyy_028\n-FOOD-\n◆ マリめし\n@marimeshi1017\nINFO : https://clubasia.jp/en/events/261201-pht\n-———\n《ATTENTION》\n#partyhardtuesday #RacyBullet #reggaedancehall",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "circus:aya-x-vmo-japan-tour-2026",
    "venue": "circus",
    "date": "2026-12-01",
@@ -6940,7 +6937,7 @@
    "lineup": [
     "EVANESCENCE"
    ],
-   "text": "EVANESCENCE（東京）\nEVANESCENCE\n発売中",
+   "text": "EVANESCENCE（東京）\nEVANESCENCE\n当日券あり",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -6985,9 +6982,25 @@
    "lineup": [
     "TWO DOOR CINEMA CLUB"
    ],
-   "text": "TWO DOOR CINEMA CLUB（愛知）\nTWO DOOR CINEMA CLUB\n発売中",
+   "text": "TWO DOOR CINEMA CLUB（愛知）\nTWO DOOR CINEMA CLUB\n当日券あり",
    "venue_name": "愛知（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "dommune:2026-120101",
+   "venue": "dommune",
+   "date": "2026-12-01",
+   "url": "https://www.dommune.com/streamings/2026/120101/",
+   "title": "deterra presents KEN VANDERMARK / PAAL NILSSEN-LOVE JAPAN 2026 with 齊藤聡 SAITO AKIRA",
+   "open": "20:00",
+   "genres": [],
+   "lineup": [
+    "KEN VANDERMARK",
+    "PAAL NILSSEN-LOVE"
+   ],
+   "text": "",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "liquid:firstfloor_20261201",
@@ -7122,7 +7135,7 @@
    "lineup": [
     "MICHAEL MONROE"
    ],
-   "text": "MICHAEL MONROE（東京）\nMICHAEL MONROE\n発売中",
+   "text": "MICHAEL MONROE（東京）\nMICHAEL MONROE\n当日券あり",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -7137,7 +7150,7 @@
    "lineup": [
     "TWO DOOR CINEMA CLUB"
    ],
-   "text": "TWO DOOR CINEMA CLUB（大阪）\nTWO DOOR CINEMA CLUB\n発売中",
+   "text": "TWO DOOR CINEMA CLUB（大阪）\nTWO DOOR CINEMA CLUB\n当日券あり",
    "venue_name": "大阪（Creativeman）",
    "first_seen": null
   },
@@ -7243,6 +7256,32 @@
    "text": "downy / The Novembers — 【開催延期】情けの首 with SYNCHRONICITY\ndowny / The Novembers",
    "venue_name": "WWW X",
    "first_seen": null
+  },
+  {
+   "id": "asia:clubasiathursday1203",
+   "venue": "asia",
+   "date": "2026-12-03",
+   "url": "https://clubasia.jp/events/clubasiathursday1203",
+   "title": "club asia THURSDAY",
+   "open": "23:00",
+   "genres": [
+    "House",
+    "Bass"
+   ],
+   "lineup": [
+    "YO.AN",
+    "PortaL",
+    "okadada",
+    "tomodachi100 ☁️",
+    "galaxychinchilla",
+    "mionn",
+    "moemiki",
+    "pìccolo",
+    "バイレファンキかけ子"
+   ],
+   "text": "2026.12.3_THU 23:00-\n『 𝗰𝗹𝘂𝗯 𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\n- VENUE：club asia｜📍2nd FLOOR\n- PRICE：OPEN-24:00 ¥1,000 / DOOR ¥2,000\n✷ LINEUP\nYO.AN @_yo.an_\nPortaL @tomo_portal\nokadada @okadada\n🔽LOUNGE FLOORと回遊可能🔽\n✷ LINEUP\n⚡️ tomodachi100 ☁️\ngalaxychinchilla\nmionn\nmoemiki\npìccolo\nバイレファンキかけ子",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "asia:club-asia-tomodachi100-thu",
@@ -7487,6 +7526,31 @@
    "text": "2026.12.04 fri『𝐁𝐈𝐆𝐏𝐎𝐑𝐊』\nCANNABIS 26th ANNIVERSARY PARTY\nSupported by\nIQOS / HABUSH / PINE & SONS / 月極\n@iqos_jp @habush.jp @pine_sons@tsukigime.space\n📍#clubasia ➤ 23:00\n────────\n❍ FEE\n・adv ¥4,000\n・door ¥4.500\n❍ TICKET｜check on profile link 🔗\nhttps://cultureofasia.zaiko.io/e/bigpork-cannabis26th\n────────\n❍ Lineup\nGOD @god_gangofdance\n???\nJUMADIBA @jumadiba_assaji\nBIM @bim_otg\nNeibiss @neibiss_ @hyun_is_1000 @ratiff\nCampanella @campanella_mdm\nziproom @ziproom.zig @shimon.zip @arich.zip\nYoshi T. @yoshitee_\nYank @yankwav\nKOPY @yukokure\nSIMAXOX @sima_x0x\nWASP @w__a__s__p @_sotayamashita_@yamadagen\nLicaxxx @licaxxx1\nSAMO @muusamo_\nKotsu @kotsu0830\nkengotaki @kengotaki_\nMoEPiKA @moe____pika\nCYBERHACKSYSTEM @prodbychs\nDJ DISK @omg_djdisk\nYujiiiwada @yujiiiwada\nKATOMAN (BeatCafe) @katomandlc\nGeorge Bolton @george.b81\necec @ecec_fc\nLui @lui_hirano\nhayatohattori @hayatohattori\nGIZMO @yuji_ug @age_shoukatai\nBIGBRO @bigbro_takeo\nMAGDRON (BlackWeirdos) @magdron\nUNIONJAXXX @kamata_takao @hiroshi_sato@shunsuke_isobe\nYYIOY (SHOOP) @yyioy\nkenchan @kenchantokyo\nKOBA @ryutaro_kobayashi\n❍ FOOD @pine_sons\n❍ VISUAL DESIGH @jc__viva",
    "venue_name": "club asia",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "circus:common-ground-w-tokyo-collectives",
+   "venue": "circus",
+   "date": "2026-12-04",
+   "url": "https://circus-tokyo.jp/event/common-ground-w-tokyo-collectives/",
+   "title": "Common Ground w/ Tokyo collectives",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "CARPAINTER + ANDREW + SEIMEI",
+    "PANICWORKS + YASHA + VOX",
+    "M.I.O",
+    "LAMINE + AGENT T",
+    "CEZA + PS2",
+    "MILEZ",
+    "MUNÉO + RANNA",
+    "MATT LECLER",
+    "酒呑童子",
+    "DJ SUZE + BRAINFOG",
+    "SAKKAZZ"
+   ],
+   "text": "LINE UP：\nTREKKIE TRAX:\nCARPAINTER + ANDREW + SEIMEI\nKALI YUGA:\nPANICWORKS + YASHA + VOX\nNEKO MAFIA:\nM.I.O\nOBI-:\nLAMINE + AGENT T\n/BAILE:\nCEZA + PS2\nMILEZ\nMUNÉO + RANNA\nMATT LECLER\n酒呑童子\nDJ SUZE + BRAINFOG\nSAKKAZZ\nOPEN 23:00\nDOOR: ¥3,000",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "cman:12evanescence-2026-12-04-大阪",
@@ -7769,7 +7833,7 @@
     "VECSILLE",
     "YESS"
    ],
-   "text": "LINE UP：\nNOTION\nNOWAY*\nSAKO\nVECSILLE\nYESS\nOPEN 23:00\nADV: ¥4,000\nFinal release: ¥4,500\nTICKET: RA\nNOTION",
+   "text": "LINE UP：\nNOTION\nNOWAY*\nSAKO\nVECSILLE\nYESS\nOPEN 23:00\nADV: ¥4,000\nFinal release: ¥4,500\nTICKET: RA\nAdvance tickets are sold out.\nNOTION",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
   },
@@ -8536,7 +8600,7 @@
    "venue": "unit",
    "date": "2026-12-10",
    "url": "https://www.unit-tokyo.com/schedule/15395/",
-   "title": "Sophie Powers",
+   "title": "Sophie Powers【公演延期】",
    "open": "18:00",
    "genres": [],
    "lineup": [
@@ -8544,7 +8608,7 @@
     "MANON",
     "killwiz"
    ],
-   "text": "Sophie Powers\nSophie Powers / MANON / killwiz",
+   "text": "Sophie Powers【公演延期】\nSophie Powers / MANON / killwiz",
    "venue_name": "UNIT",
    "first_seen": null
   },
@@ -8828,6 +8892,37 @@
    "first_seen": null
   },
   {
+   "id": "asia:dlip_blaqlist",
+   "venue": "asia",
+   "date": "2026-12-12",
+   "url": "https://clubasia.jp/events/dlip_blaqlist",
+   "title": "D.L.i.P. presents...\" BLAQLIST -NAGMATIC「Deadly Sound Track vol.1」 BLAHRMY × BAKU「Respect For My G's」 W Release Party-\" Supported by mixwell",
+   "open": "23:00",
+   "genres": [
+    "Hip Hop",
+    "Live"
+   ],
+   "lineup": [
+    "BAKU",
+    "BEHARD",
+    "GQ",
+    "GOAT",
+    "NICCHOME",
+    "SHIMPEI",
+    "SHOKI",
+    "YAN",
+    "URUMA",
+    "BUNTA",
+    "R-MAN",
+    "LEX",
+    "KILLAH SHARK",
+    "RYU-SEI"
+   ],
+   "text": "■ SP LIVE\nBLAHRMY × BAKU\nNAGMATIC BEATS ONLY LIVE SESSION\n■ HOTTS ACT\nSUIKEN\nMAHBIE (Beat Live)\nMASS HOLE & BOMB WALKER\nHONGOU & YASS (Dance)\n■ BL LIVE\nDINARY DELTA FORCE\nFORTUNE D\n■ HOTTS DJs (A to Z)\nBAKU\nBEHARD\nGQ\nGOAT\nNICCHOME\nSHIMPEI\nSHOKI\nYAN\n■ BL DJs\nURUMA\nBUNTA\nR-MAN\nLEX\nKILLAH SHARK\nRYU-SEI",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "circus:ivy-lab-last-tour",
    "venue": "circus",
    "date": "2026-12-12",
@@ -8871,7 +8966,7 @@
    "lineup": [
     "MARiA"
    ],
-   "text": "MARiA（東京）\nMARiA",
+   "text": "MARiA（東京）\nMARiA\nSOLD OUT",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -9343,6 +9438,21 @@
    "text": "SIX60\nSIX60",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "www:020287",
+   "venue": "www",
+   "date": "2026-12-14",
+   "url": "https://www-shibuya.jp/schedule/020287.php",
+   "title": "AVAM — 「AVAM単独公演-PM11:59-vol.44 -クリスマスSP-」",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "AVAM"
+   ],
+   "text": "AVAM — 「AVAM単独公演-PM11:59-vol.44 -クリスマスSP-」\nAVAM",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "cman:a-perfect-circle-puscifer-2026-12-15-東京",
@@ -10064,6 +10174,21 @@
    "first_seen": null
   },
   {
+   "id": "cman:loudness-2025-2026-extra-2026-12-19-香川",
+   "venue": "cman",
+   "date": "2026-12-19",
+   "url": "https://www.creativeman.co.jp/event/loudness-2025-2026-extra/",
+   "title": "LOUDNESS（香川）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "LOUDNESS"
+   ],
+   "text": "LOUDNESS（香川）\nLOUDNESS",
+   "venue_name": "香川（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "liquid:20260729_ogreyouasshole",
    "venue": "liquid",
    "date": "2026-12-19",
@@ -10117,14 +10242,19 @@
    "title": "QUERICO x YOYAKU",
    "open": "23:00",
    "genres": [
-    "House"
+    "House",
+    "Disco"
    ],
    "lineup": [
     "GARRETT DAVID",
     "TOMOKI TAMURA",
-    "And more"
+    "LILY",
+    "EITA GODO",
+    "FELINE",
+    "RHADEWA",
+    "SHIMPEI WATANABE"
    ],
-   "text": "GARRETT DAVID\nTOMOKI TAMURA\nAnd more",
+   "text": "GARRETT DAVID\nTOMOKI TAMURA\nLILY\nEITA GODO\nFELINE\nRHADEWA\nSHIMPEI WATANABE",
    "price": "¥4500",
    "venue_name": "VENT",
    "first_seen": null
@@ -10246,6 +10376,21 @@
    "text": "BMSG TRAINEE（神奈川）\nBMSG TRAINEE",
    "venue_name": "神奈川（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "cman:loudness-2025-2026-extra-2026-12-20-広島",
+   "venue": "cman",
+   "date": "2026-12-20",
+   "url": "https://www.creativeman.co.jp/event/loudness-2025-2026-extra/",
+   "title": "LOUDNESS（広島）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "LOUDNESS"
+   ],
+   "text": "LOUDNESS（広島）\nLOUDNESS",
+   "venue_name": "広島（Creativeman）",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "cman:spotify-on-stage-tokyo-2026-2026-12-20-東京",
@@ -11180,6 +11325,35 @@
    "first_seen": null
   },
   {
+   "id": "womb:122726",
+   "venue": "womb",
+   "date": "2026-12-27",
+   "url": "https://www.womb.co.jp/ja/events/122726",
+   "title": "HOMIE “TOKYO DRUM&BASS”",
+   "open": "23:00",
+   "genres": [
+    "Drum & Bass",
+    "House",
+    "Disco"
+   ],
+   "lineup": [
+    "ASSIGN",
+    "KEiTA",
+    "VELOCITY",
+    "YOSHIMASA MATSUNAGA",
+    "SHIROKON",
+    "CARDZ",
+    "KAYINM",
+    "KIKONASHI KYOSO",
+    "KUTO",
+    "SOYA"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥3000 *UNDER 23 ¥2000\nADVANCE TICKET: ¥2500",
+   "price": "DOOR: ¥3000 *UNDER 23 ¥2000 / ADVANCE TICKET: ¥2500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "www:020103",
    "venue": "www",
    "date": "2026-12-27",
@@ -11382,6 +11556,21 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "cman:loudness-2025-2026-extra-2026-12-29-東京",
+   "venue": "cman",
+   "date": "2026-12-29",
+   "url": "https://www.creativeman.co.jp/event/loudness-2025-2026-extra/",
+   "title": "LOUDNESS（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "LOUDNESS"
+   ],
+   "text": "LOUDNESS（東京）\nLOUDNESS",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "liquid:tha-blue-herb_20261229",
    "venue": "liquid",
    "date": "2026-12-29",
@@ -11444,6 +11633,26 @@
    "text": "トイモイ祭2026\nFinally / unSea / CiON",
    "venue_name": "UNIT",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "vent:vent_20261229",
+   "venue": "vent",
+   "date": "2026-12-29",
+   "url": "http://vent-tokyo.net/schedule/vent_20261229/",
+   "title": "Rahaan",
+   "open": "23:00",
+   "genres": [
+    "House",
+    "Disco"
+   ],
+   "lineup": [
+    "Rahaan",
+    "And more"
+   ],
+   "text": "Rahaan\nAnd more",
+   "price": "¥4000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "womb:122926",
@@ -11768,6 +11977,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "vent:nye-countdown-4",
+   "venue": "vent",
+   "date": "2026-12-31",
+   "url": "http://vent-tokyo.net/schedule/nye-countdown-4/",
+   "title": "NYE COUNTDOWN",
+   "open": "22:00",
+   "genres": [
+    "Techno"
+   ],
+   "lineup": [
+    "Peter Van Hoesen",
+    "Dani Savant",
+    "RINALUCKY"
+   ],
+   "text": "Peter Van Hoesen\nDani Savant\nRINALUCKY",
+   "price": "¥5000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "womb:123126",
    "venue": "womb",
    "date": "2026-12-31",
@@ -11817,6 +12046,38 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "zero:new-years-eve-party-2026-1231",
+   "venue": "zero",
+   "date": "2026-12-31",
+   "url": "https://zerotokyo.jp/event/new-years-eve-party-2026-1231/",
+   "title": "ZEROTOKYO NEW YEAR’S EVE PARTY 2026-2027",
+   "open": "9PM",
+   "genres": [
+    "House",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [
+    "Denis Sulta",
+    "JOMMY",
+    "Kotsu",
+    "Yohji Igarashi",
+    "COUNTDOWN MC:MC CARDZ",
+    "ZEN-LA-ROCK",
+    "DaBook",
+    "ChibiChael",
+    "SHINTARO",
+    "HATSYUYUKI",
+    "NASA",
+    "BUMP",
+    "PURI"
+   ],
+   "text": "[B4 Z HALL]\nDenis Sulta / JOMMY / Kotsu / Yohji Igarashi\nCOUNTDOWN MC：MC CARDZ\nVJ：H2KGRAPHICS / Jür Nishizato\n[B2 R BAR]\n〈TOP40 / POPS / R&B〉\nZEN-LA-ROCK / DaBook / ChibiChael / SHINTARO / HATSYUYUKI / NASA / BUMP / PURI\n[B1 TERRACE]\n〈TECH HOUSE〉\nYUKI NAGAKAWA / maikoo / LINA OGATA / Hisappi / Ryuga Nomoto (Ginza member) / BA-CHI- / Krankent / ハリーしゃん / DADO&etomo\nZEROTOKYO NEW YEAR’S EVE PARTY 2026-2027\n現代のハウスシーンを牽引するスーパースターDenis Sultaが来日！\n国内からは、JOMMY、Kotsu、Yohji Igarashi等出演！",
+   "price": "DOOR：¥8,000- / FASTPASS TICKET：¥7,000-（優先入場・入場料金含む） / VIP PASS TICKET：¥15,000-（VIPレーンからの優先入場・入場料金含む） / AFTER 3:00：¥3,000- / 【VIP PASS TICKET特典】 / ・VIPレーンからの優先入場（一般入口とは異なるVIPレーンからスムーズに入場可能） / ・ウェルカムドリンク / and more / ※VIP PASS TICKETをお持ちの方は、入場規制があった場合もZ HALLへの再入場を保証いたします。 / ※VIP PASS TICKET は、VIP TABLEとは異なります。お席等はございません。 / 入場順 : FASTPASS → DOOR / ※VIP PASS TICKETの方は別途VIPレーンからご入場いただけます。 / 整列開始：8PM",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "cman:sienna-spiro_2027-2027-01-04-東京",
@@ -12154,6 +12415,26 @@
    "text": "なかねかな",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "vent:killian-7",
+   "venue": "vent",
+   "date": "2027-01-09",
+   "url": "http://vent-tokyo.net/schedule/killian-7/",
+   "title": "KILLIAN",
+   "open": "23:00",
+   "genres": [
+    "Trance",
+    "Techno"
+   ],
+   "lineup": [
+    "DJ TOOL",
+    "And more"
+   ],
+   "text": "DJ TOOL\nAnd more",
+   "price": "¥4000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "www:020217",
@@ -12649,6 +12930,22 @@
    "text": "Bonbero with Band：Kaito Nakada (Gt.) / Keity (Ba.) / So Kanno (Dr.) — Bonbero ONE-MAN LIVE \"HideAway\"\nBonbero with Band:Kaito Nakada (Gt.) / Keity (Ba.) / So Kanno (Dr.)",
    "venue_name": "WWW X",
    "first_seen": "2026-11-21"
+  },
+  {
+   "id": "www:020265",
+   "venue": "www",
+   "date": "2027-01-15",
+   "url": "https://www-shibuya.jp/schedule/020265.php",
+   "title": "Friday Night Plans / Ena — FRIDAY NIGHT PLANS",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "Friday Night Plans",
+    "Ena"
+   ],
+   "text": "Friday Night Plans / Ena — FRIDAY NIGHT PLANS\nFriday Night Plans / Ena",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zero:gold-disc-0115",
@@ -13910,6 +14207,25 @@
    "first_seen": null
   },
   {
+   "id": "vent:vent_20270205",
+   "venue": "vent",
+   "date": "2027-02-05",
+   "url": "http://vent-tokyo.net/schedule/vent_20270205/",
+   "title": "Felipe Gordon",
+   "open": "23:00",
+   "genres": [
+    "House"
+   ],
+   "lineup": [
+    "Felipe Gordon",
+    "And more"
+   ],
+   "text": "Felipe Gordon\nAnd more",
+   "price": "¥4000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "www:020248",
    "venue": "www",
    "date": "2027-02-05",
@@ -15093,6 +15409,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020276",
+   "venue": "www",
+   "date": "2027-02-25",
+   "url": "https://www-shibuya.jp/schedule/020276.php",
+   "title": "SleepInside — WWW presents SleepInside ONE-MAN SHOW \"Being in a Band\"",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "SleepInside"
+   ],
+   "text": "SleepInside — WWW presents SleepInside ONE-MAN SHOW \"Being in a Band\"\nSleepInside",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "www:020262",
    "venue": "www",
    "date": "2027-02-25",
@@ -15632,6 +15963,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:マリークラウン1stワンマンライブ「いつか、王冠",
+   "venue": "oeast",
+   "date": "2027-03-08",
+   "url": "https://shibuya-o.com/east/schedule/%e3%83%9e%e3%83%aa%e3%83%bc%e3%82%af%e3%83%a9%e3%82%a6%e3%83%b31st%e3%83%af%e3%83%b3%e3%83%9e%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%96%e3%80%8c%e3%81%84%e3%81%a4%e3%81%8b%e3%80%81%e7%8e%8b%e5%86%a0/",
+   "title": "「いつか、王冠が似合うまで。」",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "マリークラウン"
+   ],
+   "text": "マリークラウン",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "liquid:alstake_20270310",
    "venue": "liquid",
    "date": "2027-03-10",
@@ -16023,6 +16369,22 @@
    "text": "chilldspot — chilldspot 6th one man live tour\nchilldspot",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "www:020288",
+   "venue": "www",
+   "date": "2027-03-19",
+   "url": "https://www-shibuya.jp/schedule/020288.php",
+   "title": "DJ KRUSH × ILL-BOSSTINO — 『XO』TOUR",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "DJ KRUSH",
+    "ILL-BOSSTINO"
+   ],
+   "text": "DJ KRUSH × ILL-BOSSTINO — 『XO』TOUR\nDJ KRUSH / ILL-BOSSTINO",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "www:020176",
@@ -16984,6 +17346,263 @@
    "text": "odol\nodol",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "cman:so-so-oneman-live-2027-2027-05-01-東京",
+   "venue": "cman",
+   "date": "2027-05-01",
+   "url": "https://www.creativeman.co.jp/event/so-so-oneman-live-2027/",
+   "title": "SO-SO（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "SO-SO"
+   ],
+   "text": "SO-SO（東京）\nSO-SO",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cman:abemao-tasukigake-2027-05-01-東京",
+   "venue": "cman",
+   "date": "2027-05-01",
+   "url": "https://www.creativeman.co.jp/event/abemao-tasukigake/",
+   "title": "阿部真央（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "阿部真央"
+   ],
+   "text": "阿部真央（東京）\n阿部真央",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "unit:15630",
+   "venue": "unit",
+   "date": "2027-05-01",
+   "url": "https://www.unit-tokyo.com/schedule/15630/",
+   "title": "SHYな春ライブ2027",
+   "open": "14:45",
+   "genres": [],
+   "lineup": [
+    "SHY"
+   ],
+   "text": "SHYな春ライブ2027\nSHY",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020164",
+   "venue": "www",
+   "date": "2027-05-06",
+   "url": "https://www-shibuya.jp/schedule/020164.php",
+   "title": "Vivanz Eden — Vivanz Eden one-man Live Tour The Garden",
+   "open": "18:30",
+   "genres": [],
+   "lineup": [
+    "Vivanz Eden"
+   ],
+   "text": "Vivanz Eden — Vivanz Eden one-man Live Tour The Garden\nVivanz Eden",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020274",
+   "venue": "www",
+   "date": "2027-05-07",
+   "url": "https://www-shibuya.jp/schedule/020274.php",
+   "title": "ACID ANDROID — ACID ANDROID LIVE 2027 -Day 1-",
+   "open": "18:15",
+   "genres": [],
+   "lineup": [
+    "ACID ANDROID"
+   ],
+   "text": "ACID ANDROID — ACID ANDROID LIVE 2027 -Day 1-\nACID ANDROID",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020275",
+   "venue": "www",
+   "date": "2027-05-08",
+   "url": "https://www-shibuya.jp/schedule/020275.php",
+   "title": "ACID ANDROID — ACID ANDROID LIVE 2027 -Day 2-",
+   "open": "17:15",
+   "genres": [],
+   "lineup": [
+    "ACID ANDROID"
+   ],
+   "text": "ACID ANDROID — ACID ANDROID LIVE 2027 -Day 2-\nACID ANDROID",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020241",
+   "venue": "www",
+   "date": "2027-05-08",
+   "url": "https://www-shibuya.jp/schedule/020241.php",
+   "title": "VivaOla — VivaOla 3rd Album Release Live 2027",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "VivaOla"
+   ],
+   "text": "VivaOla — VivaOla 3rd Album Release Live 2027\nVivaOla",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020246",
+   "venue": "www",
+   "date": "2027-05-09",
+   "url": "https://www-shibuya.jp/schedule/020246.php",
+   "title": "HALLEY — HALLEY ONE-MAN LIVE Born with Love Asia Tour 2027",
+   "open": "17:15",
+   "genres": [],
+   "lineup": [
+    "HALLEY"
+   ],
+   "text": "HALLEY — HALLEY ONE-MAN LIVE Born with Love Asia Tour 2027\nHALLEY",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020277",
+   "venue": "www",
+   "date": "2027-05-15",
+   "url": "https://www-shibuya.jp/schedule/020277.php",
+   "title": "Anly — Anly “Loop Around the World” 〜Track 5 ／ CACTUS TOUR",
+   "open": "16:15",
+   "genres": [],
+   "lineup": [
+    "Anly"
+   ],
+   "text": "Anly — Anly “Loop Around the World” 〜Track 5 ／ CACTUS TOUR\nAnly",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cman:man-with-a-mission_2027-2027-05-17-茨城",
+   "venue": "cman",
+   "date": "2027-05-17",
+   "url": "https://www.creativeman.co.jp/event/man-with-a-mission_2027/",
+   "title": "MAN WITH A MISSION（茨城）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "MAN WITH A MISSION"
+   ],
+   "text": "MAN WITH A MISSION（茨城）\nMAN WITH A MISSION",
+   "venue_name": "茨城（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "oeast:maki-presents-「三色」2027",
+   "venue": "oeast",
+   "date": "2027-05-19",
+   "url": "https://shibuya-o.com/east/schedule/maki-presents-%e3%80%8c%e4%b8%89%e8%89%b2%e3%80%8d2027/",
+   "title": "Maki presents.「三色」2027",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "Maki"
+   ],
+   "text": "Maki presents.「三色」2027\nMaki",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cman:man-with-a-mission_2027-2027-05-20-栃木",
+   "venue": "cman",
+   "date": "2027-05-20",
+   "url": "https://www.creativeman.co.jp/event/man-with-a-mission_2027/",
+   "title": "MAN WITH A MISSION（栃木）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "MAN WITH A MISSION"
+   ],
+   "text": "MAN WITH A MISSION（栃木）\nMAN WITH A MISSION",
+   "venue_name": "栃木（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020193",
+   "venue": "www",
+   "date": "2027-05-21",
+   "url": "https://www-shibuya.jp/schedule/020193.php",
+   "title": "KALMA — KALMA ONEMAN TOUR 2027 『不易流行』",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "KALMA"
+   ],
+   "text": "KALMA — KALMA ONEMAN TOUR 2027 『不易流行』\nKALMA",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cman:man-with-a-mission_2027-2027-05-22-山梨",
+   "venue": "cman",
+   "date": "2027-05-22",
+   "url": "https://www.creativeman.co.jp/event/man-with-a-mission_2027/",
+   "title": "MAN WITH A MISSION（山梨）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "MAN WITH A MISSION"
+   ],
+   "text": "MAN WITH A MISSION（山梨）\nMAN WITH A MISSION",
+   "venue_name": "山梨（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "liquid:theroxgwo_20270523",
+   "venue": "liquid",
+   "date": "2027-05-23",
+   "url": "https://www.liquidroom.net/schedule/theroxgwo_20270523",
+   "title": "The R.O.X＆GWO — ONE-MAN LIVE「ロックス！夢をみせてくれ！」",
+   "open": "16:00",
+   "genres": [],
+   "lineup": [
+    "The R.O.X&GWO",
+    "The R.O.X&GWO",
+    "【O.A】The Folie Phantom"
+   ],
+   "text": "The R.O.X&GWO / The R.O.X&GWO / 【O.A】The Folie Phantom",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cman:eill-hall-tour-2027-2027-05-28-東京",
+   "venue": "cman",
+   "date": "2027-05-28",
+   "url": "https://www.creativeman.co.jp/event/eill-hall-tour-2027/",
+   "title": "eill（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "eill"
+   ],
+   "text": "eill（東京）\neill",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "liquid:freethrow_20270529",
+   "venue": "liquid",
+   "date": "2027-05-29",
+   "url": "https://www.liquidroom.net/schedule/freethrow_20270529",
+   "title": "FREE THROW 20th Anniversary FINAL",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "FREE THROW 20th Anniversary FINAL"
+   ],
+   "text": "FREE THROW 20th Anniversary FINAL\nFREE THROW 20th Anniversary FINAL",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-01"
   }
  ]
 }
