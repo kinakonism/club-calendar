@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-01T18:41+09:00",
+ "updated": "2026-12-03T01:32+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "circus": {
    "ok": true,
    "count": 22,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "zero": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "womb": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "vent": {
    "ok": true,
    "count": 27,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-12-01T18:41+09:00"
+   "count": 19,
+   "checked": "2026-12-03T01:32+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "unit": {
    "ok": true,
    "count": 61,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "www": {
    "ok": true,
-   "count": 135,
-   "checked": "2026-12-01T18:41+09:00"
+   "count": 137,
+   "checked": "2026-12-03T01:32+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 78,
-   "checked": "2026-12-01T18:41+09:00"
+   "count": 81,
+   "checked": "2026-12-03T01:32+09:00"
   },
   "cman": {
    "ok": true,
    "count": 134,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-01T18:41+09:00"
+   "checked": "2026-12-03T01:32+09:00"
   }
  },
  "follow": {
@@ -501,99 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "dommune:2026-102701",
-   "venue": "dommune",
-   "date": "2026-10-27",
-   "url": "https://www.dommune.com/streamings/2026/102701/",
-   "title": "TOKYO DECAY presents BLOODFLOWERS開催記念番組 ｢ゴス文化進化論」グローバル、そして日本視点",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "GENET",
-    "GILLY",
-    "カワグチトヨキ",
-    "後藤護",
-    "宇川直宏",
-    "ヤマダナオヒロ",
-    "SiSeN",
-    "DJ Novelí"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "womb:102726",
-   "venue": "womb",
-   "date": "2026-10-27",
-   "url": "https://www.womb.co.jp/ja/events/102726",
-   "title": "ASIA TECH 3RD ANNIVERSARY",
-   "open": "23:00",
-   "genres": [
-    "Electro House",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "JUSTIN OWEN",
-    "RYOTA",
-    "WONDERBOI",
-    "Cody-K",
-    "S4KU",
-    "SABLEYE",
-    "MUNAGE"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-102801",
-   "venue": "dommune",
-   "date": "2026-10-28",
-   "url": "https://www.dommune.com/streamings/2026/102801/",
-   "title": "evala SPECIAL＜第一部＞アルスエレクトロニカ2026 evala「Holy Echo : Clair de Lune」ドキュメント",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "evala",
-    "田中彩子",
-    "宇川直宏",
-    "妹尾理恵",
-    "戸村朝子",
-    "久保二朗 ほか",
-    "長島千尋"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "womb:102826",
-   "venue": "womb",
-   "date": "2026-10-28",
-   "url": "https://www.womb.co.jp/ja/events/102826",
-   "title": "WTW PRESENTS F2F",
-   "open": "23:00",
-   "genres": [
-    "House",
-    "Tech House"
-   ],
-   "lineup": [
-    "YAMARIKI",
-    "PUNK N MATRIX",
-    "ANZU",
-    "HiToMi",
-    "Kijta",
-    "Deep Benjamin"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
   {
    "id": "womb:102926",
    "venue": "womb",
@@ -5603,27 +5510,6 @@
    "first_seen": null
   },
   {
-   "id": "asia:club-asia-thursday-261126",
-   "venue": "asia",
-   "date": "2026-11-26",
-   "url": "https://clubasia.jp/events/club-asia-thursday-261126",
-   "title": "club asia THURSDAY",
-   "open": "23:00",
-   "genres": [
-    "Bass",
-    "Dance"
-   ],
-   "lineup": [
-    "Acrocanthosaurus",
-    "galaxychinchilla",
-    "MoEPiKA",
-    "ryuu"
-   ],
-   "text": "2026.11.26_THU 23:00\n『 𝗰𝗹𝘂𝗯𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\nVENUE：clubasia｜2nd FLOOR\nPRICE：-24:00 ¥1,000 / door ¥2,000\n✷ LINEUP (AtoZ)\nAcrocanthosaurus\ngalaxychinchilla\nMoEPiKA\nryuu",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
    "id": "asia:club-asia-thursday-1126",
    "venue": "asia",
    "date": "2026-11-26",
@@ -5648,6 +5534,19 @@
    "text": "2026.11.26_THU 23:00\n『 𝗰𝗹𝘂𝗯𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\nVENUE：clubasia｜📍1F LOUNGE\nPRICE：OPEN-24:00 ¥1,000 / DOOR ¥2,000\n✷ LINEUP\nMIUTE @miute__\nSPRINGLING @s0undsex\nsazy x Kanato @sazablizry @kanatowishingyou\nKotaroUchida @ktrucd\n🔽2F FLOORと回遊可能🔽\n<2nd FLOOR>\nAcrocanthosaurus @taiyoyoyoyoyo\ngalaxychinchilla @galaxychinchilla\nMoEPiKA @moe____pika\nryuu @rryyuu_0910\nMIUTE\nSPRINGLING\nsazy x Kanato\nKotaroUchida\n編集済み · 2週間前",
    "venue_name": "club asia",
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "asia:club-asia-thursday-261126",
+   "venue": "asia",
+   "date": "2026-11-26",
+   "url": "https://clubasia.jp/events/club-asia-thursday-261126",
+   "title": "club-asia-thursday-261126",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "club asia",
+   "first_seen": null
   },
   {
    "id": "circus:sbtrkt",
@@ -7110,6 +7009,42 @@
    "first_seen": null
   },
   {
+   "id": "asia:exodus-vol261",
+   "venue": "asia",
+   "date": "2026-12-02",
+   "url": "https://clubasia.jp/events/exodus-vol261",
+   "title": "\"EXODUS\" vol261",
+   "open": "23:00",
+   "genres": [
+    "Hip Hop",
+    "Band"
+   ],
+   "lineup": [
+    "ryuu",
+    "FUJI TRILL",
+    "DJ KOTARO",
+    "KUROMAKU",
+    "Leisu",
+    "KANT",
+    "HIGH-TONE",
+    "yak",
+    "Loku",
+    "BAN",
+    "Hirosson",
+    "KI",
+    "CUE KITAZAWA",
+    "BOOTH",
+    "LIVE TATTOO : 羅十羅",
+    "MUSIC",
+    "ROCK",
+    "PHONK",
+    "INFORMATION"
+   ],
+   "text": "\"EXODUS\" vol261\n2026.12.2 (WED) 23:00 -\n✸ GUEST\nryuu\n✸ EXODUS DJ's\nFUJI TRILL\nDJ KOTARO\nKUROMAKU\nLeisu\nKANT\nHIGH-TONE\nyak\nLoku\nBAN\nHirosson\nKI\nCUE KITAZAWA\n✸ BOOTH\nLIVE TATTOO : 羅十羅\n✸ MUSIC\nHIP HOP / TECHNO / ROCK / DRUM & BASS / PHONK\n✸ INFORMATION\nOPEN - 24:00 ENTRANCE FREE\nW/ PHOTO FLYER ¥1,500 1D\n24:00 - till dawn ¥2,000 1D\nENTRANCE 1D FOR ALL FOREIGNERS!!",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "cman:12evanescence-2026-12-02-東京",
    "venue": "cman",
    "date": "2026-12-02",
@@ -7120,7 +7055,7 @@
    "lineup": [
     "EVANESCENCE"
    ],
-   "text": "EVANESCENCE（東京）\nEVANESCENCE\n発売中",
+   "text": "EVANESCENCE（東京）\nEVANESCENCE\n当日券あり",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -8296,6 +8231,21 @@
    "first_seen": null
   },
   {
+   "id": "asia:261208-pht",
+   "venue": "asia",
+   "date": "2026-12-08",
+   "url": "https://clubasia.jp/events/261208-pht",
+   "title": "PARTY HARD TUESDAY",
+   "open": "24:00",
+   "genres": [
+    "Reggae / Dancehall"
+   ],
+   "lineup": [],
+   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\n㊗️ ARTICAL PRIDE サトル！BDB!!!\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n----------\n2026.12/1.TUESDAY\n- Sound -\n◆ ARTICAL PRIDE\n@articalpride_satoru\n◆ SOY from HUMAN CREST\n@soy_humancrest\n@human_crest_official\n◆ KYOYA from ZODIAC DISCO\n@zodiacdiscosound\n@kyoyazodiacdiscosound\n◆ RACY BULLET\n@masamatixxx\n@kdp405\n@kenutyo\n@dominocat66\n@racy578\n@yoko_t_racy_bullet\n@sohbadly\n@pzee03\n@shin_to_badstoned\n@kaaana0318\n@kdp_info\n@goldyy_028\n@djwato_starlight_kdp010\n-FOOD-\n◆ マガリビby KIDOTAMA\n@magharibi_\n@tamamikido\nINFO :\n----------\n《ATTENTION》\n#partyhardtuesday #RacyBullet #reggaedancehall",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "liquid:yasuyukihorigome_20261208",
    "venue": "liquid",
    "date": "2026-12-08",
@@ -8462,6 +8412,28 @@
    "first_seen": null
   },
   {
+   "id": "womb:120926",
+   "venue": "womb",
+   "date": "2026-12-09",
+   "url": "https://www.womb.co.jp/ja/events/120926",
+   "title": "MODA × WTW",
+   "open": "23:00",
+   "genres": [
+    "Techno"
+   ],
+   "lineup": [
+    "YUXI",
+    "Monochrome",
+    "Juri Hoshino",
+    "TAIYO",
+    "MAREI"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "www:020077",
    "venue": "www",
    "date": "2026-12-09",
@@ -8513,6 +8485,30 @@
    "text": "2026.12.10 (Thu) Open 23:00\n🎪club asia 2nd FLOOR @clubasia\n💰Door ¥2000-\n🎄LIVE\nNO EYES @noeyesmgmt\n揺楽瑠香 @westmountain.0730\n🔔DJ\n武田俊輔 @shunsuke__takeda\nPU$$Y好好 @morimimimi\nmionn @__mionn__\nseaketa @imseeketa\n🍽️FOOD\nやねこ亭 @yanekote @_baa_ram_ewe_\n🪄FLYER\n武田俊輔 @shunsuke__takeda\n🔁LOUNGE FLOORと回遊可能!! 🔁",
    "venue_name": "club asia",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "asia:𝗰𝗹𝘂𝗯-𝗮𝘀𝗶𝗮-𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬--仮面舞踏会",
+   "venue": "asia",
+   "date": "2026-12-10",
+   "url": "https://clubasia.jp/events/𝗰𝗹𝘂𝗯-𝗮𝘀𝗶𝗮-𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬--仮面舞踏会",
+   "title": "club asia THURSDAY -仮面舞踏会-",
+   "open": "23:00",
+   "genres": [
+    "Bass"
+   ],
+   "lineup": [
+    "Pa's Lam System",
+    "CYBERHACKSYSTEM",
+    "DJ Heero Yuy",
+    "Cola Splash",
+    "hara",
+    "BUDDHAHOUSE",
+    "club asia THURSDAY-seaketa × やねこ presents",
+    "己が天使"
+   ],
+   "text": "✷ BUDDHAHOUSE、haraが贈る第二木曜”club asia THURSDAY”開催50回記念SP🎊\n一夜限りのマスカレード・パーティー🎭\n✷ LINEUP\nPa's Lam System @paslamsystem\nCYBERHACKSYSTEM @prodbychs\nDJ Heero Yuy @dj_heero_yuy\nCola Splash @cola_splash\nhara @haraqlo\nBUDDHAHOUSE @buddhahouse\n🔽LOUNGE FLOORと回遊可能🔽\n『 club asia THURSDAY-seaketa × やねこ presents-\n己が天使 』",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "circus:patching-for-lifeplay-dance-music-with-modular-synth",
@@ -8927,16 +8923,32 @@
    "venue": "circus",
    "date": "2026-12-12",
    "url": "https://circus-tokyo.jp/event/ivy-lab-last-tour/",
-   "title": "12.12(SAT)-IVY LAB last tour-",
+   "title": "IVY LAB -A FAREWELL TOUR 2026 in TOKYO-",
    "open": "23:00",
    "genres": [
     "Bass",
     "Hip Hop"
    ],
    "lineup": [
-    "IVY LAB"
+    "IVY LAB",
+    "FKD",
+    "abentis",
+    "Phennel Koliander",
+    "MAHBIE",
+    "yorokobeats",
+    "ji2kia",
+    "3icrowave",
+    "bmbr",
+    "Funnel",
+    "SAMRAIT",
+    "Mazlika",
+    "tsubasabclrs",
+    "mellow",
+    "Hayao Tashiro",
+    "Taichi Nagaoka",
+    "FOLT"
    ],
-   "text": "LINE UP:\nIVY LAB\nand more\nOPEN 23:00\nADV : 3000YEN\nTICKET : https://ja.ra.co/events/2580257",
+   "text": "Supported by EPICK\nLINE UP:\n-B1 FLOOR-\nIVY LAB\n-BEATLIVE-\nFKD\nabentis\nPhennel Koliander\nMAHBIE\nyorokobeats\nji2kia\n3icrowave\nbmbr\n-DJ-\nFunnel\nSAMRAIT\nMazlika\ntsubasabclrs\nmellow\n-VJ-\nCCC\n-Photo-\nshogo folk sakai\n-Video-\nHayao Tashiro\nTaichi Nagaoka\n-SIGN-\nFOLT\nOPEN 23:00\nDOOR: ¥4,000\nADV: ¥3,000\nTICKET : https://ja.ra.co/events/2580257",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
   },
@@ -10009,7 +10021,17 @@
    ],
    "lineup": [
     "MARCO FARAONE",
-    "MAR-T"
+    "MAR-T",
+    "HITO",
+    "DONAES",
+    "BLACK SHIP",
+    "NAMIMI SENSEI",
+    "TARO TOKO",
+    "TOMMY WADA",
+    "MAYURI",
+    "KOJIRO",
+    "YUADA",
+    "ABOUT SOFIYA"
    ],
    "text": "23:00-4:30\nDOOR: TBA\nADVANCE TICKET(限定 100枚/LIMITED 100): ¥5000",
    "price": "DOOR: TBA / ADVANCE TICKET(限定 100枚/LIMITED 100): ¥5000",
@@ -10021,7 +10043,7 @@
    "venue": "www",
    "date": "2026-12-18",
    "url": "https://www-shibuya.jp/schedule/020219.php",
-   "title": "Siero, Brrrsos, katujin(303), Kianna, yvnlazy, chex2, sudden star, lazydoll, ggslayer, iga, kawagang, ksbi, Ludio, twocupshawty, Higurashi, sid and more... — Siero presents \"CHAOSAGE \"",
+   "title": "Siero, BABYWOODROSE, Brrrsos, katujin(303), Kianna, yvnlazy, chex2, sudden star, lazydoll, ggslayer, iga, kawagang, ksbi, Ludio, twocupshawty, Higurashi, sid and more... — Siero presents \"CHAOSAGE \"",
    "open": "18:00",
    "genres": [],
    "lineup": [],
@@ -10403,7 +10425,7 @@
    "lineup": [
     "Spotify On Stage Tokyo 2026"
    ],
-   "text": "Spotify On Stage Tokyo 2026（東京）\nSpotify On Stage Tokyo 2026\n発売中",
+   "text": "Spotify On Stage Tokyo 2026（東京）\nSpotify On Stage Tokyo 2026\nSOLD OUT",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -10698,6 +10720,28 @@
    "text": "Merry Bell 2026\nvistlip",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "womb:122326",
+   "venue": "womb",
+   "date": "2026-12-23",
+   "url": "https://www.womb.co.jp/ja/events/122326",
+   "title": "MAVERICK VOL.8",
+   "open": "23:00",
+   "genres": [
+    "Techno"
+   ],
+   "lineup": [
+    "DJ YAZI",
+    "adak7",
+    "SAKUMA",
+    "ERIMIYA",
+    "ABOUT SOFIYA"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥2000",
+   "price": "DOOR: ¥2000",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "www:020231",
@@ -11751,6 +11795,13 @@
     "MINORU",
     "Amélie",
     "AMANE",
+    "ecec",
+    "SAKURA",
+    "Sci-Fi Noemi",
+    "HIMAWARI",
+    "kenchan",
+    "RAT",
+    "RAMEN POP UP:RAMEN ICHI",
     "maikoo",
     "RICECAKE",
     "HATSUYUKI",
@@ -11761,7 +11812,7 @@
     "POSTMAN",
     "8号"
    ],
-   "text": "[B4 Z HALL]\nHIROKO YAMAMURA / RISA TANIGUCHI / Tamanaramen / DJ Cony\nVJ：Photone\n[B4F ENTER]\n〈TECHNO / UKG〉\n綾瀬凛 / Gohlem / NOIA B2B 43 / O.Goo / sumi / MINORU / Amélie / AMANE\n[B1 TERRACE]\n〈HOUSE〉\nmaikoo / RICECAKE / HATSUYUKI / Kenskzm / daijiro misawa / MeO / SATOSHI / POSTMAN / 8号\nESSENCE",
+   "text": "[B4 Z HALL]\nHIROKO YAMAMURA / RISA TANIGUCHI / Tamanaramen / DJ Cony\nVJ：Photone\n[B4F ENTER]\n〈TECHNO / UKG〉\n綾瀬凛 / Gohlem / NOIA B2B 43 / O.Goo / sumi / MINORU / Amélie / AMANE\n[B3 RING]\n-RAMEN RAVE-\necec / SAKURA / Sci-Fi Noemi / HIMAWARI / kenchan / RAT\nRAMEN POP UP：RAMEN ICHI\n[B1 TERRACE]\n〈HOUSE〉\nmaikoo / RICECAKE / HATSUYUKI / Kenskzm / daijiro misawa / MeO / SATOSHI / POSTMAN / 8号\nESSENCE",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -12553,6 +12604,22 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "circus:layz-presents-outnumbered-japan-at-circus-tokyo",
+   "venue": "circus",
+   "date": "2027-01-11",
+   "url": "https://circus-tokyo.jp/event/layz-presents-outnumbered-japan-at-circus-tokyo/",
+   "title": "LAYZ PRESENTS: OUTNUMBERED JAPAN",
+   "open": "16:00",
+   "genres": [],
+   "lineup": [
+    "LAYZ",
+    "CELO -Special Support"
+   ],
+   "text": "LINE UP：\nLAYZ\nCELO -Special Support-\nand more\nOPEN 16:00 – 22:00\nEarly Bird: ¥2,500 + ¥800/1D\nTier 1: ¥3,000 + ¥800/1D\nTier 2: ¥3,500 + ¥800/1D\nTier 3: ¥4,000 + ¥800/1D\nTICKET: ZAIKO",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "cman:befirst27-2027-01-11-東京",
@@ -13457,16 +13524,47 @@
    "first_seen": null
   },
   {
+   "id": "www:020272",
+   "venue": "www",
+   "date": "2027-01-22",
+   "url": "https://www-shibuya.jp/schedule/020272.php",
+   "title": "Reichi — Reichi 1st One Man Live",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "Reichi"
+   ],
+   "text": "Reichi — Reichi 1st One Man Live\nReichi",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "zero:interface-0122",
    "venue": "zero",
    "date": "2027-01-22",
    "url": "https://zerotokyo.jp/event/interface-0122/",
-   "title": "INTERFACE",
+   "title": "INTERFACE 1st Anniversary Party",
    "open": "11PM",
-   "genres": [],
-   "lineup": [],
-   "text": "INTERFACE",
-   "price": "TBA",
+   "genres": [
+    "Techno",
+    "Trance"
+   ],
+   "lineup": [
+    "DRUNKEN KONG",
+    "REMO-CON",
+    "YUXI",
+    "JURI HOSHINO",
+    "HK. & WATARU",
+    "Light & Laser : Akira Ishiyama",
+    "AJ",
+    "PONTA",
+    "PUSTER",
+    "RISE",
+    "XANA",
+    "YAGI"
+   ],
+   "text": "[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\nINTERFACE 1st Anniversary Party",
+   "price": "DOOR：¥3,500- / FASTPASS TICKET：¥2,800- (優先入場・入場料金含む) / 20TH PASS (20歳の方限定)：ENTRANCE FREE / 入場無料 / ※20TH PASS / 2027年1月22日午後11時の時点で20歳の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
   },
@@ -14060,13 +14158,15 @@
    "venue": "www",
    "date": "2027-02-02",
    "url": "https://www-shibuya.jp/schedule/020180.php",
-   "title": "鬼の右腕 — 鬼灯寄席",
+   "title": "鬼の右腕 / DONTEQQA / 春風亭与いち — 鬼灯寄席",
    "open": "18:15",
    "genres": [],
    "lineup": [
-    "鬼の右腕"
+    "鬼の右腕",
+    "DONTEQQA",
+    "春風亭与いち"
    ],
-   "text": "鬼の右腕 — 鬼灯寄席\n鬼の右腕",
+   "text": "鬼の右腕 / DONTEQQA / 春風亭与いち — 鬼灯寄席\n鬼の右腕 / DONTEQQA / 春風亭与いち",
    "venue_name": "WWW",
    "first_seen": null
   },
@@ -14466,6 +14566,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:ワガママなラストノート2ndワンマンライブ-鳴り止",
+   "venue": "oeast",
+   "date": "2027-02-08",
+   "url": "https://shibuya-o.com/east/schedule/%e3%83%af%e3%82%ac%e3%83%9e%e3%83%9e%e3%81%aa%e3%83%a9%e3%82%b9%e3%83%88%e3%83%8e%e3%83%bc%e3%83%882nd%e3%83%af%e3%83%b3%e3%83%9e%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%96-%e9%b3%b4%e3%82%8a%e6%ad%a2/",
+   "title": "~鳴り止まないものを夢と呼んだ~",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "ワガママなラストノート"
+   ],
+   "text": "ワガママなラストノート",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "unit:15387",
    "venue": "unit",
    "date": "2027-02-08",
@@ -14637,6 +14752,24 @@
    "text": "WEEZER（東京）\nWEEZER\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "oeast:地球大会〜亜種の宴～",
+   "venue": "oeast",
+   "date": "2027-02-12",
+   "url": "https://shibuya-o.com/east/schedule/%e5%9c%b0%e7%90%83%e5%a4%a7%e4%bc%9a%e3%80%9c%e4%ba%9c%e7%a8%ae%e3%81%ae%e5%ae%b4%ef%bd%9e/",
+   "title": "COCK ROACH結成30周年presents第一弾 地球大会〜亜種の宴～",
+   "open": "16:45",
+   "genres": [],
+   "lineup": [
+    "人蓄乱弾",
+    "REDЯUM",
+    "downy",
+    "COCK ROACH"
+   ],
+   "text": "COCK ROACH結成30周年presents第一弾 地球大会〜亜種の宴～\n人蓄乱弾 / REDЯUM / downy / COCK ROACH",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "zero:tba-33",
@@ -16266,6 +16399,22 @@
    "first_seen": null
   },
   {
+   "id": "oeast:play-vol-174",
+   "venue": "oeast",
+   "date": "2027-03-17",
+   "url": "https://shibuya-o.com/east/schedule/play-vol-174/",
+   "title": "PLAY VOL.174",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "ZAZEN BOYS",
+    "kanekoayano"
+   ],
+   "text": "PLAY VOL.174\nZAZEN BOYS / kanekoayano",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "www:019993",
    "venue": "www",
    "date": "2027-03-17",
@@ -16704,6 +16853,21 @@
    "text": "らそんぶる ONEMAN LIVE TOUR 2027\nらそんぶる",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "www:020290",
+   "venue": "www",
+   "date": "2027-03-24",
+   "url": "https://www-shibuya.jp/schedule/020290.php",
+   "title": "帰りの会 — one-man live『スイングバイ』",
+   "open": "18:15",
+   "genres": [],
+   "lineup": [
+    "帰りの会"
+   ],
+   "text": "帰りの会 — one-man live『スイングバイ』\n帰りの会",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "liquid:lauradayromance_20270325",
