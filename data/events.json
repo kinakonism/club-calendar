@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-03T01:32+09:00",
+ "updated": "2026-12-04T05:49+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 18,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 19,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 22,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 21,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "zero": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 47,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 49,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 27,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 28,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 61,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 62,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "www": {
    "ok": true,
    "count": 137,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 81,
-   "checked": "2026-12-03T01:32+09:00"
+   "count": 85,
+   "checked": "2026-12-04T05:49+09:00"
   },
   "cman": {
    "ok": true,
    "count": 134,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-03T01:32+09:00"
+   "checked": "2026-12-04T05:49+09:00"
   }
  },
  "follow": {
@@ -501,34 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "womb:102926",
-   "venue": "womb",
-   "date": "2026-10-29",
-   "url": "https://www.womb.co.jp/ja/events/102926",
-   "title": "SONIC BOOM",
-   "open": "23:00",
-   "genres": [
-    "Techno"
-   ],
-   "lineup": [
-    "AGUSTINA ALIAGA",
-    "YUXI",
-    "Monochrome",
-    "KAORI WATT",
-    "DOAMA",
-    "KOSUKE",
-    "DALJAE",
-    "KLYDE",
-    "SAMJ",
-    "uuu7",
-    "CALAVERA"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥2000\nADVANCE TICKET: ¥1700",
-   "price": "DOOR: ¥2000 / ADVANCE TICKET: ¥1700",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
   {
    "id": "vent:vent_20261030",
    "venue": "vent",
@@ -5540,11 +5512,19 @@
    "venue": "asia",
    "date": "2026-11-26",
    "url": "https://clubasia.jp/events/club-asia-thursday-261126",
-   "title": "club-asia-thursday-261126",
-   "open": "",
-   "genres": [],
-   "lineup": [],
-   "text": "",
+   "title": "club asia THURSDAY",
+   "open": "23:00",
+   "genres": [
+    "Bass",
+    "Dance"
+   ],
+   "lineup": [
+    "Acrocanthosaurus",
+    "galaxychinchilla",
+    "MoEPiKA",
+    "ryuu"
+   ],
+   "text": "2026.11.26_THU 23:00\n『 𝗰𝗹𝘂𝗯𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\nVENUE：clubasia｜2nd FLOOR\nPRICE：-24:00 ¥1,000 / door ¥2,000\n✷ LINEUP (AtoZ)\nAcrocanthosaurus\ngalaxychinchilla\nMoEPiKA\nryuu",
    "venue_name": "club asia",
    "first_seen": null
   },
@@ -7418,7 +7398,7 @@
    "venue": "asia",
    "date": "2026-12-04",
    "url": "https://clubasia.jp/events/bigpork-cannabis-26th-anniversary-party",
-   "title": "BIGPORK』 CANNABIS 26th ANNIVERSARY PARTY",
+   "title": "\"BIGPORK\" CANNABIS 26th ANNIVERSARY PARTY",
    "open": "23:00",
    "genres": [
     "Hip Hop",
@@ -7458,7 +7438,7 @@
     "KOBA",
     "VISUAL DESIGH"
    ],
-   "text": "2026.12.04 fri『𝐁𝐈𝐆𝐏𝐎𝐑𝐊』\nCANNABIS 26th ANNIVERSARY PARTY\nSupported by\nIQOS / HABUSH / PINE & SONS / 月極\n@iqos_jp @habush.jp @pine_sons@tsukigime.space\n📍#clubasia ➤ 23:00\n────────\n❍ FEE\n・adv ¥4,000\n・door ¥4.500\n❍ TICKET｜check on profile link 🔗\nhttps://cultureofasia.zaiko.io/e/bigpork-cannabis26th\n────────\n❍ Lineup\nGOD @god_gangofdance\n???\nJUMADIBA @jumadiba_assaji\nBIM @bim_otg\nNeibiss @neibiss_ @hyun_is_1000 @ratiff\nCampanella @campanella_mdm\nziproom @ziproom.zig @shimon.zip @arich.zip\nYoshi T. @yoshitee_\nYank @yankwav\nKOPY @yukokure\nSIMAXOX @sima_x0x\nWASP @w__a__s__p @_sotayamashita_@yamadagen\nLicaxxx @licaxxx1\nSAMO @muusamo_\nKotsu @kotsu0830\nkengotaki @kengotaki_\nMoEPiKA @moe____pika\nCYBERHACKSYSTEM @prodbychs\nDJ DISK @omg_djdisk\nYujiiiwada @yujiiiwada\nKATOMAN (BeatCafe) @katomandlc\nGeorge Bolton @george.b81\necec @ecec_fc\nLui @lui_hirano\nhayatohattori @hayatohattori\nGIZMO @yuji_ug @age_shoukatai\nBIGBRO @bigbro_takeo\nMAGDRON (BlackWeirdos) @magdron\nUNIONJAXXX @kamata_takao @hiroshi_sato@shunsuke_isobe\nYYIOY (SHOOP) @yyioy\nkenchan @kenchantokyo\nKOBA @ryutaro_kobayashi\n❍ FOOD @pine_sons\n❍ VISUAL DESIGH @jc__viva",
+   "text": "Supported by IQOS / HABUSH / PINE & SONS / 月極\n────────\n❍ FEE\n・adv ¥4,000\n・door ¥4.500\n❍ TICKET｜check on profile link 🔗\nhttps://cultureofasia.zaiko.io/e/bigpork-cannabis26th\n────────\n❍ Lineup\nGOD @god_gangofdance\n???\nJUMADIBA @jumadiba_assaji\nBIM @bim_otg\nNeibiss @neibiss_ @hyun_is_1000 @ratiff\nCampanella @campanella_mdm\nziproom @ziproom.zig @shimon.zip @arich.zip\nYoshi T. @yoshitee_\nYank @yankwav\nKOPY @yukokure\nSIMAXOX @sima_x0x\nWASP @w__a__s__p @_sotayamashita_@yamadagen\nLicaxxx @licaxxx1\nSAMO @muusamo_\nKotsu @kotsu0830\nkengotaki @kengotaki_\nMoEPiKA @moe____pika\nCYBERHACKSYSTEM @prodbychs\nDJ DISK @omg_djdisk\nYujiiiwada @yujiiiwada\nKATOMAN (BeatCafe) @katomandlc\nGeorge Bolton @george.b81\necec @ecec_fc\nLui @lui_hirano\nhayatohattori @hayatohattori\nGIZMO @yuji_ug @age_shoukatai\nBIGBRO @bigbro_takeo\nMAGDRON (BlackWeirdos) @magdron\nUNIONJAXXX @kamata_takao @hiroshi_sato@shunsuke_isobe\nYYIOY (SHOOP) @yyioy\nkenchan @kenchantokyo\nKOBA @ryutaro_kobayashi\n❍ FOOD @pine_sons\n❍ VISUAL DESIGH @jc__viva",
    "venue_name": "club asia",
    "first_seen": "2026-11-24"
   },
@@ -8592,6 +8572,22 @@
    "first_seen": null
   },
   {
+   "id": "oeast:mild-bunch-wasted-year-2026",
+   "venue": "oeast",
+   "date": "2026-12-10",
+   "url": "https://shibuya-o.com/east/schedule/mild-bunch-wasted-year-2026/",
+   "title": "Mild Bunch Wasted Year 2026 at Spotify O-EAST / duo MUSIC EXCHANGE / AZUMAYA",
+   "open": "20:00",
+   "genres": [],
+   "lineup": [
+    "Mild Bunch Soundsystem",
+    "and more"
+   ],
+   "text": "Mild Bunch Wasted Year 2026 at Spotify O-EAST / duo MUSIC EXCHANGE / AZUMAYA\nMild Bunch Soundsystem / and more",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "unit:15395",
    "venue": "unit",
    "date": "2026-12-10",
@@ -8607,6 +8603,27 @@
    "text": "Sophie Powers【公演延期】\nSophie Powers / MANON / killwiz",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "womb:121026",
+   "venue": "womb",
+   "date": "2026-12-10",
+   "url": "https://www.womb.co.jp/ja/events/121026",
+   "title": "ABOUT US × WTW -ABOUT US RETURNS TO WOMB, WHERE IT ALL BEGAN.-",
+   "open": "23:00",
+   "genres": [
+    "Techno"
+   ],
+   "lineup": [
+    "ABOUT SOFIYA",
+    "EUGENE",
+    "LIN",
+    "RÉ:ØN"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "www:020221",
@@ -9162,7 +9179,7 @@
    "venue": "zero",
    "date": "2026-12-12",
    "url": "https://zerotokyo.jp/event/mau-p-1212/",
-   "title": "MAU P",
+   "title": "SOLID",
    "open": "11PM",
    "genres": [
     "House",
@@ -9171,8 +9188,8 @@
    "lineup": [
     "MAU P",
     "ALEXANDER M",
-    "ANDY DEDE",
     "EIGHT",
+    "ANDY DEDE",
     "TENJU",
     "ARASHI",
     "KOTONO SHIRAI",
@@ -9197,7 +9214,7 @@
     "MELODIC HOUSE & TECHNO",
     "LJ:NeeGo"
    ],
-   "text": "[B4 Z HALL]\nMAU P / ALEXANDER M / ANDY DEDE / EIGHT\nVJ：Photone\n[B3 RING]\nTENJU / ARASHI / KOTONO SHIRAI / HERO / MAREI\n[B2 BOX]\n〈TECHNO〉\nTATSUYA / Kijta / Hisappi / MINORU B2B Nose / CHAOZ / Biscuit Brain / REN® / Hina\n[B2 R BAR]\n〈OPEN FORMAT〉\nMary-chan / HATSUYUKI / CHORDTUNEZ / Kenskzm / P DISK / Yukino Tochibora / MARSH / ISSHIN\n[B1 TERRACE]\n〈HOUSE / TECH HOUSE / MELODIC HOUSE & TECHNO〉\nAY x TAKUTO / Airu x Passion Mod (The Drip House) / Keigo (Small World) / KURIOS / Stev3NN / ZIMA / satoru\nLJ：NeeGo\nMAU P",
+   "text": "[B4 Z HALL]\n〈TECH HOUSE / HOUSE〉\nMAU P / ALEXANDER M / EIGHT / ANDY DEDE\nVJ：Photone\n[B3 RING]\n〈TECH HOUSE / HOUSE〉\nTENJU / ARASHI / KOTONO SHIRAI / HERO / MAREI\n[B2 BOX]\n〈TECHNO〉\nTATSUYA / Kijta / Hisappi / MINORU B2B Nose / CHAOZ / Biscuit Brain / REN® / Hina\n[B2 R BAR]\n〈OPEN FORMAT〉\nMary-chan / HATSUYUKI / CHORDTUNEZ / Kenskzm / P DISK / Yukino Tochibora / MARSH / ISSHIN\n[B1 TERRACE]\n〈HOUSE / TECH HOUSE / MELODIC HOUSE & TECHNO〉\nAY x TAKUTO / Airu x Passion Mod (The Drip House) / Keigo (Small World) / KURIOS / Stev3NN / ZIMA / satoru\nLJ：NeeGo\nSOLID\nハウス〜テックハウスのニューパーティー「SOLID」始動！",
    "price": "DOOR：TBA / FASTPASS TICKET：¥6,000-（優先入場・入場料金含む） / PRIORITY TICKET：¥8,000-（優先入場＋最前エリア・入場料金含む) ※SOLD OUT / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -9780,6 +9797,31 @@
    "first_seen": null
   },
   {
+   "id": "womb:121726",
+   "venue": "womb",
+   "date": "2026-12-17",
+   "url": "https://www.womb.co.jp/ja/events/121726",
+   "title": "WTW",
+   "open": "23:00",
+   "genres": [
+    "Tech House",
+    "House"
+   ],
+   "lineup": [
+    "ANDY DEDE",
+    "COCOLY",
+    "EIGHT",
+    "ERINA",
+    "KENNETH",
+    "TenTen",
+    "YS"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "www:020009",
    "venue": "www",
    "date": "2026-12-17",
@@ -10033,8 +10075,8 @@
     "YUADA",
     "ABOUT SOFIYA"
    ],
-   "text": "23:00-4:30\nDOOR: TBA\nADVANCE TICKET(限定 100枚/LIMITED 100): ¥5000",
-   "price": "DOOR: TBA / ADVANCE TICKET(限定 100枚/LIMITED 100): ¥5000",
+   "text": "23:00-4:30\n▶︎当日券/DOOR: TBA\n▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売)\n▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
+   "price": "▶︎当日券/DOOR: TBA / ▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売) / ▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
    "venue_name": "WOMB",
    "first_seen": null
   },
@@ -10352,7 +10394,8 @@
     "BRYAN",
     "ERR",
     "Kazuma",
-    "Amélie and more",
+    "Amélie",
+    "kensei and more",
     "ARCK",
     "HATSUYUKI",
     "Hisappi",
@@ -10363,7 +10406,7 @@
     "SHIGEKI NISHIKAWA",
     "25 and more"
    ],
-   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ERR / Kazuma / Amélie and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / ch1y0 / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 and more\nESSENCE",
+   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ERR / Kazuma / Amélie / kensei and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / ch1y0 / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 and more\nESSENCE",
    "price": "DOOR：¥5,500- / FASTPASS TICKET：¥4,500-（優先入場・入場料金含む） / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -10760,6 +10803,33 @@
    "first_seen": null
   },
   {
+   "id": "asia:club-asia-thursday-xmas-eve-edition-❄️",
+   "venue": "asia",
+   "date": "2026-12-24",
+   "url": "https://clubasia.jp/events/club-asia-thursday-xmas-eve-edition-❄️",
+   "title": "club asia THURSDAY Xmas Eve Edition ❄️",
+   "open": "23:00",
+   "genres": [
+    "Dj",
+    "Dance"
+   ],
+   "lineup": [
+    "LINEUP 🎄",
+    "CELTER",
+    "kenchan",
+    "Licaxxx",
+    "Romy Mats",
+    "SOGI × Tai Okuno",
+    "Terax × aki igarashi",
+    "YUUGOH × MIUTE",
+    "Shoma fr,dambosound × TAKERU",
+    "ryuu × MoEPiKA"
+   ],
+   "text": "2026.12.24_THU 23:00-\n『 🕯️club asia THURSDAY Xmas Eve Edition ❄️ 』➤ #clubasia\nVENUE：club asia｜📍2nd & LOUNGE FLOOR\nPRICE： ¥2,000\n🎄 LINEUP 🎄\n🔔2nd FLOOR (A to Z)\nCELTER\nkenchan\nLicaxxx\nRomy Mats\n🎁 LOUNGE FLOOR\nSOGI × Tai Okuno\nTerax × aki igarashi\nYUUGOH × MIUTE\nShoma fr,dambosound × TAKERU (ONOMATOPE )\nryuu × MoEPiKA",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "liquid:sakamotoshintarou_20261224",
    "venue": "liquid",
    "date": "2026-12-24",
@@ -10821,6 +10891,27 @@
    "first_seen": null
   },
   {
+   "id": "womb:122427",
+   "venue": "womb",
+   "date": "2026-12-24",
+   "url": "https://www.womb.co.jp/ja/events/122427",
+   "title": "TEKK IT LOUD",
+   "open": "23:00",
+   "genres": [
+    "Tech House"
+   ],
+   "lineup": [
+    "Adam Frikh",
+    "TOSHI",
+    "Tommy Gold",
+    "Koki Byrd"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥2000 *BEFORE 0:00 ¥1500",
+   "price": "DOOR: ¥2000 *BEFORE 0:00 ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "www:020129",
    "venue": "www",
    "date": "2026-12-24",
@@ -10847,6 +10938,51 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "asia:bounenwhats-2026",
+   "venue": "asia",
+   "date": "2026-12-25",
+   "url": "https://clubasia.jp/events/bounenwhats-2026",
+   "title": "暴年WHATS 2026",
+   "open": "23:00",
+   "genres": [
+    "Future Bass",
+    "Vocaloid"
+   ],
+   "lineup": [
+    "Closet Crushers",
+    "DJ WILDPARTY",
+    "higma",
+    "icesawder",
+    "PSYQUI",
+    "YUC'e",
+    "yosumi",
+    "前澤",
+    "chaosgroove",
+    "chlumi",
+    "ムラタナナ",
+    "Eye B2B IQYU",
+    "Marble",
+    "muyu",
+    "SEE",
+    "あたたかい水族館",
+    "雨宮みやび",
+    "ど〜ぱみん",
+    "A-beer",
+    "RakuLogic",
+    "Batsu",
+    "naePi-YO",
+    "Ray_Oh",
+    "RuuChan",
+    "Sigria × Choro_Q",
+    "あぽろ",
+    "神と和解せよ",
+    "玲音"
+   ],
+   "text": "────────\n❍ FEE\n・adv ¥3,500 + 1D\n・door ¥4.000 + 1D\n❍ TICKET\nhttps://cultureofasia.zaiko.io/ja/e/bownen-whats\n────────\n❍ MAIN FLOOR\nCloset Crushers (picco B2B 水槽)\nDJ WILDPARTY\nhigma\nicesawder\nPSYQUI\nYUC'e\nyosumi\n前澤\nchaosgroove\nchlumi\nムラタナナ\n❍ 2F FLOOR\nEye B2B IQYU\nMarble\nmuyu\nSEE\nあたたかい水族館\n雨宮みやび\nど〜ぱみん\nA-beer\nRakuLogic\n❍ 1F FLOOR\nBatsu\nnaePi-YO\nRay_Oh\nRuuChan\nSigria × Choro_Q\nあぽろ\n神と和解せよ\n玲音",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "circus:beginning-presents-gentlemens-club-xmas-night-sp",
@@ -11869,6 +12005,21 @@
    "first_seen": null
   },
   {
+   "id": "unit:15635",
+   "venue": "unit",
+   "date": "2026-12-30",
+   "url": "https://www.unit-tokyo.com/schedule/15635/",
+   "title": "「はじまりに、シード権はいらない。」",
+   "open": "13:30",
+   "genres": [],
+   "lineup": [
+    "NO SEED"
+   ],
+   "text": "NO SEED",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "vent:vent_20261230",
    "venue": "vent",
    "date": "2026-12-30",
@@ -12492,7 +12643,7 @@
    "venue": "www",
    "date": "2027-01-09",
    "url": "https://www-shibuya.jp/schedule/020217.php",
-   "title": "鈴木真海子｜Youth of Roots｜w.a.u & Friends｜uin & Friends｜CBS & Chicken Is Nice｜BEAT SUMOU｜TOSHIKI HAYASHI(%C)｜TAJIMA HAL｜安藤つ良し｜凸凹。｜MONKWORKBASE and More... — WWW presents PISTACHIO STUDIO",
+   "title": "思い出野郎Aチーム｜鈴木真海子｜Youth of Roots｜w.a.u & Friends｜uin & Friends｜CBS & Chicken Is Nice｜AMAPINIGHT｜Bar Chit Chat｜BEAT SUMOU｜TOSHIKI HAYASHI(%C)｜TAJIMA HAL｜安藤つ良し｜凸凹。｜MONKWORKBASE and More... — WWW presents PISTACHIO STUDIO",
    "open": "17:00",
    "genres": [],
    "lineup": [],
@@ -13627,6 +13778,21 @@
    "text": "a子（東京）\na子",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "oeast:mahiru-one-man-live-tour-2026-2027-auralisia-the-final",
+   "venue": "oeast",
+   "date": "2027-01-23",
+   "url": "https://shibuya-o.com/east/schedule/mahiru-one-man-live-tour-2026-2027-auralisia-the-final/",
+   "title": "MAHIRU ONE-MAN LIVE TOUR 2026-2027 Auralisia THE FINAL",
+   "open": "15:30",
+   "genres": [],
+   "lineup": [
+    "茉ひる"
+   ],
+   "text": "MAHIRU ONE-MAN LIVE TOUR 2026-2027 Auralisia THE FINAL\n茉ひる",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "unit:14714",
@@ -15743,6 +15909,23 @@
    "first_seen": null
   },
   {
+   "id": "vent:vent_20270227",
+   "venue": "vent",
+   "date": "2027-02-27",
+   "url": "http://vent-tokyo.net/schedule/vent_20270227/",
+   "title": "SAM ALFRED",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "SAM ALFRED",
+    "And more"
+   ],
+   "text": "SAM ALFRED\nAnd more",
+   "price": "¥4000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "zero:mixtokyo-neo",
    "venue": "zero",
    "date": "2027-02-27",
@@ -15999,6 +16182,19 @@
    "text": "harha — harha one man live『ON YOUR MARKS! DEADHEAT!!』\nharha",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "oeast:zephyren-presents-a-v-e-s-t-project-vol-20-2",
+   "venue": "oeast",
+   "date": "2027-03-06",
+   "url": "https://shibuya-o.com/east/schedule/zephyren-presents-a-v-e-s-t-project-vol-20-2/",
+   "title": "ZEPHYREN Presents A.V.E.S.T project vol.20 Spotify O-EAST / Spotify O-WEST / Spotify O-Crest / Spotify O-nest / duo MUSIC EXCHANGE / club asia",
+   "open": "11:00",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "cman:akmu_2027-2027-03-07-東京",
@@ -16594,6 +16790,21 @@
    "text": "Spangle call Lilli line — a puff & a lull\nSpangle call Lilli line",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "oeast:sparta-one-man-live-「f」",
+   "venue": "oeast",
+   "date": "2027-03-20",
+   "url": "https://shibuya-o.com/east/schedule/sparta-one-man-live-%e3%80%8cf%e3%80%8d/",
+   "title": "SPARTA One Man Live 「F」",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "SPARTA"
+   ],
+   "text": "SPARTA One Man Live 「F」\nSPARTA",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "unit:15418",
