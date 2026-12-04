@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-04T05:49+09:00",
+ "updated": "2026-12-04T19:29+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "circus": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "zero": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "womb": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "vent": {
    "ok": true,
    "count": 28,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-04T05:49+09:00"
+   "count": 20,
+   "checked": "2026-12-04T19:29+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 62,
-   "checked": "2026-12-04T05:49+09:00"
+   "count": 64,
+   "checked": "2026-12-04T19:29+09:00"
   },
   "www": {
    "ok": true,
-   "count": 137,
-   "checked": "2026-12-04T05:49+09:00"
+   "count": 142,
+   "checked": "2026-12-04T19:29+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 85,
-   "checked": "2026-12-04T05:49+09:00"
+   "count": 88,
+   "checked": "2026-12-04T19:29+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 134,
-   "checked": "2026-12-04T05:49+09:00"
+   "count": 135,
+   "checked": "2026-12-04T19:29+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-04T05:49+09:00"
+   "checked": "2026-12-04T19:29+09:00"
   }
  },
  "follow": {
@@ -7637,7 +7637,7 @@
    "date": "2026-12-04",
    "url": "https://www-shibuya.jp/schedule/020152.php",
    "title": "HINONABE — HINONABE ONEMAN TOUR 2026 『LOOP』",
-   "open": "18:30",
+   "open": "18:15",
    "genres": [],
    "lineup": [
     "HINONABE"
@@ -8734,6 +8734,25 @@
    "text": "open18:30 /start 19:00\nADV: ¥4,000 +1D SOLD OUT\nNO TICKETS AT THE DOOR\nTicket / ZAIKO",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
+  },
+  {
+   "id": "dommune:2026-121101",
+   "venue": "dommune",
+   "date": "2026-12-11",
+   "url": "https://www.dommune.com/streamings/2026/121101/",
+   "title": "＜DAY1＞灰野敬二第70回ヴェネツィア国際現代音楽祭・生涯功労金獅子賞受賞記念22時間番組 ｢百・灰野敬二」光闇打ち溶け合いしこの式典",
+   "open": "13:00",
+   "genres": [],
+   "lineup": [
+    "灰野敬二",
+    "松山晋也",
+    "福島恵一 DAY1",
+    "松村正人",
+    "細田成嗣"
+   ],
+   "text": "",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "liquid:meiehara_20261211",
@@ -10130,7 +10149,7 @@
     "CHORDTUNEZ",
     "TGER"
    ],
-   "text": "[B4 Z HALL]\n〈PROGRESSIVE HOUSE / HOUSE〉\n-THE ONE-\nSPECIAL GUEST : Steve Angello\nSUPPORT：TJO\nDJ：AXON / LEMI / SA!D\nVJ：Shun Nagasawa / Jür Nishizato\nDANCER：CYBERJAPAN DANCERS\n[B4F ENTER]\n〈HOUSE〉\nDJ：YAMARIKI / PUNK N MATRIX / MITSUO FUKUDA / Dan Miyagishi / Tatsuki-kinesis / VIANCA\n[B3 RING]\n〈EDM〉\nDJ：YOSHIMASA / INAGEE / SakuraJac (Konjac & i-sakurai) / ERI×2 / ITZ / HID3 / 竜馬 / MAENOMERI\n[B2 R BAR]\n〈ALL MIX〉\nDJ：YUKI NAGAKAWA / Gohlem / HATSUYUKI / AY / TAKUTO / CHORDTUNEZ / TGER\nTHE ONE Presents Steve Angello",
+   "text": "[B4 Z HALL]\n〈PROGRESSIVE HOUSE / HOUSE〉\n-THE ONE-\nSPECIAL GUEST : Steve Angello\nSUPPORT：TJO\nDJ：AXON / LEMI / SA!D\nVJ：Shun Nagasawa / Jür Nishizato\nDANCER：CYBERJAPAN DANCERS\n[B4F ENTER]\n〈HOUSE〉\nDJ：YAMARIKI / PUNK N MATRIX / MITSUO FUKUDA / Dan Miyagishi / Tatsuki-kinesis / VIANCA\n[B3 RING]\n〈EDM〉\nDJ：YOSHIMASA / INAGEE / SakuraJac (Konjac & i-sakurai) / ERI×2 / ITZ / HID3 / 竜馬 / MAENOMERI\n[B2 R BAR]\n〈ALL MIX〉\nDJ：YUKI NAGAKAWA / Gohlem / HATSUYUKI / AY / TAKUTO / CHORDTUNEZ / TGER\n[B1 TERRACE]\n〈HOUSE〉\nDJ：Y-park (URBAN SOUL RELAX) / DNA / Ninja.jp (RAIZEN SPECIAL LIVE SET) / Komashichan / Simon Pop / mas / いなゆき\nTHE ONE Presents Steve Angello",
    "price": "DOOR：TBA / TICKET：(B3 Z LOUNGE ACCESS・別途1ドリンク800円) / EARLY BIRD：¥5,500- ※SOLD OUT / U-25：¥5,500- ※SOLD OUT / FASTPASS TIER 1：¥6,500- / GOLD TICKET：(エントランス最優先入場・Z HALL入場保証&最前列エリア・B3 Z LOUNGE ACCESS・別途1ドリンク800円) / GOLD TICKET EARLY BIRD：¥10,500- ※SOLD OUT / GOLD TICKET：¥12,500- / ※全ての前売りチケットは別途1ドリンク800円購入必須となります。 / For all advance tickets : need to buy 1 drink. / ※U-25 TICKET / 2026年12月18日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※混雑時に入店規制や、メインホールへの入場規制を行う場合がございます。 / FASTPASS TICKETをお持ちの方も入店規制があった場合に、入店ができない場合がございますので、お早めにご来場ください。 / ※GOLD TICKETをお持ちの方は、入場規制があった場合もZ HALLへの再入場を保証いたします。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -10392,21 +10411,24 @@
    "lineup": [
     "Anfisa Letyago",
     "BRYAN",
+    "ama",
     "ERR",
     "Kazuma",
     "Amélie",
-    "kensei and more",
+    "kensei",
+    "fuji and more",
     "ARCK",
     "HATSUYUKI",
     "Hisappi",
     "POSTMAN",
+    "KAZBONGO",
     "ch1y0",
     "TENRAN",
     "MeO",
     "SHIGEKI NISHIKAWA",
-    "25 and more"
+    "RIN and more"
    ],
-   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ERR / Kazuma / Amélie / kensei and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / ch1y0 / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 and more\nESSENCE",
+   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ama / ERR / Kazuma / Amélie / kensei / fuji and more\n[B2 R BAR]\n〈OPEN FORMAT〉\nARCK / HATSUYUKI / Hisappi / POSTMAN / KAZBONGO / ch1y0 / and more\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / 25 / RIN and more\nESSENCE",
    "price": "DOOR：¥5,500- / FASTPASS TICKET：¥4,500-（優先入場・入場料金含む） / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -11580,6 +11602,21 @@
    "first_seen": null
   },
   {
+   "id": "cman:rbc-presents-rock-2026-12-28-東京",
+   "venue": "cman",
+   "date": "2026-12-28",
+   "url": "https://www.creativeman.co.jp/event/rbc-presents-rock/",
+   "title": "ROCK BEATS CANCER presents ROCK（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "ROCK BEATS CANCER presents ROCK"
+   ],
+   "text": "ROCK BEATS CANCER presents ROCK（東京）\nROCK BEATS CANCER presents ROCK",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "liquid:antshouse2026_20261228",
    "venue": "liquid",
    "date": "2026-12-28",
@@ -12221,18 +12258,23 @@
    "venue": "www",
    "date": "2026-12-31",
    "url": "https://www-shibuya.jp/schedule/020211.php",
-   "title": "Laraaji -108 rings set- / ??? -108 BPM set- / vq / Minna-no-Kimochi / 祝福の食品まつり a.k.a The Blessed foodman / +TBA — WWW New Year Party 2026-27 -108 Spirits-",
+   "title": "Laraaji -108 rings set- / Kaoru Inoue / vq -Happy Circle / Carpas Wiño Klint / COLA REN / 角銅真実 / djmerrychristmas -new year set / ??? -108 BPM set- / Minna-no-Kimochi / 祝福の食品まつり a.k.a The Blessed foodman / +TBA — WWW New Year Party 2026-27 -108 Spirits-",
    "open": "21:00",
    "genres": [],
    "lineup": [
     "Laraaji -108 rings set-",
+    "Kaoru Inoue",
+    "vq -Happy Circle",
+    "Carpas Wiño Klint",
+    "COLA REN",
+    "角銅真実",
+    "djmerrychristmas -new year set",
     "??? -108 BPM set-",
-    "vq",
     "Minna-no-Kimochi",
     "祝福の食品まつり a.k.a The Blessed foodman",
     "+TBA"
    ],
-   "text": "Laraaji -108 rings set- / ??? -108 BPM set- / vq / Minna-no-Kimochi / 祝福の食品まつり a.k.a The Blessed foodman / +TBA",
+   "text": "",
    "venue_name": "WWW & WWW X & WWW β",
    "first_seen": null
   },
@@ -12282,6 +12324,32 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "oeast:「アイドル甲子園-in-spotify-o-east」-day1-supported-by-my-th-2027",
+   "venue": "oeast",
+   "date": "2027-01-02",
+   "url": "https://shibuya-o.com/east/schedule/%e3%80%8c%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e7%94%b2%e5%ad%90%e5%9c%92-in-spotify-o-east%e3%80%8d-day1-supported-by-my-th-2027/",
+   "title": "「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th",
+   "open": "9:30",
+   "genres": [],
+   "lineup": [],
+   "text": "「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "oeast:「アイドル甲子園-in-spotify-o-east」-day2-supported-by-my-th-2027",
+   "venue": "oeast",
+   "date": "2027-01-03",
+   "url": "https://shibuya-o.com/east/schedule/%e3%80%8c%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e7%94%b2%e5%ad%90%e5%9c%92-in-spotify-o-east%e3%80%8d-day2-supported-by-my-th-2027/",
+   "title": "「アイドル甲子園 in Spotify O-EAST」-DAY2- supported by My-th",
+   "open": "8:00",
+   "genres": [],
+   "lineup": [],
+   "text": "「アイドル甲子園 in Spotify O-EAST」-DAY2- supported by My-th",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "cman:sienna-spiro_2027-2027-01-04-東京",
    "venue": "cman",
    "date": "2027-01-04",
@@ -12295,6 +12363,19 @@
    "text": "SIENNA SPIRO（東京）\nSIENNA SPIRO\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "oeast:「アイドル甲子園-in-spotify-o-east」-day3-supported-by-my-th-2027",
+   "venue": "oeast",
+   "date": "2027-01-04",
+   "url": "https://shibuya-o.com/east/schedule/%e3%80%8c%e3%82%a2%e3%82%a4%e3%83%89%e3%83%ab%e7%94%b2%e5%ad%90%e5%9c%92-in-spotify-o-east%e3%80%8d-day3-supported-by-my-th-2027/",
+   "title": "「アイドル甲子園 in Spotify O-EAST」-DAY3- supported by My-th",
+   "open": "8:00",
+   "genres": [],
+   "lineup": [],
+   "text": "「アイドル甲子園 in Spotify O-EAST」-DAY3- supported by My-th",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "cman:kim-gordon_rosonicextra-2027-01-06-大阪",
@@ -14011,6 +14092,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020289",
+   "venue": "www",
+   "date": "2027-01-28",
+   "url": "https://www-shibuya.jp/schedule/020289.php",
+   "title": "HARKA｜ENEL — WWW presents 〈XX〉『HARKA × ENEL』",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "HARKA|ENEL"
+   ],
+   "text": "HARKA｜ENEL — WWW presents 〈XX〉『HARKA × ENEL』\nHARKA|ENEL",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "www:020142",
    "venue": "www",
    "date": "2027-01-28",
@@ -14087,6 +14183,21 @@
    "text": "栄喜 SOLO LIVE\n栄喜 / RENO(Gt) / ハクタ ユウト(Gt) / NATCHIN(Ba) / YOUTH-K!!!(Dr)",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "www:020295",
+   "venue": "www",
+   "date": "2027-01-29",
+   "url": "https://www-shibuya.jp/schedule/020295.php",
+   "title": "アマイワナ — アマイワナ ONE MAN LIVE「BUFFET」",
+   "open": "18:30",
+   "genres": [],
+   "lineup": [
+    "アマイワナ"
+   ],
+   "text": "アマイワナ — アマイワナ ONE MAN LIVE「BUFFET」\nアマイワナ",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "zero:tba-20",
@@ -14892,6 +15003,23 @@
    "first_seen": null
   },
   {
+   "id": "www:020294",
+   "venue": "www",
+   "date": "2027-02-11",
+   "url": "https://www-shibuya.jp/schedule/020294.php",
+   "title": "XOXO EXTREME with 超絶技巧バンド / ＜GUEST＞ COALTAR OF THE DEEPERS / アーバンギャルド — XOXO EXTREME 10周年記念大祭 〜EXTREME頭脳改革〜",
+   "open": "15:30",
+   "genres": [],
+   "lineup": [
+    "XOXO EXTREME with 超絶技巧バンド",
+    "<GUEST> COALTAR OF THE DEEPERS",
+    "アーバンギャルド"
+   ],
+   "text": "XOXO EXTREME with 超絶技巧バンド / ＜GUEST＞ COALTAR OF THE DEEPERS / アーバンギャルド — XOXO EXTREME 10周年記念大祭 〜EXTREME頭脳改革〜\nXOXO EXTREME with 超絶技巧バンド / <GUEST> COALTAR OF THE DEEPERS / アーバンギャルド",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "zero:tba-31",
    "venue": "zero",
    "date": "2027-02-11",
@@ -15540,6 +15668,21 @@
    "text": "METALVERSE #5 - Re:VERSE\nMETALVERSE",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "www:020261",
+   "venue": "www",
+   "date": "2027-02-23",
+   "url": "https://www-shibuya.jp/schedule/020261.php",
+   "title": "あらかじめ決められた恋人たちへ — 30th ワンマンライブ「Dubbing17」",
+   "open": "17:15",
+   "genres": [],
+   "lineup": [
+    "あらかじめ決められた恋人たちへ"
+   ],
+   "text": "",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "cman:father-of-peace27-2027-02-24-愛知",
@@ -16611,6 +16754,21 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "unit:15671",
+   "venue": "unit",
+   "date": "2027-03-17",
+   "url": "https://www.unit-tokyo.com/schedule/15671/",
+   "title": "EMNW TO BE MASS 2027",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "EMNW"
+   ],
+   "text": "EMNW TO BE MASS 2027\nEMNW",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "www:019993",
    "venue": "www",
    "date": "2027-03-17",
@@ -17231,6 +17389,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020292",
+   "venue": "www",
+   "date": "2027-03-29",
+   "url": "https://www-shibuya.jp/schedule/020292.php",
+   "title": "LOOPARADE — LOOPARADE 2nd ONEMAN LIVE 『RAISE OUR FLAG』",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "LOOPARADE"
+   ],
+   "text": "LOOPARADE — LOOPARADE 2nd ONEMAN LIVE 『RAISE OUR FLAG』\nLOOPARADE",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "liquid:damned_20270330",
    "venue": "liquid",
    "date": "2027-03-30",
@@ -17691,6 +17864,22 @@
    "text": "Luciela 1st Full Album『蛇哭』Release Tour\nLuciela",
    "venue_name": "UNIT",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "unit:15662",
+   "venue": "unit",
+   "date": "2027-04-24",
+   "url": "https://www.unit-tokyo.com/schedule/15662/",
+   "title": "『Ambivalentz』",
+   "open": "16:45",
+   "genres": [],
+   "lineup": [
+    "sanetii",
+    "NEE"
+   ],
+   "text": "『Ambivalentz』\nsanetii / NEE",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "liquid:flowercompanyz_20270429",
