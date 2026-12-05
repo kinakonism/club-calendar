@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-04T19:29+09:00",
+ "updated": "2026-12-05T11:43+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-04T19:29+09:00"
+   "count": 18,
+   "checked": "2026-12-05T11:43+09:00"
   },
   "circus": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "zero": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 49,
-   "checked": "2026-12-04T19:29+09:00"
+   "count": 48,
+   "checked": "2026-12-05T11:43+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 28,
-   "checked": "2026-12-04T19:29+09:00"
+   "count": 27,
+   "checked": "2026-12-05T11:43+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 64,
-   "checked": "2026-12-04T19:29+09:00"
+   "count": 65,
+   "checked": "2026-12-05T11:43+09:00"
   },
   "www": {
    "ok": true,
    "count": 142,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 88,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "cman": {
    "ok": true,
    "count": 135,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-04T19:29+09:00"
+   "checked": "2026-12-05T11:43+09:00"
   }
  },
  "follow": {
@@ -501,57 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "vent:vent_20261030",
-   "venue": "vent",
-   "date": "2026-10-30",
-   "url": "http://vent-tokyo.net/schedule/vent_20261030/",
-   "title": "Claudio PRC",
-   "open": "23:00",
-   "genres": [
-    "Psytrance",
-    "Techno",
-    "Ambient"
-   ],
-   "lineup": [
-    "Claudio PRC",
-    "SO",
-    "FUJI",
-    "JOMA",
-    "NEUTRAN",
-    "KANAK",
-    "KENGO YUASA"
-   ],
-   "text": "Claudio PRC\nSO\nFUJI\nJOMA\nNEUTRAN\nKANAK\nKENGO YUASA",
-   "price": "¥4000",
-   "venue_name": "VENT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:103026",
-   "venue": "womb",
-   "date": "2026-10-30",
-   "url": "https://www.womb.co.jp/ja/events/103026",
-   "title": "REPRISE",
-   "open": "23:00",
-   "genres": [
-    "Techno"
-   ],
-   "lineup": [
-    "AKUA",
-    "DJ NOBU",
-    "lostbaggage",
-    "I-SHA",
-    "SHHHHH",
-    "imus",
-    "HELLO KENNY",
-    "YOU FORGOT"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥4000\nADVANCE TICKETS: ¥3000",
-   "price": "DOOR: ¥4000 / ADVANCE TICKETS: ¥3000",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
   {
    "id": "vent:shape-x-mind-off-halloween-4",
    "venue": "vent",
@@ -7693,7 +7642,7 @@
     "Ev and more"
    ],
    "text": "[B4 Z HALL]\nMarlon Hoffstadt / ecec / N² / STRATAH\nVJ：Julius Iwata\n[B3 RING]\nGT / TECHNO_TARITERU? / YURI VALEN / O.GOO / VÏVÏ\n[B2 BOX]\n〈TECHNO / UKG / BASS〉\nRikk / ramu / NOIA / Omeme_gangimari / O.TAK / Ninja.jp (RAIZEN SPECIAL LIVE SET) / æ-chan / RayMI20\n[B2 R BAR]\n〈OPEN FORMAT〉\n[B1 TERRACE]\n〈HOUSE〉\nBA-CHI- / white / ten / HTK / Seido / B.cee / Ev and more\nMarlon Hoffstadt",
-   "price": "DOOR：¥6,000- / FASTPASS TICKET：¥5,000-（優先入場・入場料金含む） / GOLD PASS TICKET：¥2,000- / 【GOLD PASS特典】 / ・GOLD PASS TICKETをお持ちの方は、Z HALL DJブース後方ステージエリア入場可能 / ※本チケットは公演チケットではございません。 / ※GOLD PASSの特典の利用には、「FASTPASS TICKET」をご購入していただく必要があります。 / ※GOLD PASS TICKETのみでのご入場はできません。 / ※GOLD PASS TICKETは、いかなる場合でも払い戻しはいたしません。 / ※Z HALL DJブース後方ステージエリアの利用につきまして、貴重品はご自身の責任で管理をお願いいたします。 / 万が一、紛失・盗難等の被害に遭われましても、主催者は一切の責任を負いかねます。 / 整列開始：10PM",
+   "price": "DOOR：¥6,000- / FASTPASS TICKET：¥5,000-（優先入場・入場料金含む） / GOLD PASS TICKET：¥2,000- / ※前売り券は、12月3日(木)23:59までの販売になります。 / 【GOLD PASS特典】 / ・GOLD PASS TICKETをお持ちの方は、Z HALL DJブース後方ステージエリア入場可能 / ※本チケットは公演チケットではございません。 / ※GOLD PASSの特典の利用には、「FASTPASS TICKET」をご購入していただく必要があります。 / ※GOLD PASS TICKETのみでのご入場はできません。 / ※GOLD PASS TICKETは、いかなる場合でも払い戻しはいたしません。 / ※Z HALL DJブース後方ステージエリアの利用につきまして、貴重品はご自身の責任で管理をお願いいたします。 / 万が一、紛失・盗難等の被害に遭われましても、主催者は一切の責任を負いかねます。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
   },
@@ -7986,7 +7935,7 @@
     "ITZ"
    ],
    "text": "[B4 Z HALL]\nAVALON / WILL ATKINSON / SIMON PATTERSON B2B JOHN ASKEW / DAVID FORBES B2B GREG DOWNEY / DJ 34\nVJ : H2KGRAPHICS\n[B4F ENTER]\n– TCPT presents adrenaline –\nYOSHIMASA / AEMI / Moco-Azzalashi / yossy222 / ERI×2 / G-NAILS / HATSUYUKI\n[B3 RING]\n– TOKYO TRANCE COLLECTIVE feat. TRANCE FAMILY ASIA –\nREMO-CON / TETSUYA / XL (from Myanmar) / Lexii (from Taiwan) / MM (from Hong Kong) / Smash (from Malaysia)\n[B2 BOX]\n– Trance Family Japan presents Trance Classics –\nOCOT / KEN-GEE & Q / O-ZI & DJ NECO / Les tontons tranceurs / aypch\nVJ : Himetya\n[B2 R BAR]\n– TCPT presents abyss –\nBlue-S / BEPPU / ndk / INAGEE / ONNY / ITZ\nTRANCE ESSENTIALS presents VII X TOKYO 10th BIRTHDAY WEEKENDER\nHere’s the full lineup announced!\nフルラインナップ発表！",
-   "price": "DOOR : ￥4,500- / EARLY BIRD : ￥3,000-（優先入場・入場料金含む）※SOLD OUT / FASTPASS TICKET : ￥4,000-（優先入場・入場料金含む）",
+   "price": "DOOR : ￥4,500- / EARLY BIRD : ￥3,000-（優先入場・入場料金含む）※SOLD OUT / FASTPASS TICKET : ￥4,000-（優先入場・入場料金含む） / ※前売り券は、12月5日(土)20:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
   },
@@ -8149,6 +8098,29 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "asia:261207club",
+   "venue": "asia",
+   "date": "2026-12-07",
+   "url": "https://clubasia.jp/events/261207club",
+   "title": "MOVEMENT NIGHT",
+   "open": "24:00",
+   "genres": [
+    "Live",
+    "Dance"
+   ],
+   "lineup": [
+    "出演チーム(順不同) ...",
+    "皇帝QUEEN ( KO-KI",
+    "ヨシタカ",
+    "シーナ )",
+    "はーくん",
+    "AiAi + ichucky"
+   ],
+   "text": "TICKET > > > BUZZチケ ( https://buzz-ticket.com/e/dl1pb9qlyp )\n前方エリア(座席)：¥11,000+1d\n後方エリア(立席)：¥5,500+1d\n当日券：各券種＋¥1,000＋1d\n- - -\n… 出演チーム(順不同) …\n皇帝QUEEN ( KO-KI / ヨシタカ / シーナ )\nはーくん\nAiAi ＋ ichucky",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "liquid:tokhei_20261207",
@@ -9239,6 +9211,25 @@
    "first_seen": null
   },
   {
+   "id": "circus:電撃ネットワーク別班",
+   "venue": "circus",
+   "date": "2026-12-13",
+   "url": "https://circus-tokyo.jp/event/%e9%9b%bb%e6%92%83%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e5%88%a5%e7%8f%ad/",
+   "title": "電撃ネットワーク別班",
+   "open": "16:00",
+   "genres": [],
+   "lineup": [
+    "12月13日",
+    "CIRCUS TOKYO",
+    "特設web",
+    "通常 前売り",
+    "通常 当日"
+   ],
+   "text": "– 単独ライブFuckin’ Party 若気の至り-\n12月13日（日）\nCIRCUS TOKYO（渋谷）\nOPEN 16:00\nSTART 16:30\nCLOSE 18:30\n特設web\nhttps://dengekinetwork.com/wakagenoitari/\n【チケット】\n■ 通常 前売り\n3,000円\n■ 通常 当日\n4,000円\n■ VIP スタンディング（最前列, 非売品Tシャツ付）\nSold out\n■ VIP 椅子席（最前列, 非売品Tシャツ付）\nSold out",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "cman:tyrkouaz-2nd-one-man-tour-2026-12-13-東京",
    "venue": "cman",
    "date": "2026-12-13",
@@ -9486,6 +9477,21 @@
    "text": "SIX60\nSIX60",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "www:020293",
+   "venue": "www",
+   "date": "2026-12-14",
+   "url": "https://www-shibuya.jp/schedule/020293.php",
+   "title": "AVAM — AVAM単独公演-PM11:59-vol.44 -クリスマスSP-",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "AVAM"
+   ],
+   "text": "AVAM — AVAM単独公演-PM11:59-vol.44 -クリスマスSP-\nAVAM",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "www:020287",
@@ -15001,6 +15007,21 @@
    "text": "DOVETAIL【S/N 004】\nKIRINJI / WONK / TENDRE / スーパー登山部 / DOVETAIL SPECIAL BAND 他",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "unit:15683",
+   "venue": "unit",
+   "date": "2027-02-11",
+   "url": "https://www.unit-tokyo.com/schedule/15683/",
+   "title": "2027 AxMxP CONCERT ‘X VERSE’ IN JAPAN",
+   "open": "16:00",
+   "genres": [],
+   "lineup": [
+    "AxMxP"
+   ],
+   "text": "2027 AxMxP CONCERT ‘X VERSE’ IN JAPAN\nAxMxP",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "www:020294",
