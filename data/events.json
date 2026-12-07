@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-06T10:59+09:00",
+ "updated": "2026-12-07T11:11+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-06T10:59+09:00"
+   "count": 18,
+   "checked": "2026-12-07T11:11+09:00"
   },
   "circus": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "zero": {
    "ok": true,
-   "count": 67,
-   "checked": "2026-12-06T10:59+09:00"
+   "count": 74,
+   "checked": "2026-12-07T11:11+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 47,
-   "checked": "2026-12-06T10:59+09:00"
+   "count": 48,
+   "checked": "2026-12-07T11:11+09:00"
   },
   "vent": {
    "ok": true,
    "count": 26,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-06T10:59+09:00"
+   "count": 21,
+   "checked": "2026-12-07T11:11+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "unit": {
    "ok": true,
    "count": 65,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "www": {
    "ok": true,
-   "count": 142,
-   "checked": "2026-12-06T10:59+09:00"
+   "count": 143,
+   "checked": "2026-12-07T11:11+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 88,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "cman": {
    "ok": true,
    "count": 135,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-06T10:59+09:00"
+   "checked": "2026-12-07T11:11+09:00"
   }
  },
  "follow": {
@@ -501,137 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "cman:non_2026-2026-11-01-東京",
-   "venue": "cman",
-   "date": "2026-11-01",
-   "url": "https://www.creativeman.co.jp/event/non_2026/",
-   "title": "のん（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "のん"
-   ],
-   "text": "のん（東京）\nのん\n発売中",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:cinemastaff_20261101",
-   "venue": "liquid",
-   "date": "2026-11-01",
-   "url": "https://www.liquidroom.net/schedule/cinemastaff_20261101",
-   "title": "cinema staff — cinema staff presents “～BATTLE OF LIQUID 2026～”DAY4",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "cinema staff",
-    "plenty"
-   ],
-   "text": "cinema staff — cinema staff presents “～BATTLE OF LIQUID 2026～”DAY4\ncinema staff / plenty",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:satanic-party-2026",
-   "venue": "oeast",
-   "date": "2026-11-01",
-   "url": "https://shibuya-o.com/east/schedule/satanic-party-2026/",
-   "title": "SATANIC PARTY 2026",
-   "open": "13:00",
-   "genres": [],
-   "lineup": [],
-   "text": "SATANIC PARTY 2026",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14979",
-   "venue": "unit",
-   "date": "2026-11-01",
-   "url": "https://www.unit-tokyo.com/schedule/14979/",
-   "title": "A NEW ERA",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "Mark Boals",
-    "Kelly SIMONZ"
-   ],
-   "text": "A NEW ERA\nMark Boals / Kelly SIMONZ",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "www:019909",
-   "venue": "www",
-   "date": "2026-11-01",
-   "url": "https://www-shibuya.jp/schedule/019909.php",
-   "title": "Glimpse Group — 111WWW",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "Glimpse Group"
-   ],
-   "text": "Glimpse Group — 111WWW\nGlimpse Group",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019964",
-   "venue": "www",
-   "date": "2026-11-01",
-   "url": "https://www-shibuya.jp/schedule/019964.php",
-   "title": "天野月 — 天野月 25th Anniversary Live Tour『25』",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [
-    "天野月"
-   ],
-   "text": "天野月 — 天野月 25th Anniversary Live Tour『25』\n天野月",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "zero:sync-1101",
-   "venue": "zero",
-   "date": "2026-11-01",
-   "url": "https://zerotokyo.jp/event/sync-1101/",
-   "title": "SYNC.",
-   "open": "11PM",
-   "genres": [
-    "Afro / Amapiano",
-    "Bass Tech",
-    "Hip Hop",
-    "Latin",
-    "Pops",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "ad the blip",
-    "BUSTA-ROW",
-    "Da Bear",
-    "HIRAGY",
-    "MICHAELANGEL0",
-    "NØE",
-    "PHILLY",
-    "Chin-Nen",
-    "KENMAKI",
-    "RYO2",
-    "SHIGEKI",
-    "Tomo",
-    "UMI",
-    "Jay Chin",
-    "LanN",
-    "MaKoDa",
-    "Marfel",
-    "YANCA"
-   ],
-   "text": "[B3 RING]\nad the blip / BUSTA-ROW / Da Bear / HIRAGY / MICHAELANGEL0 / NØE / PHILLY\n(A to Z)\n[B2 R BAR]\nChin-Nen / KENMAKI / RYO2 / SHIGEKI / Tomo / UMI\n(A to Z)\n[B1 TERRACE]\nJay Chin / LanN / MaKoDa / Marfel / SHIGEKI / YANCA\n(A to Z)\nSYNC.\nTokyo’s ultimate Sunday night experience.\n// CONCEPT\n// FLOOR DIRECTION\n🔊 B3 : RING [Global Tech Groove]\nGenre : Tech House / Bass Tech / Techno\n[EN] The purest form of groove. A cutting-edge tech floor directly connected to global festival trends.\n🥂 B2 : R BAR [International Anthem]\nGenre : Open Format (Hip Hop / Billboard Pop)\n[EN] A borderless space united by sing-along anthems. Toast with your crew and vibe to global Hip-Hop and Pop hits.\n🌴 B1 : TERRACE [Tribal Rhythm]\nGenre : Latin / Afrobeats",
-   "price": "DOOR：¥2,500-",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "liquid:darlin10th_20261102",
    "venue": "liquid",
@@ -8125,6 +7994,25 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "dommune:2026-120801",
+   "venue": "dommune",
+   "date": "2026-12-08",
+   "url": "https://www.dommune.com/streamings/2026/120801/",
+   "title": "трип recordings presents NINA KRAVIZ",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [
+    "NINA KRAVIZ（трип",
+    "Galaxiid",
+    "treats）",
+    "DJ SODEYAMA（трип",
+    "Dynamic Reflection）"
+   ],
+   "text": "",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "liquid:yasuyukihorigome_20261208",
    "venue": "liquid",
    "date": "2026-12-08",
@@ -9686,6 +9574,32 @@
    "text": "Pretty Chuu",
    "venue_name": "UNIT",
    "first_seen": null
+  },
+  {
+   "id": "womb:121626",
+   "venue": "womb",
+   "date": "2026-12-16",
+   "url": "https://www.womb.co.jp/ja/events/121626",
+   "title": "RECOMBINATION",
+   "open": "23:00",
+   "genres": [
+    "Drum & Bass"
+   ],
+   "lineup": [
+    "DJ AKi",
+    "KEiTA",
+    "KXA",
+    "SARINA TOKIHIRA",
+    "AOI",
+    "ReFuCafé",
+    "8GO",
+    "H∀C©",
+    "MENTIA"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "www:020269",
@@ -11460,7 +11374,7 @@
     "m∀tthew",
     "わたさくJJ"
    ],
-   "text": "[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nGUEST：VIVID\nDJ：CHIKA / NOWAY* / rejection / SA!D (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\n[B2 BOX]\n〈TECHNO〉\nDJ：ramu / Omeme_gangimari / OJ3 / MAHIRU MORISAKI / MAKON / æ-chan / 偶然寺\n[B2 R BAR]\n〈OPEN FORMAT〉\nMPC LIVE PERFORMANCE：NANA\nDJ：Zen Masuta / ROVA / SHINTARO / HATSUYUKI / YOPITCH / galaxyyy / DANG\n[B1 TERRACE]\n〈HOUSE〉\nDJ：BA-CHI- / H∀C© / TAKU / Ninja.jp (RAIZEN SPECIAL LIVE SET) / m∀tthew / わたさくJJ\nNEON STARS Vol.05\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "text": "[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nGUEST：VIVID\nDJ：CHIKA / NOWAY* / rejection / SA!D (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Drum and Bass〉\n-SYNC THE BASS-\nDJ : YASUKI B2B CRAZYHYUGA / ReFuCafé B2B MENTIA / Lio555 B2B Jackit / TAIKI B2B AOI / 1pay / Kandy / USAKO\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\n[B2 BOX]\n〈TECHNO〉\nDJ：ramu / Omeme_gangimari / OJ3 / MAHIRU MORISAKI / MAKON / æ-chan / 偶然寺\n[B2 R BAR]\n〈OPEN FORMAT〉\nMPC LIVE PERFORMANCE：NANA\nDJ：Zen Masuta / ROVA / SHINTARO / HATSUYUKI / YOPITCH / galaxyyy / DANG\n[B1 TERRACE]\n〈HOUSE〉\nDJ：BA-CHI- / H∀C© / TAKU / Ninja.jp (RAIZEN SPECIAL LIVE SET) / m∀tthew / わたさくJJ\nNEON STARS Vol.05\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
    "price": "DOOR：¥3,500- / DOOR U-25：¥2,500- / FASTPASS TICKET：¥2,500- (優先入場・入場料金含む) / U-25 TICKET：¥2,000- (優先入場・入場料金含む) / ※U-25 TICKET / 2026年12月26日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、12月26日(土)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -12336,6 +12250,21 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "zero:close-11",
+   "venue": "zero",
+   "date": "2027-01-01",
+   "url": "https://zerotokyo.jp/event/close-11/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "oeast:「アイドル甲子園-in-spotify-o-east」-day1-supported-by-my-th-2027",
    "venue": "oeast",
    "date": "2027-01-02",
@@ -12349,6 +12278,21 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "zero:close-12",
+   "venue": "zero",
+   "date": "2027-01-02",
+   "url": "https://zerotokyo.jp/event/close-12/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "oeast:「アイドル甲子園-in-spotify-o-east」-day2-supported-by-my-th-2027",
    "venue": "oeast",
    "date": "2027-01-03",
@@ -12360,6 +12304,21 @@
    "text": "「アイドル甲子園 in Spotify O-EAST」-DAY2- supported by My-th",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "zero:close-13",
+   "venue": "zero",
+   "date": "2027-01-03",
+   "url": "https://zerotokyo.jp/event/close-13/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "cman:sienna-spiro_2027-2027-01-04-東京",
@@ -12390,6 +12349,36 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "zero:close-14",
+   "venue": "zero",
+   "date": "2027-01-04",
+   "url": "https://zerotokyo.jp/event/close-14/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "zero:close-15",
+   "venue": "zero",
+   "date": "2027-01-05",
+   "url": "https://zerotokyo.jp/event/close-15/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "cman:kim-gordon_rosonicextra-2027-01-06-大阪",
    "venue": "cman",
    "date": "2027-01-06",
@@ -12418,6 +12407,21 @@
    "text": "Merry BAD TUNE.凱旋武者修⾏TOUR 2026\nMerry BAD TUNE.",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "zero:close-16",
+   "venue": "zero",
+   "date": "2027-01-06",
+   "url": "https://zerotokyo.jp/event/close-16/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "cman:kim-gordon_rosonicextra-2027-01-07-東京",
@@ -12476,6 +12480,21 @@
    "text": "NEVER END ROLL 1stワンマンライブ〜1st ROLL〜",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-11-22"
+  },
+  {
+   "id": "zero:close-17",
+   "venue": "zero",
+   "date": "2027-01-07",
+   "url": "https://zerotokyo.jp/event/close-17/",
+   "title": "CLOSE",
+   "open": "",
+   "genres": [
+    "Close"
+   ],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "circus:nimino",
@@ -15989,12 +16008,16 @@
    "genres": [],
    "lineup": [
     "Jinmenusagi",
-    "般若",
     "ACE COOL",
+    "C6ix",
+    "Itto",
+    "kiki vivi lily",
+    "LUNV LOYAL",
+    "仙人掌",
     "ハシシ",
-    "C6ix"
+    "般若"
    ],
-   "text": "「ONE MAN ALXVE」\nJinmenusagi / 般若 / ACE COOL / ハシシ / C6ix",
+   "text": "「ONE MAN ALXVE」\nJinmenusagi / ACE COOL / C6ix / Itto / kiki vivi lily / LUNV LOYAL / 仙人掌 / ハシシ / 般若",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
   },
@@ -16434,6 +16457,21 @@
    "text": "矢野妃菜喜presents「ひなまつり2027」\n矢野妃菜喜 / 青木陽菜 / 直田姫奈",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "www:020264",
+   "venue": "www",
+   "date": "2027-03-07",
+   "url": "https://www-shibuya.jp/schedule/020264.php",
+   "title": "CVLTE — U",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "CVLTE"
+   ],
+   "text": "CVLTE — U\nCVLTE",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "zero:tba-5",
