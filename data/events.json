@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-08T15:56+09:00",
+ "updated": "2026-12-09T14:14+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-08T15:56+09:00"
+   "count": 21,
+   "checked": "2026-12-09T14:14+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 47,
-   "checked": "2026-12-08T15:56+09:00"
+   "count": 46,
+   "checked": "2026-12-09T14:14+09:00"
   },
   "vent": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 22,
-   "checked": "2026-12-08T15:56+09:00"
+   "count": 19,
+   "checked": "2026-12-09T14:14+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 91,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "unit": {
    "ok": true,
    "count": 65,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "www": {
    "ok": true,
-   "count": 144,
-   "checked": "2026-12-08T15:56+09:00"
+   "count": 145,
+   "checked": "2026-12-09T14:14+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 90,
-   "checked": "2026-12-08T15:56+09:00"
+   "count": 93,
+   "checked": "2026-12-09T14:14+09:00"
   },
   "cman": {
    "ok": true,
    "count": 136,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-08T15:56+09:00"
+   "checked": "2026-12-09T14:14+09:00"
   }
  },
  "follow": {
@@ -501,200 +501,6 @@
   ]
  },
  "events": [
-  {
-   "id": "cman:the-bonez-suntown-the-second-2026-11-03-東京",
-   "venue": "cman",
-   "date": "2026-11-03",
-   "url": "https://www.creativeman.co.jp/event/the-bonez-suntown-the-second/",
-   "title": "The BONEZ（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "The BONEZ"
-   ],
-   "text": "The BONEZ（東京）\nThe BONEZ\n発売中",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-110303",
-   "venue": "dommune",
-   "date": "2026-11-03",
-   "url": "https://www.dommune.com/streamings/2026/110303/",
-   "title": "Harmony presents TIGERHEAD",
-   "open": "23:30",
-   "genres": [],
-   "lineup": [
-    "Tigerhead（66.circuit",
-    "BPitch Control",
-    "from Československo"
-   ],
-   "text": "Harmony presents TIGERHEAD ●DJ：Tigerhead（66.circuit、BPitch Control、from Československo｜BERLIN）｜BROADJ#3602",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-110301",
-   "venue": "dommune",
-   "date": "2026-11-03",
-   "url": "https://www.dommune.com/streamings/2026/110301/",
-   "title": "コアマガジン PRESENTS ｢ネットで〝真実〟を知ったつもりのアンチ左翼の君へ」",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "斎藤幸平",
-    "鈴木エイト"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-110302",
-   "venue": "dommune",
-   "date": "2026-11-03",
-   "url": "https://www.dommune.com/streamings/2026/110302/",
-   "title": "ワタリウム美術館 Presents 新刊『Nam June Paik Words』出版記念特番 ｢時空を超えるナムジュン・パイクの言葉」",
-   "open": "21:30",
-   "genres": [],
-   "lineup": [
-    "島袋道浩",
-    "デイヴィッド・ディヒーリ",
-    "和多利浩一",
-    "宇川直宏"
-   ],
-   "text": "ワタリウム美術館 Presents 新刊『Nam June Paik Words』出版記念特番 ｢時空を超えるナムジュン・パイクの言葉」●出演：島袋道浩、デイヴィッド・ディヒーリ、和多利浩一、宇川直宏",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:heroineslive_20261103",
-   "venue": "liquid",
-   "date": "2026-11-03",
-   "url": "https://www.liquidroom.net/schedule/heroineslive_20261103",
-   "title": "HEROINES LIVE",
-   "open": "13:00",
-   "genres": [],
-   "lineup": [
-    "HEROINES LIVE",
-    "ヒロインズ研究生",
-    "Pastel Closet",
-    "パラディーク",
-    "ドレスコード",
-    "ラストシーン",
-    "chuLa",
-    "ポンコツコンポ",
-    "iMiN!",
-    "iON!"
-   ],
-   "text": "HEROINES LIVE\nHEROINES LIVE / ヒロインズ研究生 / Pastel Closet / パラディーク / ドレスコード / ラストシーン / chuLa / ポンコツコンポ / iMiN! / iON!",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:tttmsw-adidas-local-community",
-   "venue": "oeast",
-   "date": "2026-11-03",
-   "url": "https://shibuya-o.com/east/schedule/tttmsw-adidas-local-community/",
-   "title": "TTTMSW /// adidas local community",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "BIM",
-    "juggrixhsentana",
-    "Kohjiya",
-    "Tete",
-    "WILYWNKA"
-   ],
-   "text": "TTTMSW /// adidas local community\nBIM / juggrixhsentana / Kohjiya / Tete / WILYWNKA",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15435",
-   "venue": "unit",
-   "date": "2026-11-03",
-   "url": "https://www.unit-tokyo.com/schedule/15435/",
-   "title": "『FLUX』",
-   "open": "12:30",
-   "genres": [],
-   "lineup": [
-    "NEO JAPONISM"
-   ],
-   "text": "『FLUX』\nNEO JAPONISM",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15411",
-   "venue": "unit",
-   "date": "2026-11-03",
-   "url": "https://www.unit-tokyo.com/schedule/15411/",
-   "title": "単独公演 ライブハウスでフリーライブ!!!",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [
-    "AKANECLUB."
-   ],
-   "text": "単独公演 ライブハウスでフリーライブ!!!\nAKANECLUB.",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:110326",
-   "venue": "womb",
-   "date": "2026-11-03",
-   "url": "https://www.womb.co.jp/ja/events/110326",
-   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
-   "open": "23:00",
-   "genres": [
-    "Electro House",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "JUSTIN OWEN",
-    "WONDERBOI",
-    "Cody-K",
-    "S4KU",
-    "SABLEYE",
-    "MUNAGE"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:019966",
-   "venue": "www",
-   "date": "2026-11-03",
-   "url": "https://www-shibuya.jp/schedule/019966.php",
-   "title": "後藤真希 — M×",
-   "open": "14:15",
-   "genres": [],
-   "lineup": [
-    "後藤真希"
-   ],
-   "text": "後藤真希 — M×\n後藤真希",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019847",
-   "venue": "www",
-   "date": "2026-11-03",
-   "url": "https://www-shibuya.jp/schedule/019847.php",
-   "title": "荒谷翔大 — 1st Full Album “TASOGARE SOUL” Release One Man Live Tour",
-   "open": "17:15",
-   "genres": [],
-   "lineup": [
-    "荒谷翔大"
-   ],
-   "text": "荒谷翔大 — 1st Full Album “TASOGARE SOUL” Release One Man Live Tour\n荒谷翔大",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
   {
    "id": "liquid:salasa_20261104",
    "venue": "liquid",
@@ -8025,7 +7831,7 @@
    "genres": [],
    "lineup": [
     "恐山Vibration（持田保",
-    "ケロッピー前打",
+    "ケロッピー前田",
     "剛田武",
     "DJ TKD）",
     "宇田川岳夫",
@@ -9370,6 +9176,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "www:020298",
+   "venue": "www",
+   "date": "2026-12-14",
+   "url": "https://www-shibuya.jp/schedule/020298.php",
+   "title": "アストレイル / 美味しい贖罪 / KAMAITACI / 花咲なつみ / Payrin's — 『うみちゃんといっしょ〜10周年ありがとう〜』",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "アストレイル",
+    "美味しい贖罪",
+    "KAMAITACI",
+    "花咲なつみ",
+    "Payrin's"
+   ],
+   "text": "アストレイル / 美味しい贖罪 / KAMAITACI / 花咲なつみ / Payrin's",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "cman:a-perfect-circle-puscifer-2026-12-15-東京",
    "venue": "cman",
    "date": "2026-12-15",
@@ -10630,6 +10455,32 @@
    "text": "FUN×FUN — FUN×FUN 2026 LIVE TOUR「FUN×PARTY」\nFUN×FUN",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "oeast:major-dance-studio-presents-gold-5",
+   "venue": "oeast",
+   "date": "2026-12-22",
+   "url": "https://shibuya-o.com/east/schedule/major-dance-studio-presents-gold-5/",
+   "title": "GOLD DAY",
+   "open": "14:30",
+   "genres": [],
+   "lineup": [],
+   "text": "GOLD DAY",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "oeast:major-dance-studio-presents-gold-6",
+   "venue": "oeast",
+   "date": "2026-12-22",
+   "url": "https://shibuya-o.com/east/schedule/major-dance-studio-presents-gold-6/",
+   "title": "GOLD NIGHT",
+   "open": "18:30",
+   "genres": [],
+   "lineup": [],
+   "text": "GOLD NIGHT",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "unit:15530",
@@ -13439,6 +13290,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:yonige-tough-love-tour",
+   "venue": "oeast",
+   "date": "2027-01-16",
+   "url": "https://shibuya-o.com/east/schedule/yonige-tough-love-tour/",
+   "title": "yonige tough love tour",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "yonige"
+   ],
+   "text": "yonige tough love tour\nyonige",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "unit:15277",
    "venue": "unit",
    "date": "2027-01-16",
@@ -14134,6 +14000,22 @@
    "text": "Billy Laurent / AIRIE / CHICO CARLITO / ELIONE / Smartt / VILLSHANA / who28 — Billy Laurent Oneman Live ”pride.2”\nBilly Laurent / AIRIE / CHICO CARLITO / ELIONE / Smartt / VILLSHANA / who28",
    "venue_name": "WWW",
    "first_seen": null
+  },
+  {
+   "id": "circus:beach-crimes　",
+   "venue": "circus",
+   "date": "2027-01-28",
+   "url": "https://circus-tokyo.jp/event/beach-crimes%e3%80%80/",
+   "title": "BEACH CRIMES",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "COOP PRESENTS",
+    "BEACH CRIMES"
+   ],
+   "text": "COOP PRESENTS\nLINE UP：\nBEACH CRIMES\nand more\nOPEN 19:00-23:00\nADV: ¥3,500\nTICKET",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "liquid:cidergirl_20270128",
