@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-10T14:23+09:00",
+ "updated": "2026-12-10T18:08+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-12-10T14:23+09:00"
+   "count": 22,
+   "checked": "2026-12-10T18:08+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-10T14:23+09:00"
+   "count": 46,
+   "checked": "2026-12-10T18:08+09:00"
   },
   "vent": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 96,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "unit": {
    "ok": true,
    "count": 66,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "www": {
    "ok": true,
    "count": 149,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 94,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "cman": {
    "ok": true,
    "count": 136,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "tk": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   },
   "edm": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-10T14:23+09:00"
+   "checked": "2026-12-10T18:08+09:00"
   }
  },
  "follow": {
@@ -12646,6 +12646,32 @@
    "first_seen": null
   },
   {
+   "id": "womb:122826",
+   "venue": "womb",
+   "date": "2026-12-28",
+   "url": "https://www.womb.co.jp/ja/events/122826",
+   "title": "SATTELLES",
+   "open": "23:00",
+   "genres": [
+    "Techno"
+   ],
+   "lineup": [
+    "Innersha",
+    "DJ MARIA.",
+    "Zurkin",
+    "BUNDO",
+    "SHKEDUL",
+    "Takumi Inamoto",
+    "K.E.G",
+    "MITAYO",
+    "RAMI"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥4000\nADVANCE TICKET: ¥3000",
+   "price": "DOOR: ¥4000 / ADVANCE TICKET: ¥3000",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "www:020161",
    "venue": "www",
    "date": "2026-12-28",
@@ -13320,23 +13346,13 @@
    "venue": "www",
    "date": "2026-12-31",
    "url": "https://www-shibuya.jp/schedule/020211.php",
-   "title": "Laraaji -108 rings set- / Kaoru Inoue / vq -Happy Circle / Carpas Wiño Klint / COLA REN / 角銅真実 / djmerrychristmas -new year set / ??? -108 BPM set- / Minna-no-Kimochi / 祝福の食品まつり a.k.a The Blessed foodman / +TBA — WWW New Year Party 2026-27 -108 Spirits-",
+   "title": "WWW New Year Party 2026-27 — -108 Spirits-",
    "open": "21:00",
    "genres": [],
    "lineup": [
-    "Laraaji -108 rings set-",
-    "Kaoru Inoue",
-    "vq -Happy Circle",
-    "Carpas Wiño Klint",
-    "COLA REN",
-    "角銅真実",
-    "djmerrychristmas -new year set",
-    "??? -108 BPM set-",
-    "Minna-no-Kimochi",
-    "祝福の食品まつり a.k.a The Blessed foodman",
-    "+TBA"
+    "WWW New Year Party 2026-27"
    ],
-   "text": "",
+   "text": "WWW New Year Party 2026-27 — -108 Spirits-\nWWW New Year Party 2026-27",
    "venue_name": "WWW & WWW X & WWW β",
    "first_seen": null
   },
@@ -13783,12 +13799,23 @@
    "venue": "zero",
    "date": "2027-01-08",
    "url": "https://zerotokyo.jp/event/neon-stars-0108/",
-   "title": "ZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06",
+   "title": "ZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-",
    "open": "23:00",
-   "genres": [],
-   "lineup": [],
-   "text": "11PM\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06",
-   "price": "TBA",
+   "genres": [
+    "Bass",
+    "House",
+    "Techno"
+   ],
+   "lineup": [
+    "2WASTED",
+    "6tan",
+    "NOWAY*",
+    "SPRAYBOX",
+    "WATARU",
+    "OPENING DJ:TRID3NT"
+   ],
+   "text": "11PM\n[B4 Z HALL]\n〈BASS MUSIC / TECHNO / HOUSE〉\n-NEON STARS-\nGUEST：2WASTED\nDJ：6tan / NOWAY* / SPRAYBOX / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-\n2027年ZEROTOKYO最初のパーティーはお年玉企画!!\nなんと「エントランス無料」の超太っ腹サービス!!\nZEROTOKYOオリジナルのNEON STARSをフィーチャーしてのニューイヤーパーティー!!\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "price": "TICKET：DRINK CHARGE ¥1,000- / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
   },
@@ -14556,6 +14583,22 @@
    "price": "TBA",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "circus:beginning-presents-crucast-in-tokyo-with-disrupta-t-lex",
+   "venue": "circus",
+   "date": "2027-01-17",
+   "url": "https://circus-tokyo.jp/event/beginning-presents-crucast-in-tokyo-with-disrupta-t-lex/",
+   "title": "Beginning presents CruCast in Tokyo with Disrupta & T-Lex",
+   "open": "14:00",
+   "genres": [],
+   "lineup": [
+    "DISRUPTA",
+    "T-LEX"
+   ],
+   "text": "LINE UP：\nDISRUPTA\nT-LEX\nand more\nOPEN 14:00–21:00\nEARLY BIRD TIER2: ¥2,900 + ¥800/1D\nTICKET：PEATIX",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "cman:mafumafu27-2027-01-17-東京",
