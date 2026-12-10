@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:27+09:00",
+ "updated": "2026-12-10T13:34+09:00",
  "sources": {
   "asia": {
    "ok": true,
@@ -70,6 +70,11 @@
    "ok": true,
    "count": 21,
    "checked": "2026-12-10T13:27+09:00"
+  },
+  "edm": {
+   "ok": true,
+   "count": 5,
+   "checked": "2026-12-10T13:34+09:00"
   }
  },
  "follow": {
@@ -2238,6 +2243,20 @@
    ],
    "text": "2026/11/14 12:00",
    "venue_name": "DOMMUNE",
+   "first_seen": null
+  },
+  {
+   "id": "edm:66005-2026-11-14",
+   "venue": "edm",
+   "date": "2026-11-14",
+   "url": "https://edmmaxx.com/news/66005",
+   "title": "覆面 DJ SMACK, 11月14日(土) 渋谷 TK NIGHTCLUB にて来日公演決定",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "覆面 DJ SMACK, 11月14日(土) 渋谷 TK NIGHTCLUB にて来日公演決定\n渋谷 TK NIGHTCLUB",
+   "venue_name": "渋谷 TK NIGHTCLUB（EDM MAXX）",
+   "place": "渋谷 TK NIGHTCLUB",
    "first_seen": null
   },
   {

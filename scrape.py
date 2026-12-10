@@ -41,13 +41,14 @@ VENUES = {
     "v2": "V2 TOKYO",
     "tk": "TK NIGHTCLUB",
     "oeast": "Spotify O-EAST",
+    "edm": "EDM MAXX",            # ニュースサイトのイベント記事（都内の公演だけ。登録会場と重なる分は捨てる）
     "cman": "Creativeman",        # 招聘元の公演カレンダー（全国の来日ツアー）
     "clubberia": "clubberia",     # 追っているアーティスト名で検索して見つけた、登録会場以外の出演
 }
 # 追っているアーティスト一覧（合言葉同期で保存されたお気に入りの合算。名前だけで、誰のものかは含まない）
 WATCH_URL = "https://script.google.com/macros/s/AKfycbyxCLBCsKaNhf86W1BnQODR-FGsgeZtQ5Uu_QcvDfIYaPISjWcCSCcG_WEtVO5D5_aIgQ/exec?list=watch"
 WATCH_MAX = 60
-ALLOW_EMPTY = {"clubberia"}   # 0件が正常にありうる取得元
+ALLOW_EMPTY = {"clubberia", "edm"}   # 0件が正常にありうる取得元
 
 
 # ---------------------------------------------------------------- helpers
@@ -791,6 +792,55 @@ def scrape_tk():
     return events
 
 
+EDM_PAGES = 2   # 一覧の先頭から読むページ数（1ページ約20記事）
+EDM_VENUE_WORDS = {"zero": ["zerotokyo", "zero tokyo"], "womb": ["womb"], "v2": ["v2tokyo", "v2 tokyo"], "tk": ["tk nightclub"],
+                   "vent": ["vent"], "circus": ["circus"], "asia": ["club asia", "clubasia"], "liquid": ["liquidroom"],
+                   "unit": ["unit"], "www": ["www"], "oeast": ["o-east"]}
+
+
+def scrape_edm():
+    """EDM MAXX の EVENTS 記事一覧。リード文の「2026年12月18日(金) – 東京・新宿 ZEROTOKYO」の形の行から、都内の公演だけ拾う。
+    載せるのは見出し・日付・場所・記事へのリンクだけ（本文は取らない）。"""
+    events, ok = {}, False
+    for n in range(1, EDM_PAGES + 1):
+        try:
+            page = fetch("https://edmmaxx.com/events" + (f"/page/{n}" if n > 1 else ""))
+            ok = True
+        except Exception as e:
+            print(f"  edm page {n}: {e}", file=sys.stderr)
+            continue
+        for art in page.split("<article")[1:]:
+            art = art.split("</article>")[0]
+            href = re.search(r'<a href="(https://edmmaxx\.com/news/(\d+))"', art)
+            title = first(r"<h3[^>]*>(.*?)</h3>", art)
+            read = re.search(r'<p class="read">(.*?)</p>', art, re.S)
+            if not (href and title and read):
+                continue
+            for line in unicodedata.normalize("NFKC", to_text(read.group(1))).split("\n"):
+                m = re.match(r"\s*(\d{4})年(\d{1,2})月(\d{1,2})日(?:\([^)]*\))?(.*?)\s[-–—]\s*東京[・･ ]\s*(.+)$", line)
+                if not m:
+                    continue
+                y, mo, d, more, place = int(m.group(1)), int(m.group(2)), int(m.group(3)), m.group(4), m.group(5).strip(" 「」")
+                try:
+                    date = dt.date(y, mo, d)
+                    end = re.search(r"(?:(\d{1,2})月)?(\d{1,2})日", more)
+                    end_date = dt.date(y, int(end.group(1) or mo), int(end.group(2))) if end else None
+                except ValueError:
+                    continue
+                if (end_date or date) < TODAY - dt.timedelta(days=KEEP_PAST_DAYS):
+                    continue
+                ev = live_event("edm", f"{href.group(2)}-{date.isoformat()}", date.isoformat(), href.group(1), title, [], "", place)
+                ev["venue_name"] = f"{place}（EDM MAXX）"[:60]
+                ev["place"] = place
+                if end_date and end_date > date:
+                    ev["end_date"] = end_date.isoformat()
+                events[(ev["date"], place.lower())] = ev   # 同じ公演の記事が複数あれば、古い方（開催告知）を残す
+                break
+    if not ok:
+        raise RuntimeError("list pages unavailable")
+    return list(events.values())
+
+
 def watch_list():
     """clubberia で検索するアーティスト名。follow.json ＋ 同期済みのお気に入り（取れなければ follow.json だけ）。"""
     names = []
@@ -856,11 +906,19 @@ def drop_duplicates(events):
     for e in events:
         if e.get("venue") != "clubberia":
             by_date.setdefault(e["date"], []).append(unicodedata.normalize("NFKC", " ".join([e.get("title", "")] + (e.get("lineup") or []))).lower())
+    have = {}
+    for e in events:
+        have.setdefault(e["date"], set()).add(e.get("venue"))
     out = []
     for e in events:
         if e.get("venue") == "clubberia":
             names = [unicodedata.normalize("NFKC", a).lower() for a in e.get("lineup") or []]
             if any(n and n in hay for n in names for hay in by_date.get(e["date"], [])):
+                continue
+        if e.get("venue") == "edm":
+            # 記事の場所が登録会場で、その会場側に同じ日のイベントがあれば、会場側だけ残す
+            place = unicodedata.normalize("NFKC", e.get("place") or "").lower()
+            if any(v in have.get(e["date"], ()) for v, words in EDM_VENUE_WORDS.items() if any(w in place for w in words)):
                 continue
         out.append(e)
     return out
@@ -868,7 +926,7 @@ def drop_duplicates(events):
 
 SCRAPERS = {"cman": scrape_cman, "clubberia": scrape_clubberia, "asia": scrape_asia, "circus": scrape_circus, "zero": scrape_zero, "womb": scrape_womb,
             "vent": scrape_vent, "dommune": scrape_dommune,
-            "v2": scrape_v2, "tk": scrape_tk,
+            "v2": scrape_v2, "tk": scrape_tk, "edm": scrape_edm,
             "liquid": scrape_liquid, "unit": scrape_unit, "www": scrape_www, "oeast": scrape_oeast}
 
 
@@ -990,7 +1048,7 @@ def main():
             continue
         # 一覧から消えた過去イベントも保持期間内は残す
         # （clubberia は検索結果なので、追うのをやめた分が残り続けないよう毎回入れ替える）
-        if venue != "clubberia":
+        if venue not in ("clubberia", "edm"):
             merged.update({e["id"]: e for e in old})
         for e in fresh:
             e.setdefault("venue_name", VENUES[venue])
