@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:14+09:00",
+ "updated": "2026-12-10T13:26+09:00",
  "sources": {
   "asia": {
    "ok": true,
@@ -60,6 +60,16 @@
    "ok": true,
    "count": 0,
    "checked": "2026-12-09T14:14+09:00"
+  },
+  "v2": {
+   "ok": true,
+   "count": 6,
+   "checked": "2026-12-10T13:26+09:00"
+  },
+  "tk": {
+   "ok": true,
+   "count": 21,
+   "checked": "2026-12-10T13:25+09:00"
   }
  },
  "follow": {
@@ -502,122 +512,6 @@
  },
  "events": [
   {
-   "id": "liquid:salasa_20261104",
-   "venue": "liquid",
-   "date": "2026-11-04",
-   "url": "https://www.liquidroom.net/schedule/salasa_20261104",
-   "title": "さらさ — LIVE BLUESY TOUR 2026",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "さらさ",
-    "AAAMYYY"
-   ],
-   "text": "さらさ — LIVE BLUESY TOUR 2026\nさらさ / AAAMYYY",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:らぶこん-vol-78〜ハロウィン自由仮装公演〜-1部",
-   "venue": "oeast",
-   "date": "2026-11-04",
-   "url": "https://shibuya-o.com/east/schedule/%e3%82%89%e3%81%b6%e3%81%93%e3%82%93-vol-78%e3%80%9c%e3%83%8f%e3%83%ad%e3%82%a6%e3%82%a3%e3%83%b3%e8%87%aa%e7%94%b1%e4%bb%ae%e8%a3%85%e5%85%ac%e6%bc%94%e3%80%9c-1%e9%83%a8/",
-   "title": "#らぶこん vol.78〜ハロウィン自由仮装公演〜 【1部】",
-   "open": "12:00",
-   "genres": [],
-   "lineup": [
-    "#らぶしっく"
-   ],
-   "text": "#らぶこん vol.78〜ハロウィン自由仮装公演〜 【1部】\n#らぶしっく",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:らぶこん-vol-78〜ハロウィン自由仮装公演〜-2部",
-   "venue": "oeast",
-   "date": "2026-11-04",
-   "url": "https://shibuya-o.com/east/schedule/%e3%82%89%e3%81%b6%e3%81%93%e3%82%93-vol-78%e3%80%9c%e3%83%8f%e3%83%ad%e3%82%a6%e3%82%a3%e3%83%b3%e8%87%aa%e7%94%b1%e4%bb%ae%e8%a3%85%e5%85%ac%e6%bc%94%e3%80%9c-2%e9%83%a8/",
-   "title": "#らぶこん vol.78〜ハロウィン自由仮装公演〜 【2部】",
-   "open": "17:15",
-   "genres": [],
-   "lineup": [
-    "#らぶしっく"
-   ],
-   "text": "#らぶこん vol.78〜ハロウィン自由仮装公演〜 【2部】\n#らぶしっく",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15112",
-   "venue": "unit",
-   "date": "2026-11-04",
-   "url": "https://www.unit-tokyo.com/schedule/15112/",
-   "title": "TRiDENT × Faulieu.",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "TRiDENT",
-    "Faulieu."
-   ],
-   "text": "TRiDENT × Faulieu.\nTRiDENT / Faulieu.",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:110426",
-   "venue": "womb",
-   "date": "2026-11-04",
-   "url": "https://www.womb.co.jp/ja/events/110426",
-   "title": "WTW",
-   "open": "23:00",
-   "genres": [
-    "House",
-    "Tech House"
-   ],
-   "lineup": [
-    "SHOTARO MAEDA",
-    "ISPA",
-    "HERO",
-    "AYA MURAMATSU",
-    "YUKI"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020117",
-   "venue": "www",
-   "date": "2026-11-04",
-   "url": "https://www-shibuya.jp/schedule/020117.php",
-   "title": "DIVA LIVE: ゆっきゅん / SPECIAL DIVA GUEST: オダウエダ — ゆっきゅん presents DIVA&YOU「PRETTY DIVA SOLDIER XXXXXL」",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "DIVA LIVE: ゆっきゅん",
-    "SPECIAL DIVA GUEST: オダウエダ"
-   ],
-   "text": "DIVA LIVE: ゆっきゅん / SPECIAL DIVA GUEST: オダウエダ",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019609",
-   "venue": "www",
-   "date": "2026-11-04",
-   "url": "https://www-shibuya.jp/schedule/019609.php",
-   "title": "The Master Musicians of Joujouka — The Master Musicians of Joujouka in Tokyo",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "The Master Musicians of Joujouka"
-   ],
-   "text": "The Master Musicians of Joujouka — The Master Musicians of Joujouka in Tokyo\nThe Master Musicians of Joujouka",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
    "id": "dommune:2026-110501",
    "venue": "dommune",
    "date": "2026-11-05",
@@ -755,7 +649,7 @@
    "date": "2026-11-05",
    "url": "https://zerotokyo.jp/event/doors-1105/",
    "title": "DOORS",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hip Hop",
     "House",
@@ -781,7 +675,7 @@
     "vibes up : COMET",
     "Nikkie100%"
    ],
-   "text": "[B3 RING]\nMizuyo / DJ BAKU / Sho Sho / Leefia / STACK\n[B2 BOX]\naruto / CUGV / tane / J1nu / KON•D\n[B2 R BAR]\n-LIVE-\nNARSE CREW / FullMooN\n-DJ-\nLuna / vanilla boy / KITASAN / Shu\n[B1 TERRACE]\n– 鳴 –\nYohji Igarashi＆ecec / Yujiiiwada (jackpot) / AKARI＆Sugar High＆ryuu / fkdrrr &DJ Real Life / RAT\nvibes up : COMET / Nikkie100%\n[OTHER]\n【倉庫0】\ndrive true\nDOORS",
+   "text": "11PM\n[B3 RING]\nMizuyo / DJ BAKU / Sho Sho / Leefia / STACK\n[B2 BOX]\naruto / CUGV / tane / J1nu / KON•D\n[B2 R BAR]\n-LIVE-\nNARSE CREW / FullMooN\n-DJ-\nLuna / vanilla boy / KITASAN / Shu\n[B1 TERRACE]\n– 鳴 –\nYohji Igarashi＆ecec / Yujiiiwada (jackpot) / AKARI＆Sugar High＆ryuu / fkdrrr &DJ Real Life / RAT\nvibes up : COMET / Nikkie100%\n[OTHER]\n【倉庫0】\ndrive true\nDOORS",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
   },
@@ -1000,7 +894,7 @@
    "date": "2026-11-06",
    "url": "https://zerotokyo.jp/event/cybertokyo-1106/",
    "title": "Cybertokyo",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix"
    ],
@@ -1017,7 +911,7 @@
     "SteffenYoshiki",
     "itsuki nakanishi"
    ],
-   "text": "[B4 Z HALL]\nVJ：Q昆 / Chlumi / Syoronpo.\n[B3 RING]\nSHACHI / EAERAN / killwiz / utumiyqcom / awasetsu mona / N33T+Doda / 前澤 / あたし(DJ SET) / Doda\n[B2 BOX]\nhirihiri / KAJI(DJ) / WATARU / NUU$HI / Mark Robinson\n[B2 R BAR]\nDJ Zanarkand / icesawder / 6do / hara / SteffenYoshiki / itsuki nakanishi\nCybertokyo\n最終LINE UP解禁！\n〈注意事項〉\n【VIP特典:出演者サイン入り限定タペストリーについて】\n【VIP特典:東京電脳ハイタッチ会】",
+   "text": "11PM\n[B4 Z HALL]\nVJ：Q昆 / Chlumi / Syoronpo.\n[B3 RING]\nSHACHI / EAERAN / killwiz / utumiyqcom / awasetsu mona / N33T+Doda / 前澤 / あたし(DJ SET) / Doda\n[B2 BOX]\nhirihiri / KAJI(DJ) / WATARU / NUU$HI / Mark Robinson\n[B2 R BAR]\nDJ Zanarkand / icesawder / 6do / hara / SteffenYoshiki / itsuki nakanishi\nCybertokyo\n最終LINE UP解禁！\n〈注意事項〉\n【VIP特典:出演者サイン入り限定タペストリーについて】\n【VIP特典:東京電脳ハイタッチ会】",
    "price": "入場順：VIP→PRIORITY→ADV→当日券DOOR / DOOR：¥6,500-（別途1ドリンク代） / ADV：¥5,500-（別途1ドリンク代） / PRIORITY TICKET : ¥10,000-（別途1ドリンク代） (優先入場・Cybertokyo限定ステッカー付き・入場料金含む) / VIP TICKET：¥20,000-（別途1ドリンク代） (優先入場・Cybertokyo限定ステッカー付き・出演者サイン入り限定グッズ・東京電脳ハイタッチ会参加) / 整列開始：10PM / ※各種優待対象外",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -1210,13 +1104,13 @@
    "date": "2026-11-07",
    "url": "https://zerotokyo.jp/event/yonaguni-fiesta-1107/",
    "title": "YONAGUNI FIESTA",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix",
     "Reggaeton"
    ],
    "lineup": [],
-   "text": "[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS / LATIN HITS / ALL MIX〉\nCYBERJAPAN DANCERS：MIYURI / MINAMI\n[B3 RING]\n〈GLOBAL TOP HITS / BACHATA / SALSA / MERENGUE / DEMBOW / BRAZILIAN FUNK〉\nYONAGUNI FIESTA\n💎 VIP RESERVATION\nFor VIP reservations, please check our website.",
+   "text": "11PM\n[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS / LATIN HITS / ALL MIX〉\nCYBERJAPAN DANCERS：MIYURI / MINAMI\n[B3 RING]\n〈GLOBAL TOP HITS / BACHATA / SALSA / MERENGUE / DEMBOW / BRAZILIAN FUNK〉\nYONAGUNI FIESTA\n💎 VIP RESERVATION\nFor VIP reservations, please check our website.",
    "price": "WOMEN：¥3,000- / MEN：¥4,000- / FASTPASS TICKET： / WOMEN：¥2,500- (優先入場・入場料金含む) / MEN：¥3,500- (優先入場・入場料金含む) / 整列開始：10PM / ※各種優待対象外",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -1352,7 +1246,7 @@
    "date": "2026-11-08",
    "url": "https://zerotokyo.jp/event/drop-the-beat-1108/",
    "title": "DROP THE BEAT",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hip Hop",
     "House",
@@ -1391,7 +1285,7 @@
     "YUCO",
     "YOSHIKI"
    ],
-   "text": "[B3 RING]\n〈OPEN FORMAT〉\nLIVE：Nia Varan / Marco / 404ghostboy / HADES\nDJ：MAGOLLA / KENNY / IORI / LIL HAPPY / Mike / Guy / Akira\nPOP UP：R1ØT HØL1C\n[B2 BOX]\n〈HIP HOP〉\n-INFINITY EXTRA-\nBIRTHDAY PICK UP LIVE：CR.GAEL / Neejas Rala / P-three\nLIVE：kanbow / Laimu.\nDJ：BUMP / RIKU / JOTARO / NOB / MUN\n[B2 R BAR]\n〈HOUSE / TECH HOUSE / TECHNO〉\n-CRUCIAL SOUND-\nDJ：HARUWA / ARIEL / SIMON POP / JENGA / O2 / LUCAS\n[B1 TERRACE]\n〈OPEN FORMAT〉\nDJ：YUCO / YOSHIKI / IORI / LIL HAPPY\nDROP THE BEAT",
+   "text": "11PM\n[B3 RING]\n〈OPEN FORMAT〉\nLIVE：Nia Varan / Marco / 404ghostboy / HADES\nDJ：MAGOLLA / KENNY / IORI / LIL HAPPY / Mike / Guy / Akira\nPOP UP：R1ØT HØL1C\n[B2 BOX]\n〈HIP HOP〉\n-INFINITY EXTRA-\nBIRTHDAY PICK UP LIVE：CR.GAEL / Neejas Rala / P-three\nLIVE：kanbow / Laimu.\nDJ：BUMP / RIKU / JOTARO / NOB / MUN\n[B2 R BAR]\n〈HOUSE / TECH HOUSE / TECHNO〉\n-CRUCIAL SOUND-\nDJ：HARUWA / ARIEL / SIMON POP / JENGA / O2 / LUCAS\n[B1 TERRACE]\n〈OPEN FORMAT〉\nDJ：YUCO / YOSHIKI / IORI / LIL HAPPY\nDROP THE BEAT",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -1968,7 +1862,7 @@
    "date": "2026-11-12",
    "url": "https://zerotokyo.jp/event/aureka006_1112/",
    "title": "AUREKA:006",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Bass",
     "House",
@@ -1994,7 +1888,7 @@
     "Dom",
     "nonlize"
    ],
-   "text": "[B3 RING]\n〈UKG / BASS〉\nGenick B2B VECSILLE / NOWAY* / Yess B2B 2swing / SKYTOPIA / EA / NOIA\nVJ : FiicA\n[B2 R BAR]\n〈JUNGLE / BASS〉\nHALU / ITSUKI B2B Ginji / Koala / Andres Kenji / OY / 多様な価値観\n[B1 TERRACE]\n〈HOUSE / TECHNO〉\nTAICHOU / Ririko / mah-ble soda / Dom / nonlize\nAUREKA:006",
+   "text": "11PM\n[B3 RING]\n〈UKG / BASS〉\nGenick B2B VECSILLE / NOWAY* / Yess B2B 2swing / SKYTOPIA / EA / NOIA\nVJ : FiicA\n[B2 R BAR]\n〈JUNGLE / BASS〉\nHALU / ITSUKI B2B Ginji / Koala / Andres Kenji / OY / 多様な価値観\n[B1 TERRACE]\n〈HOUSE / TECHNO〉\nTAICHOU / Ririko / mah-ble soda / Dom / nonlize\nAUREKA:006",
    "price": "DOOR : ￥2,500- / ADV : ￥1,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -2255,7 +2149,7 @@
    "date": "2026-11-13",
    "url": "https://zerotokyo.jp/event/bunker-1113/",
    "title": "BUNKER",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hard Techno",
     "Techno"
@@ -2284,7 +2178,7 @@
     "YUNA",
     "Yunamix"
    ],
-   "text": "[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-BUNKER-\nDJ：CHIKA / MUSCLE∞BROTHERS / REON / YUXI\nDANCERS：SHERI / Lune\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / AIKA\n[B4F ENTER]\nDJ：ALAS / MALBO / RENA / SONATA\n[B3 RING]\n〈HARD TECHNO〉\n-MEDUSA-\nDJ：K4buki / Tota / VÏVÏ / Lauwend / RW\n[B2 BOX]\n〈TECHNO〉\n-ENOC-\nDJ：SATELLA / LYOM / CALAVERA / SOLUNA\n[B2 R BAR]\nDJ：LAVA / TENJU / VINCENT FAVARD / YUNA / Yunamix\nBUNKER\nABOUT\nhttps://www.instagram.com/bunker.tokyo/?hl=ja",
+   "text": "11PM\n[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-BUNKER-\nDJ：CHIKA / MUSCLE∞BROTHERS / REON / YUXI\nDANCERS：SHERI / Lune\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / AIKA\n[B4F ENTER]\nDJ：ALAS / MALBO / RENA / SONATA\n[B3 RING]\n〈HARD TECHNO〉\n-MEDUSA-\nDJ：K4buki / Tota / VÏVÏ / Lauwend / RW\n[B2 BOX]\n〈TECHNO〉\n-ENOC-\nDJ：SATELLA / LYOM / CALAVERA / SOLUNA\n[B2 R BAR]\nDJ：LAVA / TENJU / VINCENT FAVARD / YUNA / Yunamix\nBUNKER\nABOUT\nhttps://www.instagram.com/bunker.tokyo/?hl=ja",
    "price": "DOOR：¥4,000- / FASTPASS TICKET：¥3,500-（優先入場・入場料金含む） / 整列開始：10PM / ※各種優待対象外",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -2337,12 +2231,12 @@
    "date": "2026-11-14",
    "url": "https://www.dommune.com/streamings/2026/111401/",
    "title": "｢giegling TOKYO - OPENING AT PBOX, DOMMUNE」（配信無）",
-   "open": "2026/11/14 12:00",
+   "open": "12:00",
    "genres": [],
    "lineup": [
     "Tobias.(live"
    ],
-   "text": "",
+   "text": "2026/11/14 12:00",
    "venue_name": "DOMMUNE",
    "first_seen": null
   },
@@ -2542,7 +2436,7 @@
    "date": "2026-11-14",
    "url": "https://zerotokyo.jp/event/favela-fest-1114/",
    "title": "FAVELA MEGA",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Brazilian",
     "Latin"
@@ -2557,7 +2451,7 @@
     "DJ Juanma",
     "DJ Soly"
    ],
-   "text": "[B4 Z HALL]\n〈Reggaeton / Brazilian Funk / International Hits / Bachata / Salsa / Merengue / Dembow〉\nDJs：DJ Pako / DJ Junnin / DJ Iwata / DJ Kia\nCYBERJAPAN DANCERS：ENA / MIYURI\n[B3 RING]\n〈Electro Latino / All Mix / American & International Hits〉\nDJs：DJ Pako / DJ Kia / DJ Kurato\n[B2 R BAR]\n〈Bachata / Salsa / Merengue / International Hits / Classic Reggaeton / Regional Mexican Music〉\nDJs：DJ Juanma / DJ Soly / DJ Kurato\nFAVELA MEGA\nFAVELA MEGA presents LATIN MATCH PARTY",
+   "text": "11PM\n[B4 Z HALL]\n〈Reggaeton / Brazilian Funk / International Hits / Bachata / Salsa / Merengue / Dembow〉\nDJs：DJ Pako / DJ Junnin / DJ Iwata / DJ Kia\nCYBERJAPAN DANCERS：ENA / MIYURI\n[B3 RING]\n〈Electro Latino / All Mix / American & International Hits〉\nDJs：DJ Pako / DJ Kia / DJ Kurato\n[B2 R BAR]\n〈Bachata / Salsa / Merengue / International Hits / Classic Reggaeton / Regional Mexican Music〉\nDJs：DJ Juanma / DJ Soly / DJ Kurato\nFAVELA MEGA\nFAVELA MEGA presents LATIN MATCH PARTY",
    "price": "DOOR：¥4,000- / EARLY BIRD：¥2,500-（優先入場・入場料金含む）※SOLD OUT / FASTPASS TICKET：¥3,500-（優先入場・入場料金含む） / 整列開始：10PM / ※各種優待対象外",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -2649,7 +2543,7 @@
    "date": "2026-11-15",
    "url": "https://zerotokyo.jp/event/boubaku-1115/",
    "title": "暴爆.vol零",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix"
    ],
@@ -2663,7 +2557,7 @@
     "多分悪魔が",
     "osushidayo"
    ],
-   "text": "[B3 RING]\nVJ：A-beer / RakuLogic / Yajim.\n[B2 BOX]\n[B2 R BAR]\n[B1 TERRACE]\nNOIA / Ba-Chi- / K∀EDE / HiYOCO / RuuChan / elv3tty / 多分悪魔が / osushidayo\n暴爆.vol零",
+   "text": "11PM\n[B3 RING]\nVJ：A-beer / RakuLogic / Yajim.\n[B2 BOX]\n[B2 R BAR]\n[B1 TERRACE]\nNOIA / Ba-Chi- / K∀EDE / HiYOCO / RuuChan / elv3tty / 多分悪魔が / osushidayo\n暴爆.vol零",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -3307,7 +3201,7 @@
    "date": "2026-11-19",
    "url": "https://zerotokyo.jp/event/coincidence-1119/",
    "title": "COINCIDENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix",
     "Hip Hop",
@@ -3347,7 +3241,7 @@
     "GUM",
     "HARUTO"
    ],
-   "text": "[B3 RING]\n〈ALL MIX〉\nGUEST DJ：YUTARO\nDJ：SHUN-SHUN / NOGU / MOTOMICHI / HALU / JET / YOPITCH\nMC：MC NON.\nDANCERS：CHISA / Rui\nParty Queen Tokyo DANCERS：ERIKA / MAMI\n[B2 BOX]\n〈HARD TECHNO / ELECTRO〉\n-Mutation-\n108 / ERR / TAKUMI / IPPU / Meeti / TAEPYONG / Seth / LΞMΞ\n[B2 R BAR]\n〈HOUSE / TECHNO〉\n-VIBRIBA-\nDJ：YUKINO / Kenskzm / DADO B2B etomo / GIRL / non / fuma / CH1KA / HALTZ\n[B1 TERRACE]\n〈HIPHOP / LATIN / POPS〉\nDJ：HEARTLESS / SHINTARO / NASA / Kon / GUM / HARUTO\n[OTHER]\nPromoter：AKILA LAMODA\nCOINCIDENCE",
+   "text": "11PM\n[B3 RING]\n〈ALL MIX〉\nGUEST DJ：YUTARO\nDJ：SHUN-SHUN / NOGU / MOTOMICHI / HALU / JET / YOPITCH\nMC：MC NON.\nDANCERS：CHISA / Rui\nParty Queen Tokyo DANCERS：ERIKA / MAMI\n[B2 BOX]\n〈HARD TECHNO / ELECTRO〉\n-Mutation-\n108 / ERR / TAKUMI / IPPU / Meeti / TAEPYONG / Seth / LΞMΞ\n[B2 R BAR]\n〈HOUSE / TECHNO〉\n-VIBRIBA-\nDJ：YUKINO / Kenskzm / DADO B2B etomo / GIRL / non / fuma / CH1KA / HALTZ\n[B1 TERRACE]\n〈HIPHOP / LATIN / POPS〉\nDJ：HEARTLESS / SHINTARO / NASA / Kon / GUM / HARUTO\n[OTHER]\nPromoter：AKILA LAMODA\nCOINCIDENCE",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -3647,7 +3541,7 @@
    "date": "2026-11-20",
    "url": "https://zerotokyo.jp/event/giga-1120/",
    "title": "GIGA [-0] “HARD TRANCE RESURRECTION”",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hard Trance"
    ],
@@ -3670,7 +3564,7 @@
     "GULD",
     "PSYCHEDELIC"
    ],
-   "text": "[B4 Z HALL]\nYOJI BIOMEHANIKA / SCOT PROJECT\nVIDEO ART：HIWANKER\nDANCERS：momoMc / Jacky\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n〈HOUSE / TECHNO〉\nRICECAKE / HATSUYUKI / Hisappi / Krankent / MAHIRU MORISAKI / TakaoSun / 25Bubby / kensei\n[B3 RING]\n“viva D/N/A”\nYOJI BIOMEHANIKA / ZK (ZOOK) / MORPHONICS / DJ CHUCKY / GULD\n[B1 TERRACE]\n〈TRANCE / PSYCHEDELIC〉\n綾瀬凛 / Araki (JzTrance/Spacedock/PublicBetaJapan) / RANRAN / CHI-YAN / 舞音 / OJ3 / CHORDTUNEZ / MonЯoe\nGIGA [-0] “HARD TRANCE RESURRECTION”\n伝説のビッグパーティー「GIGA」がZEROTOKYOに降臨！\nハードトランスの巨星 YOJI BIOMEHANIKA × SCOT PROJECT、奇跡の再共演が実現！\nThe myth of -0\n【B3F RING: “viva D/N/A”】",
+   "text": "11PM\n[B4 Z HALL]\nYOJI BIOMEHANIKA / SCOT PROJECT\nVIDEO ART：HIWANKER\nDANCERS：momoMc / Jacky\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n〈HOUSE / TECHNO〉\nRICECAKE / HATSUYUKI / Hisappi / Krankent / MAHIRU MORISAKI / TakaoSun / 25Bubby / kensei\n[B3 RING]\n“viva D/N/A”\nYOJI BIOMEHANIKA / ZK (ZOOK) / MORPHONICS / DJ CHUCKY / GULD\n[B1 TERRACE]\n〈TRANCE / PSYCHEDELIC〉\n綾瀬凛 / Araki (JzTrance/Spacedock/PublicBetaJapan) / RANRAN / CHI-YAN / 舞音 / OJ3 / CHORDTUNEZ / MonЯoe\nGIGA [-0] “HARD TRANCE RESURRECTION”\n伝説のビッグパーティー「GIGA」がZEROTOKYOに降臨！\nハードトランスの巨星 YOJI BIOMEHANIKA × SCOT PROJECT、奇跡の再共演が実現！\nThe myth of -0\n【B3F RING: “viva D/N/A”】",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -3970,7 +3864,7 @@
    "date": "2026-11-21",
    "url": "https://zerotokyo.jp/event/gold-disc-1121/",
    "title": "GOLD DISC",
-   "open": "DAY : OPEN 2PM CLOSE 9PM NIGHT : OPEN 11PM CLOSE AM4:30",
+   "open": "14:00",
    "genres": [
     "All Mix"
    ],
@@ -3994,7 +3888,7 @@
     "naePi-YO",
     "MEEYVNG"
    ],
-   "text": "[B4 Z HALL]\n-DAY-\n(A to Z)\nVJ：watakemi / yaT0o0\nLighting：huez\n-NIGHT-\nBANVOX / gaburyu / KOTONOHOUSE / KMNZ / PSYQUI / TeddyLoid / YUC’e / 理芽\n(A to Z)\nVJ：Naohiro Yako / Syoronpo.\nLighting：huez\n[B4F ENTER]\n-DAY-\n(A to Z)\n-NIGHT-\nnotbell1 / PAPPY LOVE / PHATMAN / SDF / なるせり\n(A to Z)\n[B3 RING]\n-DAY-\n(A to Z)\nVJ：Yajim. / ムラタナナ\n-NIGHT-\nCRAZYHYUGA / DJ Heero Yuy / HEAVEN’S GATE CREW / picco / SPRAYBOX -DJ SET- / VOLTA / ケンモチヒデフミ\n(A to Z)\nVJ：Aya-num / naporitan\n[B2 BOX]\n-DAY-\n(A to Z)\n-NIGHT-\n(A to Z)\n[B2 R BAR]\n-DAY-\n(A to Z)\n-NIGHT-\nBatsu / Buddha Machine × Sigma-T × SKYTOPIA × tsumi / DJ Shimamura / Hylen / あたたかい水族館 / 水槽 -DJ SET- / 前澤\n(A to Z)\n[B1 TERRACE]\n-NIGHT-\nclt / DMAUX / KO1ONE / naePi-YO / MEEYVNG\n(A to Z)\n[OTHER]\n-DAY-\n【namco TOKYO】\n(A to Z)\nVJ：RakuLogic\n【KABUKICHO TOWER STAGE】\nBatsu / BUDDHAHOUSE / DJ Heero Yuy / hara / KOTONOHOUSE / WATARU / ヒラテマリノ(DMC champion)\n(A to Z)\nGOLD DISC\nフルラインナップ発表！\nZEROTOKYOの看板イベント【GOLD DISC】、初のDAY & NIGHT開催！\n【DAY】Zepp Shinjuku , namco TOKYO , and more\n【NIGHT】ZEROTOKYO\n【注意】",
+   "text": "DAY : OPEN 2PM CLOSE 9PM NIGHT : OPEN 11PM CLOSE AM4:30\n[B4 Z HALL]\n-DAY-\n(A to Z)\nVJ：watakemi / yaT0o0\nLighting：huez\n-NIGHT-\nBANVOX / gaburyu / KOTONOHOUSE / KMNZ / PSYQUI / TeddyLoid / YUC’e / 理芽\n(A to Z)\nVJ：Naohiro Yako / Syoronpo.\nLighting：huez\n[B4F ENTER]\n-DAY-\n(A to Z)\n-NIGHT-\nnotbell1 / PAPPY LOVE / PHATMAN / SDF / なるせり\n(A to Z)\n[B3 RING]\n-DAY-\n(A to Z)\nVJ：Yajim. / ムラタナナ\n-NIGHT-\nCRAZYHYUGA / DJ Heero Yuy / HEAVEN’S GATE CREW / picco / SPRAYBOX -DJ SET- / VOLTA / ケンモチヒデフミ\n(A to Z)\nVJ：Aya-num / naporitan\n[B2 BOX]\n-DAY-\n(A to Z)\n-NIGHT-\n(A to Z)\n[B2 R BAR]\n-DAY-\n(A to Z)\n-NIGHT-\nBatsu / Buddha Machine × Sigma-T × SKYTOPIA × tsumi / DJ Shimamura / Hylen / あたたかい水族館 / 水槽 -DJ SET- / 前澤\n(A to Z)\n[B1 TERRACE]\n-NIGHT-\nclt / DMAUX / KO1ONE / naePi-YO / MEEYVNG\n(A to Z)\n[OTHER]\n-DAY-\n【namco TOKYO】\n(A to Z)\nVJ：RakuLogic\n【KABUKICHO TOWER STAGE】\nBatsu / BUDDHAHOUSE / DJ Heero Yuy / hara / KOTONOHOUSE / WATARU / ヒラテマリノ(DMC champion)\n(A to Z)\nGOLD DISC\nフルラインナップ発表！\nZEROTOKYOの看板イベント【GOLD DISC】、初のDAY & NIGHT開催！\n【DAY】Zepp Shinjuku , namco TOKYO , and more\n【NIGHT】ZEROTOKYO\n【注意】",
    "price": "- DAY - / DOOR：¥5,000＋別途1D / FASTPASS TICKET：¥4,500＋別途1D（優先入場・入場料金含む）※SOLD OUT / - NIGHT - / DOOR：¥4.500- / FASTPASS TICKET：¥4,000-（優先入場・入場料金含む） / ※各種優待対象外",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -4242,7 +4136,7 @@
    "date": "2026-11-22",
    "url": "https://zerotokyo.jp/event/the-gong-1122/",
    "title": "THE GONG",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hip Hop",
     "House",
@@ -4271,7 +4165,7 @@
     "XUNA",
     "YESBØWY"
    ],
-   "text": "[B4 Z HALL]\n-FULL HOUSE-\nSAMO / YUVIE / issa / kengotaki / TAKENOKO / cazbow / nazanael\n-HHbush-\nandy toy store\nNeibiss\nziproom\npurehurts2001\n[B4F ENTER]\nKOF / SULLEN / YANSEI / YASDUB\n[B2 R BAR]\n-Wahgwaan Kacha-\nKacha Kacha × Wahgwaan cafe\nMoEPiKA / RONCY / ShioriyBradshaw / XUNA / YESBØWY\n[OTHER]\n-FOOD-\ndrive true\n-VJ-\nRYUTARO KOBAYASHI\nTHE GONG\ndrive-true presents\nNO BORDERS. JUST MUSIC, FOOD & CULTURE.",
+   "text": "11PM\n[B4 Z HALL]\n-FULL HOUSE-\nSAMO / YUVIE / issa / kengotaki / TAKENOKO / cazbow / nazanael\n-HHbush-\nandy toy store\nNeibiss\nziproom\npurehurts2001\n[B4F ENTER]\nKOF / SULLEN / YANSEI / YASDUB\n[B2 R BAR]\n-Wahgwaan Kacha-\nKacha Kacha × Wahgwaan cafe\nMoEPiKA / RONCY / ShioriyBradshaw / XUNA / YESBØWY\n[OTHER]\n-FOOD-\ndrive true\n-VJ-\nRYUTARO KOBAYASHI\nTHE GONG\ndrive-true presents\nNO BORDERS. JUST MUSIC, FOOD & CULTURE.",
    "price": "DOOR：¥3,500- / ADV：¥2,000-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -5155,12 +5049,12 @@
    "date": "2026-11-26",
    "url": "https://zerotokyo.jp/event/viral_1126/",
    "title": "VIRAL",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix"
    ],
    "lineup": [],
-   "text": "[OTHER]\n【LINEUP】\nVJ : Saina\nand more!!\nVIRAL\n第二弾ラインナップ発表！",
+   "text": "11PM\n[OTHER]\n【LINEUP】\nVJ : Saina\nand more!!\nVIRAL\n第二弾ラインナップ発表！",
    "price": "DOOR : ￥2,500- / ADV : ￥1,000-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -5447,7 +5341,7 @@
    "date": "2026-11-27",
    "url": "https://zerotokyo.jp/event/neon-stars-1127/",
    "title": "NEON STARS Vol.04",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Bass",
     "Open Format",
@@ -5478,7 +5372,7 @@
     "TGER",
     "YOPITCH"
    ],
-   "text": "[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nDJ：N² / OTA / Seimei B2B Carpainter / VECSILLE / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Melodic Bass〉\n-Between Dreams-\nDJ：EPHYRA / fukuichi / ish! / Kazukino b2b kzero / knell / SLEEPY HEVD / Yakumob2b Skynap / ZI:AE (A to Z)\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\nGUEST DJ：TAKUMA / NAGISA\nDJ：RYO2 / HIRAGY / RION / NANAMI / MYUMYU / AOI\n[B2 BOX]\n〈TECHNO〉\nDJ：綾瀬凛 / TAIYO(跳梁跋扈) / ramu / Ryuga Nomoto (Ginza member) / NOIA / ama / æ-chan / MINORU / AMANE\n[B2 R BAR]\n〈OPEN FORMAT〉\nDJ：Zen Masuta / SHINTARO / HATSUYUKI / Kenskzm / FUMI / TGER / YOPITCH\n[B1 TERRACE]\n〈HOUSE〉\nNEON STARS Vol.04\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nDJ：N² / OTA / Seimei B2B Carpainter / VECSILLE / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Melodic Bass〉\n-Between Dreams-\nDJ：EPHYRA / fukuichi / ish! / Kazukino b2b kzero / knell / SLEEPY HEVD / Yakumob2b Skynap / ZI:AE (A to Z)\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\nGUEST DJ：TAKUMA / NAGISA\nDJ：RYO2 / HIRAGY / RION / NANAMI / MYUMYU / AOI\n[B2 BOX]\n〈TECHNO〉\nDJ：綾瀬凛 / TAIYO(跳梁跋扈) / ramu / Ryuga Nomoto (Ginza member) / NOIA / ama / æ-chan / MINORU / AMANE\n[B2 R BAR]\n〈OPEN FORMAT〉\nDJ：Zen Masuta / SHINTARO / HATSUYUKI / Kenskzm / FUMI / TGER / YOPITCH\n[B1 TERRACE]\n〈HOUSE〉\nNEON STARS Vol.04\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
    "price": "DOOR：¥3,500- / DOOR U-25：¥2,500- / FASTPASS TICKET：¥2,500-（優先入場・入場料金含む） / U-25 TICKET：¥2,000- (優先入場・入場料金含む) / ※U-25 TICKET / 2026年11月27日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -5840,7 +5734,7 @@
    "date": "2026-11-28",
    "url": "https://zerotokyo.jp/event/locker-room-1128/",
    "title": "Locker Room feat. DAISY",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hard Techno",
     "Techno"
@@ -5869,7 +5763,7 @@
     "fuji",
     "Chiharu"
    ],
-   "text": "[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-Locker Room-\nSPECIAL GUEST：DAISY\nDJ：DALJAE / KLYDE / STRATAH / INRIKUX\nVJ：Hatoto\nDANCERS：momoMc / AYA AVA\nCYBERJAPAN DANCERS：MIYURI / KYRIE / MINAMI / KURUMI\n[B4F ENTER]\n〈GROOVE / TECHNO〉\nDJ：OGOO / RE:ON / CALAVERA / SOLUNA\n[B3 RING]\n〈HARD TECHNO / TECHNO〉\nDJ：HOTARU / KATSU / KURU / KYUUU / YOXIKI (A-Z)\n[B2 R BAR]\n〈HIPHOP / ALL MIX〉\nDJ：NICORINA (MPC LIVE & DJ SET) / ROVA / HATSUYUKI / SATOSHI / SHUKI / BUMP / Nana-KO / ESTIL / Lapin\n[B1 TERRACE]\n〈HOUSE〉\nDJ：8号 / MeO / MAHIRU MORISAKI / SHIGEKI NISHIKAWA / MAKON / fuji / Chiharu\nLocker Room feat. DAISY\nハードテクノパーティー「Locker Room」にイタリアの新星ハードテクノ・アシッドテクノDJ「DAISY」が来日!!",
+   "text": "11PM\n[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-Locker Room-\nSPECIAL GUEST：DAISY\nDJ：DALJAE / KLYDE / STRATAH / INRIKUX\nVJ：Hatoto\nDANCERS：momoMc / AYA AVA\nCYBERJAPAN DANCERS：MIYURI / KYRIE / MINAMI / KURUMI\n[B4F ENTER]\n〈GROOVE / TECHNO〉\nDJ：OGOO / RE:ON / CALAVERA / SOLUNA\n[B3 RING]\n〈HARD TECHNO / TECHNO〉\nDJ：HOTARU / KATSU / KURU / KYUUU / YOXIKI (A-Z)\n[B2 R BAR]\n〈HIPHOP / ALL MIX〉\nDJ：NICORINA (MPC LIVE & DJ SET) / ROVA / HATSUYUKI / SATOSHI / SHUKI / BUMP / Nana-KO / ESTIL / Lapin\n[B1 TERRACE]\n〈HOUSE〉\nDJ：8号 / MeO / MAHIRU MORISAKI / SHIGEKI NISHIKAWA / MAKON / fuji / Chiharu\nLocker Room feat. DAISY\nハードテクノパーティー「Locker Room」にイタリアの新星ハードテクノ・アシッドテクノDJ「DAISY」が来日!!",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / U-25 TICKET：¥2,500- (優先入場・入場料金含む) ※SOLD OUT / ※U-25 TICKET / 2026年11月28日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -6027,7 +5921,7 @@
    "date": "2026-11-29",
    "url": "https://zerotokyo.jp/event/reimei-1129/",
    "title": "REIMEI",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Dubstep",
     "Hard Techno",
@@ -6068,7 +5962,7 @@
     "存在",
     "NOB"
    ],
-   "text": "[B3 RING]\nLIVE：Lisa lil vinci / Jairo nark / ksr:3 / gvsuk / Air J & DIE / Xsisu / SAFUJI / 青鷺 / Eques\nDJ：LEME / YZERO / hanniboy / Zabb / Habe / Zaki\n[B2 BOX]\nLIVE：@jijimad20 / ELLE-IRIS / K1D M00DY / RODAN / IM / Dias / BUTCH / Yverlin / bouzrave / SHivA\nDJ：108 / MEJV / vrownnoise / KEITA / TAKUMI / KANSYA / CAN1NE\n[B2 R BAR]\nDJ：Zaki / KI / plasticdreamworld b2b organ dj / KURU / Hiroto Shioi / masa wrld / 存在 / NOB\n[B1 TERRACE]\nDJ：Little Joint / HARU / $mo€e pa¥nt / Akira makoto / yamato / Josetsu / r19 / rusiii\n[OTHER]\n・MEDIA\nSWAG社会 / hiphop station / HIP HOPディガー / unchaintokyoclub\n・FOOD\nCACTUS CHICHEN\n・POP-UP\n・CAMERA\nmvsavi\n・EDIT\nzer0\n・VJ\nYuki Ogawa\n・SUPPORT\nHABUSH\n・ART WORK\nneoayumu\nREIMEI",
+   "text": "11PM\n[B3 RING]\nLIVE：Lisa lil vinci / Jairo nark / ksr:3 / gvsuk / Air J & DIE / Xsisu / SAFUJI / 青鷺 / Eques\nDJ：LEME / YZERO / hanniboy / Zabb / Habe / Zaki\n[B2 BOX]\nLIVE：@jijimad20 / ELLE-IRIS / K1D M00DY / RODAN / IM / Dias / BUTCH / Yverlin / bouzrave / SHivA\nDJ：108 / MEJV / vrownnoise / KEITA / TAKUMI / KANSYA / CAN1NE\n[B2 R BAR]\nDJ：Zaki / KI / plasticdreamworld b2b organ dj / KURU / Hiroto Shioi / masa wrld / 存在 / NOB\n[B1 TERRACE]\nDJ：Little Joint / HARU / $mo€e pa¥nt / Akira makoto / yamato / Josetsu / r19 / rusiii\n[OTHER]\n・MEDIA\nSWAG社会 / hiphop station / HIP HOPディガー / unchaintokyoclub\n・FOOD\nCACTUS CHICHEN\n・POP-UP\n・CAMERA\nmvsavi\n・EDIT\nzer0\n・VJ\nYuki Ogawa\n・SUPPORT\nHABUSH\n・ART WORK\nneoayumu\nREIMEI",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -6704,6 +6598,21 @@
    "first_seen": null
   },
   {
+   "id": "v2:2026-12-03",
+   "venue": "v2",
+   "date": "2026-12-03",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "DVBBS",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [
+    "DVBBS"
+   ],
+   "text": "DVBBS\nDVBBS",
+   "venue_name": "V2 TOKYO",
+   "first_seen": null
+  },
+  {
    "id": "womb:120326",
    "venue": "womb",
    "date": "2026-12-03",
@@ -6765,7 +6674,7 @@
    "date": "2026-12-03",
    "url": "https://zerotokyo.jp/event/paxproject-1203/",
    "title": "PAXPROJECT",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hip Hop",
     "House",
@@ -6785,7 +6694,7 @@
     "Yackle",
     "TAKERU"
    ],
-   "text": "[B3 RING]\nARASHI x YUUGOH / CUGV / u5 x YIVmilter / XUNA\n[B2 BOX]\nGOD GUYS / bony x YUUGO / MYUMA x ACHIRI / Rat / (NON)\n[B2 R BAR]\nCHIHIRO / Killy / Yackle / TAKERU\n[OTHER]\n【GUEST BARTENDER】\nあきお\nPAXPROJECT",
+   "text": "11PM\n[B3 RING]\nARASHI x YUUGOH / CUGV / u5 x YIVmilter / XUNA\n[B2 BOX]\nGOD GUYS / bony x YUUGO / MYUMA x ACHIRI / Rat / (NON)\n[B2 R BAR]\nCHIHIRO / Killy / Yackle / TAKERU\n[OTHER]\n【GUEST BARTENDER】\nあきお\nPAXPROJECT",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-28"
@@ -7064,7 +6973,7 @@
    "date": "2026-12-04",
    "url": "https://zerotokyo.jp/event/marlon-hoffstadt-1204/",
    "title": "Marlon Hoffstadt",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hard Techno",
     "Rave",
@@ -7089,7 +6998,7 @@
     "B.cee",
     "Ev and more"
    ],
-   "text": "[B4 Z HALL]\nMarlon Hoffstadt / ecec / N² / STRATAH\nVJ：Julius Iwata\nDANCERS：momoMc / Jacky / KATOPE / Kicky\nCYBERJAPAN DANCERS：MIYURI / KYRIE / AIKA / KURUMI\n[B3 RING]\nGT / TECHNO_TARITERU? / YURI VALEN / O.GOO / VÏVÏ\n[B2 BOX]\n〈TECHNO / UKG / BASS〉\nRikk / ramu / NOIA / Omeme_gangimari / O.TAK / Ninja.jp (RAIZEN SPECIAL LIVE SET) / æ-chan / RayMI20\n[B2 R BAR]\n〈OPEN FORMAT〉\n[B1 TERRACE]\n〈HOUSE〉\nBA-CHI- / white / ten / HTK / Seido / B.cee / Ev and more\nMarlon Hoffstadt",
+   "text": "11PM\n[B4 Z HALL]\nMarlon Hoffstadt / ecec / N² / STRATAH\nVJ：Julius Iwata\nDANCERS：momoMc / Jacky / KATOPE / Kicky\nCYBERJAPAN DANCERS：MIYURI / KYRIE / AIKA / KURUMI\n[B3 RING]\nGT / TECHNO_TARITERU? / YURI VALEN / O.GOO / VÏVÏ\n[B2 BOX]\n〈TECHNO / UKG / BASS〉\nRikk / ramu / NOIA / Omeme_gangimari / O.TAK / Ninja.jp (RAIZEN SPECIAL LIVE SET) / æ-chan / RayMI20\n[B2 R BAR]\n〈OPEN FORMAT〉\n[B1 TERRACE]\n〈HOUSE〉\nBA-CHI- / white / ten / HTK / Seido / B.cee / Ev and more\nMarlon Hoffstadt",
    "price": "DOOR：¥6,000- / FASTPASS TICKET：¥5,000-（優先入場・入場料金含む） / GOLD PASS TICKET：¥2,000- / ※前売り券は、12月3日(木)23:59までの販売になります。 / 【GOLD PASS特典】 / ・GOLD PASS TICKETをお持ちの方は、Z HALL DJブース後方ステージエリア入場可能 / ※本チケットは公演チケットではございません。 / ※GOLD PASSの特典の利用には、「FASTPASS TICKET」をご購入していただく必要があります。 / ※GOLD PASS TICKETのみでのご入場はできません。 / ※GOLD PASS TICKETは、いかなる場合でも払い戻しはいたしません。 / ※Z HALL DJブース後方ステージエリアの利用につきまして、貴重品はご自身の責任で管理をお願いいたします。 / 万が一、紛失・盗難等の被害に遭われましても、主催者は一切の責任を負いかねます。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -7358,7 +7267,7 @@
    "date": "2026-12-05",
    "url": "https://zerotokyo.jp/event/trance-essentials-vii-10th/",
    "title": "TRANCE ESSENTIALS presents VII X TOKYO 10th BIRTHDAY WEEKENDER",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Trance"
    ],
@@ -7386,7 +7295,7 @@
     "ONNY",
     "ITZ"
    ],
-   "text": "[B4 Z HALL]\nAVALON / SIMON PATTERSON B2B JOHN ASKEW / DAVID FORBES B2B GREG DOWNEY / DJ 34\nVJ : H2KGRAPHICS\nDANCERS：SHERI / AYA AVA\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n– TCPT presents adrenaline –\nYOSHIMASA / AEMI / Moco-Azzalashi / yossy222 / ERI×2 / G-NAILS / HATSUYUKI\n[B3 RING]\n– TOKYO TRANCE COLLECTIVE feat. TRANCE FAMILY ASIA –\nREMO-CON / TETSUYA / XL (from Myanmar) / Lexii (from Taiwan) / MM (from Hong Kong) / Smash (from Malaysia)\n[B2 BOX]\n– Trance Family Japan presents Trance Classics –\nOCOT / KEN-GEE & Q / O-ZI & DJ NECO / Les tontons tranceurs / aypch\nVJ : Himetya\n[B2 R BAR]\n– TCPT presents abyss –\nBlue-S / BEPPU / ndk / INAGEE / ONNY / ITZ\nTRANCE ESSENTIALS presents VII X TOKYO 10th BIRTHDAY WEEKENDER\n[English]\nHere’s the full lineup announced!\nフルラインナップ発表！",
+   "text": "11PM\n[B4 Z HALL]\nAVALON / SIMON PATTERSON B2B JOHN ASKEW / DAVID FORBES B2B GREG DOWNEY / DJ 34\nVJ : H2KGRAPHICS\nDANCERS：SHERI / AYA AVA\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n– TCPT presents adrenaline –\nYOSHIMASA / AEMI / Moco-Azzalashi / yossy222 / ERI×2 / G-NAILS / HATSUYUKI\n[B3 RING]\n– TOKYO TRANCE COLLECTIVE feat. TRANCE FAMILY ASIA –\nREMO-CON / TETSUYA / XL (from Myanmar) / Lexii (from Taiwan) / MM (from Hong Kong) / Smash (from Malaysia)\n[B2 BOX]\n– Trance Family Japan presents Trance Classics –\nOCOT / KEN-GEE & Q / O-ZI & DJ NECO / Les tontons tranceurs / aypch\nVJ : Himetya\n[B2 R BAR]\n– TCPT presents abyss –\nBlue-S / BEPPU / ndk / INAGEE / ONNY / ITZ\nTRANCE ESSENTIALS presents VII X TOKYO 10th BIRTHDAY WEEKENDER\n[English]\nHere’s the full lineup announced!\nフルラインナップ発表！",
    "price": "DOOR : ￥4,500- / EARLY BIRD : ￥3,000-（優先入場・入場料金含む）※SOLD OUT / FASTPASS TICKET : ￥4,000-（優先入場・入場料金含む） / ※前売り券は、12月5日(土)20:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -7501,7 +7410,7 @@
    "date": "2026-12-06",
    "url": "https://zerotokyo.jp/event/sync-1206/",
    "title": "SYNC.",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Afro / Amapiano",
     "Bass Tech",
@@ -7533,7 +7442,7 @@
     "SOKI",
     "WISK"
    ],
-   "text": "[B3 RING]\nad the blip / BUSTA-ROW / HIRAGY / HISASHI / KEE / MA$A / PHILLY / Rii\n(A to Z)\n[B2 R BAR]\nChin-Nen / EDO / LIL HAPPY / RYO2 / SHIGEKI / TAKUMA / Tomo\n(A to Z)\n[B1 TERRACE]\nEDO / H3R0 / HARUKA / LanN / LIL HAPPY / MA$A / SHIGEKI / SOKI / WISK\n(A to Z)\n[OTHER]\n[ DANCER ]\nKIKKO & Yuna\nand more…\nSYNC.\n🍸 CÎROC SUPPORTED PARTY\nTokyo’s ultimate Sunday night experience.\n// CONCEPT\n// FLOOR DIRECTION\n🔊 B3 : RING [Global Tech Groove]\nGenre : Tech House / Bass Tech / Techno\n🥂 B2 : R BAR [International Anthem]\nGenre : Open Format (Hip Hop / Billboard Pop)\n🌴 B1 : TERRACE [Tribal Rhythm]\nGenre : Latin / Afrobeats",
+   "text": "11PM\n[B3 RING]\nad the blip / BUSTA-ROW / HIRAGY / HISASHI / KEE / MA$A / PHILLY / Rii\n(A to Z)\n[B2 R BAR]\nChin-Nen / EDO / LIL HAPPY / RYO2 / SHIGEKI / TAKUMA / Tomo\n(A to Z)\n[B1 TERRACE]\nEDO / H3R0 / HARUKA / LanN / LIL HAPPY / MA$A / SHIGEKI / SOKI / WISK\n(A to Z)\n[OTHER]\n[ DANCER ]\nKIKKO & Yuna\nand more…\nSYNC.\n🍸 CÎROC SUPPORTED PARTY\nTokyo’s ultimate Sunday night experience.\n// CONCEPT\n// FLOOR DIRECTION\n🔊 B3 : RING [Global Tech Groove]\nGenre : Tech House / Bass Tech / Techno\n🥂 B2 : R BAR [International Anthem]\nGenre : Open Format (Hip Hop / Billboard Pop)\n🌴 B1 : TERRACE [Tribal Rhythm]\nGenre : Latin / Afrobeats",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-22"
@@ -8115,6 +8024,24 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "tk:2026-12-10",
+   "venue": "tk",
+   "date": "2026-12-10",
+   "url": "https://tk-nightclub.com/events/12-10-2/",
+   "title": "THURSDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "THURSDAY\nAVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15395",
    "venue": "unit",
    "date": "2026-12-10",
@@ -8188,7 +8115,7 @@
    "date": "2026-12-10",
    "url": "https://zerotokyo.jp/event/assemble-1210/",
    "title": "Assemble -Rise Of Legends- Vol.2",
-   "open": "【namco TOKYO】 OPEN&START 7PM / CLOSE 10:30PM 【ZEROTOKYO】 OPEN&START 11PM / CLOSE 4:30AM",
+   "open": "19:00",
    "genres": [
     "Bass",
     "Hardcore",
@@ -8207,7 +8134,7 @@
     "SAKO",
     "LiquidDnB"
    ],
-   "text": "[B3 RING]\n〈BASS / HARDCORE〉\nGuest DJ : YASUKI × 6tan/Sixstylez / Matsui.K\n前澤 VS しぐりあ/Sigria / KJ Physical / SDF / 大誤算 / nikoniko\n[B2 BOX]\n〈BASS〉\nGuest DJ : SAKO\n[B2 R BAR]\n〈HOUSE / TECHNO / LiquidDnB〉\n[B1 TERRACE]\n〈J-POP〉\n[OTHER]\n【namco TOKYO】\nAssemble CREW (417 / 87Bk / CRAZYHYUGA / Kijta / R1pq / HiYOCO / SUMI / WizWaz / yooyo)\nAssemble -Rise Of Legends- Vol.2\n学生DJイベント「Assemble」が再びZEROTOKYOを完全テイクオーバー！",
+   "text": "【namco TOKYO】 OPEN&START 7PM / CLOSE 10:30PM 【ZEROTOKYO】 OPEN&START 11PM / CLOSE 4:30AM\n[B3 RING]\n〈BASS / HARDCORE〉\nGuest DJ : YASUKI × 6tan/Sixstylez / Matsui.K\n前澤 VS しぐりあ/Sigria / KJ Physical / SDF / 大誤算 / nikoniko\n[B2 BOX]\n〈BASS〉\nGuest DJ : SAKO\n[B2 R BAR]\n〈HOUSE / TECHNO / LiquidDnB〉\n[B1 TERRACE]\n〈J-POP〉\n[OTHER]\n【namco TOKYO】\nAssemble CREW (417 / 87Bk / CRAZYHYUGA / Kijta / R1pq / HiYOCO / SUMI / WizWaz / yooyo)\nAssemble -Rise Of Legends- Vol.2\n学生DJイベント「Assemble」が再びZEROTOKYOを完全テイクオーバー！",
    "price": "【namco TOKYO】 / DOOR [namco TOKYO] : ￥2,000- (飲み放題付き・ZEROTOKYO入場無料) / ※お支払いはnamco TOKYOとなります。 / ※飲み放題のラストオーダーは22:00となります。 / ※namco TOKYOのリストバンド提示でZEROTOKYOは入場無料となります。 / ※18:00以降、保護者同伴を除く16歳未満のお客様の入場が出来ません。また、22:00以降は保護者の方がいても18歳未満のお客様の入場が出来ません。 / ※20歳未満の者の飲酒は法律で禁止されています。年齢確認をさせていただく場合がございます。 / 【ZEROTOKYO】 / DOOR [ZEROTOKYO] : ￥2,500- / ADV [ZEROTOKYO] : ￥2,000-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -8402,6 +8329,27 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-11",
+   "venue": "tk",
+   "date": "2026-12-11",
+   "url": "https://tk-nightclub.com/events/12-11-2/",
+   "title": "FRIDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "FRIDAY\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:14650",
    "venue": "unit",
    "date": "2026-12-11",
@@ -8414,6 +8362,21 @@
    ],
    "text": "ember to ember\nluvis",
    "venue_name": "UNIT",
+   "first_seen": null
+  },
+  {
+   "id": "v2:2026-12-11",
+   "venue": "v2",
+   "date": "2026-12-11",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "KAGVYA",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [
+    "KAGVYA"
+   ],
+   "text": "KAGVYA\nKAGVYA\nHIPHOP CREW",
+   "venue_name": "V2 TOKYO",
    "first_seen": null
   },
   {
@@ -8544,14 +8507,14 @@
    "date": "2026-12-11",
    "url": "https://zerotokyo.jp/event/yonaguni-fiesta-1211/",
    "title": "YONAGUNI FIESTA",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix",
     "Latin",
     "Reggaeton"
    ],
    "lineup": [],
-   "text": "[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS / LATIN HITS / ALL MIX〉\nCYBERJAPAN DANCERS：MIYURI / KURUMI\n[B3 RING]\n〈GLOBAL TOP HITS / BACHATA / SALSA / MERENGUE / DEMBOW / BRAZILIAN FUNK〉\nYONAGUNI FIESTA\nTOKYOOOOOO!! QUE RETUMBE JAPÓN!!\nLa fiesta latina más grande de Asia regresa a ZEROTOKYO por última vez en este 2026🌎❤️‍🔥\nVamos a hacer que esta última edición del 2026 en ZEROTOKYO sea IMPOSIBLE DE OLVIDAR!😮‍💨🔥\n【ENGLISH】\nTOKYO, LET’S SHAKE SHINJUKU! 🇯🇵🔥\nAsia’s biggest Latin party takes over ZEROTOKYO one last time in 2026🌎❤️‍🔥\nLet’s make our final ZEROTOKYO edition of 2026 IMPOSSIBLE TO FORGET!😮‍💨🔥\n【日本語】\nアジア最大級のラテンパーティーが、2026年最後のZEROTOKYO開催へ！🌎❤️‍🔥",
+   "text": "11PM\n[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS / LATIN HITS / ALL MIX〉\nCYBERJAPAN DANCERS：MIYURI / KURUMI\n[B3 RING]\n〈GLOBAL TOP HITS / BACHATA / SALSA / MERENGUE / DEMBOW / BRAZILIAN FUNK〉\nYONAGUNI FIESTA\nTOKYOOOOOO!! QUE RETUMBE JAPÓN!!\nLa fiesta latina más grande de Asia regresa a ZEROTOKYO por última vez en este 2026🌎❤️‍🔥\nVamos a hacer que esta última edición del 2026 en ZEROTOKYO sea IMPOSIBLE DE OLVIDAR!😮‍💨🔥\n【ENGLISH】\nTOKYO, LET’S SHAKE SHINJUKU! 🇯🇵🔥\nAsia’s biggest Latin party takes over ZEROTOKYO one last time in 2026🌎❤️‍🔥\nLet’s make our final ZEROTOKYO edition of 2026 IMPOSSIBLE TO FORGET!😮‍💨🔥\n【日本語】\nアジア最大級のラテンパーティーが、2026年最後のZEROTOKYO開催へ！🌎❤️‍🔥",
    "price": "DOOR： / WOMEN：¥3,000- / MEN：¥4,000- / FASTPASS TICKET： / WOMEN：¥2,500- (優先入場・入場料金含む) / MEN：¥3,500- (優先入場・入場料金含む) / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-12-08"
@@ -8717,6 +8680,31 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-12",
+   "venue": "tk",
+   "date": "2026-12-12",
+   "url": "https://tk-nightclub.com/events/12-12-2/",
+   "title": "SATURDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "tAisuke",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI",
+    "NIGGY",
+    "RGREY",
+    "MAYUKI"
+   ],
+   "text": "SATURDAY\ntAisuke / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI / NIGGY / RGREY / MAYUKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15321",
    "venue": "unit",
    "date": "2026-12-12",
@@ -8754,6 +8742,21 @@
    ],
    "text": "hardnuts / Le Makeup / safmusic (band set) / blue web. / iga",
    "venue_name": "UNIT",
+   "first_seen": null
+  },
+  {
+   "id": "v2:2026-12-12",
+   "venue": "v2",
+   "date": "2026-12-12",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "DOHA",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [
+    "DOHA"
+   ],
+   "text": "DOHA\nDOHA\nDJ / MUSIC & STAGE DIRECTOR",
+   "venue_name": "V2 TOKYO",
    "first_seen": null
   },
   {
@@ -8834,7 +8837,7 @@
    "date": "2026-12-12",
    "url": "https://zerotokyo.jp/event/mau-p-1212/",
    "title": "SOLID",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "House",
     "Tech House"
@@ -8868,7 +8871,7 @@
     "MELODIC HOUSE & TECHNO",
     "LJ:NeeGo"
    ],
-   "text": "[B4 Z HALL]\n〈TECH HOUSE / HOUSE〉\nMAU P / ALEXANDER M / EIGHT / ANDY DEDE\nVJ：Photone\nDANCERS：momoMc / Jacky / Lune Glitter / SHERI\nCYBERJAPAN DANCERS：MIYURI / KYRIE / MINAMI / KURUMI / MIU / KANA / SONOKA / MOMO\n[B3 RING]\n〈TECH HOUSE / HOUSE〉\nTENJU / ARASHI / KOTONO SHIRAI / HERO / MAREI\n[B2 BOX]\n〈TECHNO〉\nTATSUYA / Kijta / Hisappi / MINORU B2B Nose / CHAOZ / Biscuit Brain / REN® / Hina\n[B2 R BAR]\n〈OPEN FORMAT〉\nMary-chan / HATSUYUKI / CHORDTUNEZ / Kenskzm / P DISK / Yukino Tochibora / MARSH / ISSHIN\n[B1 TERRACE]\n〈HOUSE / TECH HOUSE / MELODIC HOUSE & TECHNO〉\nAY x TAKUTO / Airu x Passion Mod (The Drip House) / Keigo (Small World) / KURIOS / Stev3NN / ZIMA / satoru\nLJ：NeeGo\nSOLID\nハウス〜テックハウスのニューパーティー「SOLID」始動！",
+   "text": "11PM\n[B4 Z HALL]\n〈TECH HOUSE / HOUSE〉\nMAU P / ALEXANDER M / EIGHT / ANDY DEDE\nVJ：Photone\nDANCERS：momoMc / Jacky / Lune Glitter / SHERI\nCYBERJAPAN DANCERS：MIYURI / KYRIE / MINAMI / KURUMI / MIU / KANA / SONOKA / MOMO\n[B3 RING]\n〈TECH HOUSE / HOUSE〉\nTENJU / ARASHI / KOTONO SHIRAI / HERO / MAREI\n[B2 BOX]\n〈TECHNO〉\nTATSUYA / Kijta / Hisappi / MINORU B2B Nose / CHAOZ / Biscuit Brain / REN® / Hina\n[B2 R BAR]\n〈OPEN FORMAT〉\nMary-chan / HATSUYUKI / CHORDTUNEZ / Kenskzm / P DISK / Yukino Tochibora / MARSH / ISSHIN\n[B1 TERRACE]\n〈HOUSE / TECH HOUSE / MELODIC HOUSE & TECHNO〉\nAY x TAKUTO / Airu x Passion Mod (The Drip House) / Keigo (Small World) / KURIOS / Stev3NN / ZIMA / satoru\nLJ：NeeGo\nSOLID\nハウス〜テックハウスのニューパーティー「SOLID」始動！",
    "price": "DOOR：TBA / FASTPASS TICKET：¥6,000-（優先入場・入場料金含む） / PRIORITY TICKET：¥8,000-（優先入場＋最前エリア・入場料金含む) ※SOLD OUT / ※前売り券は、12月11日(金)23:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -8949,6 +8952,28 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-13",
+   "venue": "tk",
+   "date": "2026-12-13",
+   "url": "https://tk-nightclub.com/events/12-13-2/",
+   "title": "SUNDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "SUNDAY\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:14736",
    "venue": "unit",
    "date": "2026-12-13",
@@ -9000,7 +9025,7 @@
    "date": "2026-12-13",
    "url": "https://zerotokyo.jp/event/njp-1213/",
    "title": "NJP",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Afro House",
     "Hip Hop",
@@ -9035,7 +9060,7 @@
     "O2",
     "KUPPA"
    ],
-   "text": "[B3 RING]\n〈OPEN FORMAT〉\nLIVE：RICO / Xanny O’stin / @jijimad20 / 88 / cailus / K1DM00DY\nDJ：MAGOLLA / KENNY / ꓘeita / CHIVA / fido / ty cero\nPOP UP：NYOIRIN / 如意輪\n[B2 BOX]\n〈HIP HOP〉\nWELCOME BACK LIVE：orchid\nLIVE：CR.GAEL / kanbow / M’S(AKI,OLD BABY,ROM,MIGG) / Karen / SAG OG / 26patterson / MIQICR / Doc Mond frm A.R.T / Laimu.\nDJ：BUMP / NAO / Lil Happy / YOSHIKI / Wolfen / MUN\n[B2 R BAR]\n〈HOUSE / TECHNO / AFRO HOUSE〉\n-CRUCIAL SOUND-\nMIKE / STELLA / ARIEL / NOB / SIMON POP / O2 / (non) / KUPPA\n[B1 TERRACE]\n〈OPEN FORMAT〉\nLil Happy / YOSHIKI\nNJP",
+   "text": "11PM\n[B3 RING]\n〈OPEN FORMAT〉\nLIVE：RICO / Xanny O’stin / @jijimad20 / 88 / cailus / K1DM00DY\nDJ：MAGOLLA / KENNY / ꓘeita / CHIVA / fido / ty cero\nPOP UP：NYOIRIN / 如意輪\n[B2 BOX]\n〈HIP HOP〉\nWELCOME BACK LIVE：orchid\nLIVE：CR.GAEL / kanbow / M’S(AKI,OLD BABY,ROM,MIGG) / Karen / SAG OG / 26patterson / MIQICR / Doc Mond frm A.R.T / Laimu.\nDJ：BUMP / NAO / Lil Happy / YOSHIKI / Wolfen / MUN\n[B2 R BAR]\n〈HOUSE / TECHNO / AFRO HOUSE〉\n-CRUCIAL SOUND-\nMIKE / STELLA / ARIEL / NOB / SIMON POP / O2 / (non) / KUPPA\n[B1 TERRACE]\n〈OPEN FORMAT〉\nLil Happy / YOSHIKI\nNJP",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -9128,6 +9153,25 @@
    ],
    "text": "\"極鳴\" NEO JAPONISM 7th Anniversary SP\nNEO JAPONISM",
    "venue_name": "Spotify O-EAST",
+   "first_seen": null
+  },
+  {
+   "id": "tk:2026-12-14",
+   "venue": "tk",
+   "date": "2026-12-14",
+   "url": "https://tk-nightclub.com/events/12-14-2/",
+   "title": "MONDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "KIYOTO/ RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "MONDAY\nYU-KI / KIYOTO/ RYOSUKE / DA1 / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
    "first_seen": null
   },
   {
@@ -9252,6 +9296,26 @@
    ],
    "text": "『ACTUALLY…』\nTENDRE",
    "venue_name": "Spotify O-EAST",
+   "first_seen": null
+  },
+  {
+   "id": "tk:2026-12-15",
+   "venue": "tk",
+   "date": "2026-12-15",
+   "url": "https://tk-nightclub.com/events/12-15-2/",
+   "title": "TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
    "first_seen": null
   },
   {
@@ -9398,6 +9462,26 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-16",
+   "venue": "tk",
+   "date": "2026-12-16",
+   "url": "https://tk-nightclub.com/events/12-16-2/",
+   "title": "WEDNESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "AVY",
+    "KENTY",
+    "DRAGO",
+    "SENA",
+    "LIUN"
+   ],
+   "text": "WEDNESDAY\nYU-KI / AVY / KENTY / DRAGO / SENA / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15475",
    "venue": "unit",
    "date": "2026-12-16",
@@ -9538,6 +9622,25 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-17",
+   "venue": "tk",
+   "date": "2026-12-17",
+   "url": "https://tk-nightclub.com/events/12-17-2/",
+   "title": "THURSDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "TJO",
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "THURSDAY\nTJO / AVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15511",
    "venue": "unit",
    "date": "2026-12-17",
@@ -9617,7 +9720,7 @@
    "date": "2026-12-17",
    "url": "https://zerotokyo.jp/event/coincidence-1217/",
    "title": "COINCIDENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix",
     "Drum & Bass",
@@ -9664,7 +9767,7 @@
     "Kon",
     "HARUTO"
    ],
-   "text": "[B3 RING]\n〈ALL MIX〉\nGUEST DJ：YUTARO\nDJ：NOGU / MOTOMICHI / HALU / JET / YOPITCH\nMC：MC NON.\nDANCER：CHISA / Rui\nParty Queen Tokyo DANCER：YUKI / YOI\n[B2 BOX]\n〈PSYCHEDELIC / TRANCE / HARD TECHNO / DnB / DUBSTEP〉\nDJ：綾瀬凛 / 舞音 / osushidayo / TEITOKU / /*SMRY*/ / Sinkai Gang / デバカエル\nLIVE：C-Program / K-sta\n[B2 R BAR]\n〈HOUSE / TECHNO〉\n-VIBRIBA-\nBIRTHDAY BASH：YUKINO\nDJ：YUKINO / Kenskzm / DADO B2B etomo / non / fuma / WISK / CH1KA / HALTZ\n[B1 TERRACE]\n〈LATIN / HIPHOP / POPS〉\nDJ：Naomiagar / SHINTARO / NASA / Kon / HARUTO\n[OTHER]\nPromoter：AKILA LAMODA\nCOINCIDENCE",
+   "text": "11PM\n[B3 RING]\n〈ALL MIX〉\nGUEST DJ：YUTARO\nDJ：NOGU / MOTOMICHI / HALU / JET / YOPITCH\nMC：MC NON.\nDANCER：CHISA / Rui\nParty Queen Tokyo DANCER：YUKI / YOI\n[B2 BOX]\n〈PSYCHEDELIC / TRANCE / HARD TECHNO / DnB / DUBSTEP〉\nDJ：綾瀬凛 / 舞音 / osushidayo / TEITOKU / /*SMRY*/ / Sinkai Gang / デバカエル\nLIVE：C-Program / K-sta\n[B2 R BAR]\n〈HOUSE / TECHNO〉\n-VIBRIBA-\nBIRTHDAY BASH：YUKINO\nDJ：YUKINO / Kenskzm / DADO B2B etomo / non / fuma / WISK / CH1KA / HALTZ\n[B1 TERRACE]\n〈LATIN / HIPHOP / POPS〉\nDJ：Naomiagar / SHINTARO / NASA / Kon / HARUTO\n[OTHER]\nPromoter：AKILA LAMODA\nCOINCIDENCE",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -9806,6 +9909,27 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-18",
+   "venue": "tk",
+   "date": "2026-12-18",
+   "url": "https://tk-nightclub.com/events/12-18-2/",
+   "title": "FRIDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "FRIDAY\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15404",
    "venue": "unit",
    "date": "2026-12-18",
@@ -9894,7 +10018,7 @@
    "date": "2026-12-18",
    "url": "https://zerotokyo.jp/event/the-one-1218/",
    "title": "THE ONE Presents Steve Angello",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "House",
     "Progressive House"
@@ -9925,7 +10049,7 @@
     "CHORDTUNEZ",
     "TGER"
    ],
-   "text": "[B4 Z HALL]\n〈PROGRESSIVE HOUSE / HOUSE〉\n-THE ONE-\nSPECIAL GUEST : Steve Angello\nSUPPORT：TJO\nDJ：AXON / LEMI / SA!D\nVJ：Shun Nagasawa / Jür Nishizato\nDANCER：CYBERJAPAN DANCERS\n[B4F ENTER]\n〈HOUSE〉\nDJ：YAMARIKI / PUNK N MATRIX / MITSUO FUKUDA / Dan Miyagishi / Tatsuki-kinesis / VIANCA\n[B3 RING]\n〈EDM〉\nDJ：YOSHIMASA / INAGEE / SakuraJac (Konjac & i-sakurai) / ERI×2 / ITZ / HID3 / 竜馬 / MAENOMERI\n[B2 R BAR]\n〈ALL MIX〉\nDJ：YUKI NAGAKAWA / Gohlem / HATSUYUKI / AY / TAKUTO / CHORDTUNEZ / TGER\n[B1 TERRACE]\n〈HOUSE〉\nDJ：Y-park (URBAN SOUL RELAX) / DNA / Ninja.jp (RAIZEN SPECIAL LIVE SET) / Komashichan / Simon Pop / mas / いなゆき\nTHE ONE Presents Steve Angello",
+   "text": "11PM\n[B4 Z HALL]\n〈PROGRESSIVE HOUSE / HOUSE〉\n-THE ONE-\nSPECIAL GUEST : Steve Angello\nSUPPORT：TJO\nDJ：AXON / LEMI / SA!D\nVJ：Shun Nagasawa / Jür Nishizato\nDANCER：CYBERJAPAN DANCERS\n[B4F ENTER]\n〈HOUSE〉\nDJ：YAMARIKI / PUNK N MATRIX / MITSUO FUKUDA / Dan Miyagishi / Tatsuki-kinesis / VIANCA\n[B3 RING]\n〈EDM〉\nDJ：YOSHIMASA / INAGEE / SakuraJac (Konjac & i-sakurai) / ERI×2 / ITZ / HID3 / 竜馬 / MAENOMERI\n[B2 R BAR]\n〈ALL MIX〉\nDJ：YUKI NAGAKAWA / Gohlem / HATSUYUKI / AY / TAKUTO / CHORDTUNEZ / TGER\n[B1 TERRACE]\n〈HOUSE〉\nDJ：Y-park (URBAN SOUL RELAX) / DNA / Ninja.jp (RAIZEN SPECIAL LIVE SET) / Komashichan / Simon Pop / mas / いなゆき\nTHE ONE Presents Steve Angello",
    "price": "DOOR：TBA / TICKET：(B3 Z LOUNGE ACCESS・別途1ドリンク800円) / EARLY BIRD：¥5,500- ※SOLD OUT / U-25：¥5,500- ※SOLD OUT / FASTPASS TIER 1：¥6,500- / GOLD TICKET：(エントランス最優先入場・Z HALL入場保証&最前列エリア・B3 Z LOUNGE ACCESS・別途1ドリンク800円) / GOLD TICKET EARLY BIRD：¥10,500- ※SOLD OUT / GOLD TICKET：¥12,500- / ※前売りチケットは、12月18日(金)21:59までの販売になります。 / ※全ての前売りチケットは別途1ドリンク800円購入必須となります。 / For all advance tickets : need to buy 1 drink. / ※U-25 TICKET / 2026年12月18日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※混雑時に入店規制や、メインホールへの入場規制を行う場合がございます。 / FASTPASS TICKETをお持ちの方も入店規制があった場合に、入店ができない場合がございますので、お早めにご来場ください。 / ※GOLD TICKETをお持ちの方は、入場規制があった場合もZ HALLへの再入場を保証いたします。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -10078,6 +10202,28 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-19",
+   "venue": "tk",
+   "date": "2026-12-19",
+   "url": "https://tk-nightclub.com/events/12-19-2/",
+   "title": "SATURDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "SATURDAY\nYU-KI / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15340",
    "venue": "unit",
    "date": "2026-12-19",
@@ -10180,7 +10326,7 @@
    "date": "2026-12-19",
    "url": "https://zerotokyo.jp/event/essence-1219/",
    "title": "ESSENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Techno"
    ],
@@ -10199,7 +10345,7 @@
     "m∀tthew",
     "RIN and more"
    ],
-   "text": "[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\nDANCERS：Lune Glitter / SHERI\nCYBERJAPAN DANCERS：MIYURI / YUYU / KYON / MOMICO\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ama / ERR / Kazuma / Amélie / kensei / fuji and more\n[B2 R BAR]\n〈OPEN FORMAT〉\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / m∀tthew / 25 / RIN and more\nESSENCE",
+   "text": "11PM\n[B4 Z HALL]\nAnfisa Letyago\nVJ：Photone\nDANCERS：Lune Glitter / SHERI\nCYBERJAPAN DANCERS：MIYURI / YUYU / KYON / MOMICO\n[B2 BOX]\n〈TECHNO〉\nBRYAN / ama / ERR / Kazuma / Amélie / kensei / fuji and more\n[B2 R BAR]\n〈OPEN FORMAT〉\n[B1 TERRACE]\n〈HOUSE〉\nTENRAN / MeO / SHIGEKI NISHIKAWA / m∀tthew / 25 / RIN and more\nESSENCE",
    "price": "DOOR：¥5,500- / FASTPASS TICKET：¥4,500-（優先入場・入場料金含む） / ※前売り券は、12月18日(金)23:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -10298,6 +10444,28 @@
    "first_seen": "2026-11-24"
   },
   {
+   "id": "tk:2026-12-20",
+   "venue": "tk",
+   "date": "2026-12-20",
+   "url": "https://tk-nightclub.com/events/12-20-2/",
+   "title": "SUNDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "SUNDAY\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15351",
    "venue": "unit",
    "date": "2026-12-20",
@@ -10385,6 +10553,26 @@
    "text": "\"EIGHT BRIDGE - The Recommended Show -\" at Spotify O-EAST",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "tk:2026-12-21",
+   "venue": "tk",
+   "date": "2026-12-21",
+   "url": "https://tk-nightclub.com/events/12-21-2/",
+   "title": "MONDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "KIYOTO",
+    "RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "MONDAY\nYU-KI / KIYOTO / RYOSUKE / DA1 / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
   },
   {
    "id": "womb:122126",
@@ -10481,6 +10669,26 @@
    "text": "GOLD NIGHT",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "tk:2026-12-22",
+   "venue": "tk",
+   "date": "2026-12-22",
+   "url": "https://tk-nightclub.com/events/12-22-2/",
+   "title": "TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
   },
   {
    "id": "unit:15530",
@@ -10581,6 +10789,26 @@
    ],
    "text": "Merry Bell 2026\nvistlip",
    "venue_name": "Spotify O-EAST",
+   "first_seen": null
+  },
+  {
+   "id": "tk:2026-12-23",
+   "venue": "tk",
+   "date": "2026-12-23",
+   "url": "https://tk-nightclub.com/events/12-23-2/",
+   "title": "WEDNESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "AVY",
+    "KENTY",
+    "DRAGO",
+    "SENA",
+    "LIUN"
+   ],
+   "text": "WEDNESDAY\nYU-KI / AVY / KENTY / DRAGO / SENA / LIUN",
+   "venue_name": "TK NIGHTCLUB",
    "first_seen": null
   },
   {
@@ -10696,6 +10924,24 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "tk:2026-12-24",
+   "venue": "tk",
+   "date": "2026-12-24",
+   "url": "https://tk-nightclub.com/events/12-24-2/",
+   "title": "THURSDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "THURSDAY\nAVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15118",
    "venue": "unit",
    "date": "2026-12-24",
@@ -10723,6 +10969,19 @@
    ],
    "text": "HARUKA KUDO LIVE 2026 REW:NEW\n工藤遥",
    "venue_name": "UNIT",
+   "first_seen": null
+  },
+  {
+   "id": "v2:2026-12-24",
+   "venue": "v2",
+   "date": "2026-12-24",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "XMAS EVE",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [],
+   "text": "XMAS EVE",
+   "venue_name": "V2 TOKYO",
    "first_seen": null
   },
   {
@@ -10858,6 +11117,27 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-25",
+   "venue": "tk",
+   "date": "2026-12-25",
+   "url": "https://tk-nightclub.com/events/12-25-2/",
+   "title": "FRIDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "FRIDAY\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:14986",
    "venue": "unit",
    "date": "2026-12-25",
@@ -10870,6 +11150,19 @@
    ],
    "text": "”You Are The Light”\nSKRYU",
    "venue_name": "UNIT",
+   "first_seen": null
+  },
+  {
+   "id": "v2:2026-12-25",
+   "venue": "v2",
+   "date": "2026-12-25",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "HYPER DIMENSION vol.2",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [],
+   "text": "HYPER DIMENSION vol.2\nV2TOKYO / ROPPONGI",
+   "venue_name": "V2 TOKYO",
    "first_seen": null
   },
   {
@@ -10961,7 +11254,7 @@
    "date": "2026-12-25",
    "url": "https://zerotokyo.jp/event/bunker-1225/",
    "title": "EUFORIA × BUNKER",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Hard Techno",
     "Techno"
@@ -10969,7 +11262,7 @@
    "lineup": [
     "JOVYNN"
    ],
-   "text": "[B4 Z HALL]\n〈HARD TECHNO〉\n-EUFORIA × BUNKER-\nDJ：JOVYNN\nDANCERS：momoMc / Jacky\nCYBERJAPAN DANCERS：MIYURI / KANA / MIYU / MOMICO\n[B4F ENTER]\nCOMING SOON\n[B3 RING]\nCOMING SOON\n[B2 BOX]\nCOMING SOON\n[B2 R BAR]\nCOMING SOON\nEUFORIA × BUNKER\nMerry X’mas!!\nクリスマスの夜にEUFORIA × BUNKER開催決定!!\nABOUT\nhttps://www.instagram.com/bunker.tokyo/?hl=ja\nhttps://www.instagram.com/euforia.tokyo/",
+   "text": "11PM\n[B4 Z HALL]\n〈HARD TECHNO〉\n-EUFORIA × BUNKER-\nDJ：JOVYNN\nDANCERS：momoMc / Jacky\nCYBERJAPAN DANCERS：MIYURI / KANA / MIYU / MOMICO\n[B4F ENTER]\nCOMING SOON\n[B3 RING]\nCOMING SOON\n[B2 BOX]\nCOMING SOON\n[B2 R BAR]\nCOMING SOON\nEUFORIA × BUNKER\nMerry X’mas!!\nクリスマスの夜にEUFORIA × BUNKER開催決定!!\nABOUT\nhttps://www.instagram.com/bunker.tokyo/?hl=ja\nhttps://www.instagram.com/euforia.tokyo/",
    "price": "DOOR：¥5,000- / XMAS Early Bird（早割）＋Priority(優先入場)：¥1,000- / ADV（前売り券）：¥3,500- / ADV（前売り券）＋Priority pass(優先入場)：¥4,500- / 4名グループチケット＋Priority pass(優先入場)：¥12,000- / ※前売り券は、12月25日(金)22:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-26"
@@ -11120,6 +11413,27 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "tk:2026-12-26",
+   "venue": "tk",
+   "date": "2026-12-26",
+   "url": "https://tk-nightclub.com/events/12-26-2/",
+   "title": "SATURDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "SATURDAY\nKIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:14983",
    "venue": "unit",
    "date": "2026-12-26",
@@ -11225,7 +11539,7 @@
    "date": "2026-12-26",
    "url": "https://zerotokyo.jp/event/neon-stars-1226/",
    "title": "NEON STARS Vol.05",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Bass",
     "House",
@@ -11257,7 +11571,7 @@
     "m∀tthew",
     "わたさくJJ"
    ],
-   "text": "[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nGUEST：VIVID\nDJ：CHIKA / NOWAY* / rejection / SA!D (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Drum and Bass〉\n-SYNC THE BASS-\nDJ : YASUKI B2B CRAZYHYUGA / ReFuCafé B2B MENTIA / Lio555 B2B Jackit / TAIKI B2B AOI / 1pay / Kandy / USAKO\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\n[B2 BOX]\n〈TECHNO〉\nDJ：ramu / Omeme_gangimari / OJ3 / MAHIRU MORISAKI / MAKON / æ-chan / 偶然寺\n[B2 R BAR]\n〈OPEN FORMAT〉\nMPC LIVE PERFORMANCE：NANA\nDJ：Zen Masuta / ROVA / SHINTARO / HATSUYUKI / YOPITCH / galaxyyy / DANG\n[B1 TERRACE]\n〈HOUSE〉\nDJ：BA-CHI- / H∀C© / TAKU / Ninja.jp (RAIZEN SPECIAL LIVE SET) / m∀tthew / わたさくJJ\nNEON STARS Vol.05\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nGUEST：VIVID\nDJ：CHIKA / NOWAY* / rejection / SA!D (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Drum and Bass〉\n-SYNC THE BASS-\nDJ : YASUKI B2B CRAZYHYUGA / ReFuCafé B2B MENTIA / Lio555 B2B Jackit / TAIKI B2B AOI / 1pay / Kandy / USAKO\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\n[B2 BOX]\n〈TECHNO〉\nDJ：ramu / Omeme_gangimari / OJ3 / MAHIRU MORISAKI / MAKON / æ-chan / 偶然寺\n[B2 R BAR]\n〈OPEN FORMAT〉\nMPC LIVE PERFORMANCE：NANA\nDJ：Zen Masuta / ROVA / SHINTARO / HATSUYUKI / YOPITCH / galaxyyy / DANG\n[B1 TERRACE]\n〈HOUSE〉\nDJ：BA-CHI- / H∀C© / TAKU / Ninja.jp (RAIZEN SPECIAL LIVE SET) / m∀tthew / わたさくJJ\nNEON STARS Vol.05\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
    "price": "DOOR：¥3,500- / DOOR U-25：¥2,500- / FASTPASS TICKET：¥2,500- (優先入場・入場料金含む) / U-25 TICKET：¥2,000- (優先入場・入場料金含む) / ※U-25 TICKET / 2026年12月26日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、12月26日(土)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -11328,6 +11642,28 @@
    "lineup": [],
    "text": "LEADING PREMIUM 年末感謝祭'26",
    "venue_name": "Spotify O-EAST",
+   "first_seen": null
+  },
+  {
+   "id": "tk:2026-12-27",
+   "venue": "tk",
+   "date": "2026-12-27",
+   "url": "https://tk-nightclub.com/events/12-27-2/",
+   "title": "SUNDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "SUNDAY\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
    "first_seen": null
   },
   {
@@ -11413,12 +11749,12 @@
    "date": "2026-12-27",
    "url": "https://zerotokyo.jp/event/the-team-end-of-the-year-2026-1227/",
    "title": "THE TEAM -END OF THE YEAR 2026-",
-   "open": "OPEN 23:00 / CLOSE 4:30 RING STAGE OPEN 23:00 Z HALL OPEN 24:00",
+   "open": "23:00",
    "genres": [
     "Hip Hop"
    ],
    "lineup": [],
-   "text": "[B4 Z HALL]\n(AtoZ)\n[B3 RING]\n(AtoZ)\nTHE TEAM -END OF THE YEAR 2026-\n【イベントに関しての注意事項】",
+   "text": "OPEN 23:00 / CLOSE 4:30 RING STAGE OPEN 23:00 Z HALL OPEN 24:00\n[B4 Z HALL]\n(AtoZ)\n[B3 RING]\n(AtoZ)\nTHE TEAM -END OF THE YEAR 2026-\n【イベントに関しての注意事項】",
    "price": "DOOR（当日）：¥4,000＋別途1D / ADV TICKET（一般／前売り）：¥3,500＋別途1D / GOLD TICKET（優先入場／限定ポストカード付き）（100枚限定）：¥7,000＋別途1D ※SOLD OUT",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -11500,6 +11836,26 @@
    "first_seen": null
   },
   {
+   "id": "tk:2026-12-28",
+   "venue": "tk",
+   "date": "2026-12-28",
+   "url": "https://tk-nightclub.com/events/12-28-2/",
+   "title": "MONDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "KIYOTO",
+    "RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "MONDAY\nYU-KI / KIYOTO / RYOSUKE / DA1 / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:14861",
    "venue": "unit",
    "date": "2026-12-28",
@@ -11569,14 +11925,14 @@
    "date": "2026-12-28",
    "url": "https://zerotokyo.jp/event/dennoubattle-1228/",
    "title": "電脳一舞踏会 -納年祭-",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Bass",
     "Hard Dance",
     "Hardcore"
    ],
    "lineup": [],
-   "text": "[OTHER]\n【LINEUP】\nHellzappopin’ / キュニコ / LABOnes. / mimi kiddy / ネムレス armed with TARACHINE\n電脳一舞踏会 -納年祭-",
+   "text": "11PM\n[OTHER]\n【LINEUP】\nHellzappopin’ / キュニコ / LABOnes. / mimi kiddy / ネムレス armed with TARACHINE\n電脳一舞踏会 -納年祭-",
    "price": "DOOR : ￥5,000- / ADV : ￥4,000- / ※前売り券は、12月28日(月)23:00までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -11625,6 +11981,26 @@
    "text": "ハルニシオン年末感謝祭 無銭ライブ\nハルニシオン",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "tk:2026-12-29",
+   "venue": "tk",
+   "date": "2026-12-29",
+   "url": "https://tk-nightclub.com/events/12-29-2/",
+   "title": "TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
   },
   {
    "id": "unit:15617",
@@ -11759,7 +12135,7 @@
    "date": "2026-12-29",
    "url": "https://zerotokyo.jp/event/essence-1229/",
    "title": "ESSENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "House",
     "Techno"
@@ -11794,7 +12170,7 @@
     "POSTMAN",
     "8号"
    ],
-   "text": "[B4 Z HALL]\nHIROKO YAMAMURA / RISA TANIGUCHI / Tamanaramen / DJ Cony\nVJ：Photone\nDANCERS：momoMc / Lune Glitter\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n〈TECHNO / UKG〉\n綾瀬凛 / Gohlem / NOIA B2B 43 / O.Goo / sumi / MINORU / Amélie / AMANE\n[B3 RING]\n-RAMEN RAVE-\necec / SAKURA / Sci-Fi Noemi / HIMAWARI / kenchan / RAT\nRAMEN POP UP：RAMEN ICHI\n[B1 TERRACE]\n〈HOUSE〉\nmaikoo / RICECAKE / HATSUYUKI / Kenskzm / daijiro misawa / MeO / SATOSHI / POSTMAN / 8号\nESSENCE",
+   "text": "11PM\n[B4 Z HALL]\nHIROKO YAMAMURA / RISA TANIGUCHI / Tamanaramen / DJ Cony\nVJ：Photone\nDANCERS：momoMc / Lune Glitter\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n〈TECHNO / UKG〉\n綾瀬凛 / Gohlem / NOIA B2B 43 / O.Goo / sumi / MINORU / Amélie / AMANE\n[B3 RING]\n-RAMEN RAVE-\necec / SAKURA / Sci-Fi Noemi / HIMAWARI / kenchan / RAT\nRAMEN POP UP：RAMEN ICHI\n[B1 TERRACE]\n〈HOUSE〉\nmaikoo / RICECAKE / HATSUYUKI / Kenskzm / daijiro misawa / MeO / SATOSHI / POSTMAN / 8号\nESSENCE",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / ※前売り券は、12月28日(月)23:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
@@ -12058,6 +12434,26 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "tk:2026-12-31",
+   "venue": "tk",
+   "date": "2026-12-31",
+   "url": "https://tk-nightclub.com/events/12-31-2/",
+   "title": "COUNTDOWN 2026-2027",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO"
+   ],
+   "text": "COUNTDOWN 2026-2027\nKIYOTO / 2WASTED / TYIIGA / AVY / RYOSUKE / DRAGO",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": null
+  },
+  {
    "id": "unit:15593",
    "venue": "unit",
    "date": "2026-12-31",
@@ -12086,6 +12482,19 @@
    "text": "PARADISE CIRCUS",
    "venue_name": "UNIT",
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "v2:2026-12-31",
+   "venue": "v2",
+   "date": "2026-12-31",
+   "url": "https://www.v2tokyo.com/events-calendar/",
+   "title": "→ 2027",
+   "open": "21:00",
+   "genres": [],
+   "lineup": [],
+   "text": "→ 2027",
+   "venue_name": "V2 TOKYO",
+   "first_seen": null
   },
   {
    "id": "vent:nye-countdown-4",
@@ -12169,7 +12578,7 @@
    "date": "2026-12-31",
    "url": "https://zerotokyo.jp/event/new-years-eve-party-2026-1231/",
    "title": "ZEROTOKYO NEW YEAR’S EVE PARTY 2026-2027",
-   "open": "9PM",
+   "open": "21:00",
    "genres": [
     "House",
     "Tech House",
@@ -12190,7 +12599,7 @@
     "BUMP",
     "PURI"
    ],
-   "text": "[B4 Z HALL]\nDenis Sulta / JOMMY / Kotsu / Yohji Igarashi\nCOUNTDOWN MC：MC CARDZ\nVJ：H2KGRAPHICS / Jür Nishizato\nDANCERS：momoMc / ELLES / SHERI / AYA AVA / Lune Glitter / Kily shakley\nCYBERJAPAN DANCERS：MIYURI / AOI / MINAMI / AIKA / KURUMI / MISA / KANA\n[B3 RING]\n〈BASS〉\n-BEGINNIN’ COUNTDOWN 2026→2027-\nSAKO / WATARU / SID3 EFFECT / RUDE CREW (Aura & Tattva & R1pq) / HiTOMi / EA / ATAMI / 241 / WAYV / PHENEX\nVJ：Takayuki Tominaga\n[B2 R BAR]\n〈TOP40 / POPS / R&B〉\nZEN-LA-ROCK / DaBook / ChibiChael / SHINTARO / HATSYUYUKI / NASA / BUMP / PURI\n[B1 TERRACE]\n〈TECH HOUSE〉\nYUKI NAGAKAWA / maikoo / LINA OGATA / Hisappi / Ryuga Nomoto (Ginza member) / BA-CHI- / Krankent / ハリーしゃん / DADO&etomo\nZEROTOKYO NEW YEAR’S EVE PARTY 2026-2027\n現代のハウスシーンを牽引するスーパースターDenis Sultaが来日！\n国内からは、JOMMY、Kotsu、Yohji Igarashi等出演！",
+   "text": "9PM\n[B4 Z HALL]\nDenis Sulta / JOMMY / Kotsu / Yohji Igarashi\nCOUNTDOWN MC：MC CARDZ\nVJ：H2KGRAPHICS / Jür Nishizato\nDANCERS：momoMc / ELLES / SHERI / AYA AVA / Lune Glitter / Kily shakley\nCYBERJAPAN DANCERS：MIYURI / AOI / MINAMI / AIKA / KURUMI / MISA / KANA\n[B3 RING]\n〈BASS〉\n-BEGINNIN’ COUNTDOWN 2026→2027-\nSAKO / WATARU / SID3 EFFECT / RUDE CREW (Aura & Tattva & R1pq) / HiTOMi / EA / ATAMI / 241 / WAYV / PHENEX\nVJ：Takayuki Tominaga\n[B2 R BAR]\n〈TOP40 / POPS / R&B〉\nZEN-LA-ROCK / DaBook / ChibiChael / SHINTARO / HATSYUYUKI / NASA / BUMP / PURI\n[B1 TERRACE]\n〈TECH HOUSE〉\nYUKI NAGAKAWA / maikoo / LINA OGATA / Hisappi / Ryuga Nomoto (Ginza member) / BA-CHI- / Krankent / ハリーしゃん / DADO&etomo\nZEROTOKYO NEW YEAR’S EVE PARTY 2026-2027\n現代のハウスシーンを牽引するスーパースターDenis Sultaが来日！\n国内からは、JOMMY、Kotsu、Yohji Igarashi等出演！",
    "price": "DOOR：¥8,000- / FASTPASS TICKET：¥7,000-（優先入場・入場料金含む） / VIP PASS TICKET：¥15,000-（VIPレーンからの優先入場・入場料金含む） / AFTER 3:00：¥3,000- / ※前売り券は、12月30日(水)23:59までの販売になります。 / 【VIP PASS TICKET特典】 / ・VIPレーンからの優先入場（一般入口とは異なるVIPレーンからスムーズに入場可能） / ・ウェルカムドリンク / and more / ※VIP PASS TICKETをお持ちの方は、入場規制があった場合もZ HALLへの再入場を保証いたします。 / ※VIP PASS TICKET は、VIP TABLEとは異なります。お席等はございません。 / 入場順 : FASTPASS → DOOR / ※VIP PASS TICKETの方は別途VIPレーンからご入場いただけます。 / 整列開始：8PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-12-01"
@@ -12589,10 +12998,10 @@
    "date": "2027-01-08",
    "url": "https://zerotokyo.jp/event/neon-stars-0108/",
    "title": "ZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [],
    "lineup": [],
-   "text": "ZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06",
+   "text": "11PM\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06",
    "price": "TBA",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -13216,7 +13625,7 @@
    "date": "2027-01-15",
    "url": "https://zerotokyo.jp/event/gold-disc-0115/",
    "title": "GOLD DISC",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "All Mix"
    ],
@@ -13234,7 +13643,7 @@
     "KOTONOHOUSE",
     "ケンモチヒデフミ"
    ],
-   "text": "[B4 Z HALL]\nPSYQUI / KMNZ / t+pazolite / YUC’e / 原口沙輔 / 前澤\n(A to Z)\n[B3 RING]\n(A to Z)\n[B2 BOX]\n(A to Z)\n[B2 R BAR]\nDJ Heero Yuy / hara / higma / icesawder / KOTONOHOUSE / ケンモチヒデフミ\n(A to Z)\nGOLD DISC\n第二弾ラインナップ発表！\nZEROTOKYOの看板イベント、GOLD DISC開催！\n【アップグレード特典】\n・特典で限定ステッカーをエントランスにてプレゼント\n・Z LOUNGEはフリーシートあり",
+   "text": "11PM\n[B4 Z HALL]\nPSYQUI / KMNZ / t+pazolite / YUC’e / 原口沙輔 / 前澤\n(A to Z)\n[B3 RING]\n(A to Z)\n[B2 BOX]\n(A to Z)\n[B2 R BAR]\nDJ Heero Yuy / hara / higma / icesawder / KOTONOHOUSE / ケンモチヒデフミ\n(A to Z)\nGOLD DISC\n第二弾ラインナップ発表！\nZEROTOKYOの看板イベント、GOLD DISC開催！\n【アップグレード特典】\n・特典で限定ステッカーをエントランスにてプレゼント\n・Z LOUNGEはフリーシートあり",
    "price": "DOOR：¥4,500- / FASTPASS TICKET：¥4,000-（優先入場・入場料金含む） / アップグレード付きFASTPASS TICKET：¥6,000-（優先入場・入場料金含む） / ※前売り券は、1月14日(木)23:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-22"
@@ -13340,10 +13749,10 @@
    "date": "2027-01-16",
    "url": "https://zerotokyo.jp/event/locker-room-0116/",
    "title": "Locker Room",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [],
    "lineup": [],
-   "text": "Locker Room",
+   "text": "11PM\nLocker Room",
    "price": "TBA",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -13612,10 +14021,10 @@
    "date": "2027-01-21",
    "url": "https://zerotokyo.jp/event/coincidence-0121/",
    "title": "COINCIDENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [],
    "lineup": [],
-   "text": "COINCIDENCE",
+   "text": "11PM\nCOINCIDENCE",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-23"
@@ -13729,7 +14138,7 @@
    "date": "2027-01-22",
    "url": "https://zerotokyo.jp/event/interface-0122/",
    "title": "INTERFACE 1st Anniversary Party",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [
     "Techno",
     "Trance"
@@ -13748,7 +14157,7 @@
     "XANA",
     "YAGI"
    ],
-   "text": "[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\nINTERFACE 1st Anniversary Party",
+   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\nINTERFACE 1st Anniversary Party",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥2,800- (優先入場・入場料金含む) / 20TH PASS (20歳の方限定)：ENTRANCE FREE / 入場無料 / ※20TH PASS / 2027年1月22日午後11時の時点で20歳の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、1月22日(金)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -15356,10 +15765,10 @@
    "date": "2027-02-18",
    "url": "https://zerotokyo.jp/event/coincidence-0218/",
    "title": "COINCIDENCE",
-   "open": "11PM",
+   "open": "23:00",
    "genres": [],
    "lineup": [],
-   "text": "COINCIDENCE",
+   "text": "11PM\nCOINCIDENCE",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-23"

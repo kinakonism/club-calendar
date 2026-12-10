@@ -5,6 +5,7 @@
     python3 scrape.py            # 全会場
     python3 scrape.py zero       # 会場を指定（asia / circus / zero）
 """
+import calendar
 import datetime as dt
 import html
 import json
@@ -37,6 +38,8 @@ VENUES = {
     "liquid": "LIQUIDROOM",
     "unit": "UNIT",
     "www": "WWW",
+    "v2": "V2 TOKYO",
+    "tk": "TK NIGHTCLUB",
     "oeast": "Spotify O-EAST",
     "cman": "Creativeman",        # 招聘元の公演カレンダー（全国の来日ツアー）
     "clubberia": "clubberia",     # 追っているアーティスト名で検索して見つけた、登録会場以外の出演
@@ -503,6 +506,7 @@ def scrape_womb():
 # 一覧ページだけを読み、詳細ページは取りにいかない。
 
 LIVE_MONTHS_AHEAD = 5
+TK_DAYS_AHEAD = 31       # TK NIGHTCLUB は各日のページを読むので、先読みはこの日数まで（1日あたり最大32リクエスト）
 
 
 def months_ahead(n):
@@ -725,6 +729,68 @@ def scrape_cman():
     return list(events.values())
 
 
+def scrape_v2():
+    """カレンダーページ1枚だけ読む。毎日営業なので、月間カレンダーで名前の付いた日（特別公演）だけ拾う。"""
+    url = "https://www.v2tokyo.com/events-calendar/"
+    page = fetch(url)
+    cards = {}   # 日付 → (正式タイトル, 副題)。上部の告知カードにある分だけ
+    months = {m.upper(): i for i, m in enumerate(calendar.month_name) if m}
+    for sec in re.split(r"<section\b", page)[1:]:
+        sec = sec.split("</section>")[0]
+        title = first(r'class="[^"]*event-title[^"]*"[^>]*>(.*?)</h\d>', sec)
+        d = re.search(r"([A-Z]+) (\d{1,2}), (\d{4})", first(r'class="[^"]*event-date[^"]*"[^>]*>(.*?)</div>', sec))
+        if title and d and d.group(1) in months:
+            date = f"{d.group(3)}-{months[d.group(1)]:02d}-{int(d.group(2)):02d}"
+            cards[date] = (re.sub(r"\s+", " ", title), first(r'class="[^"]*event-time[^"]*"[^>]*>(.*?)</div>', sec))
+    events = []
+    for m in re.finditer(r'<div class="calendar-day[^"]*"[^>]*aria-label="(\d{4})年(\d{1,2})月(\d{1,2})日[^"]*"[^>]*>(.*?)</div>', page, re.S):
+        caption = first(r'class="calendar-caption"[^>]*>(.*?)</span>', m.group(4))
+        if not caption:
+            continue
+        date = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        title, sub = cards.get(date, (caption, ""))
+        # 人名らしいタイトルは出演者としても扱う（お気に入りとの照合用）
+        acts = [] if re.search(r"vol\.|v2 ?tokyo|eve\b|xmas|christmas|countdown|holiday|party|night|^\W", title, re.I) else [title]
+        ev = live_event("v2", date, date, url, title, acts, "21:00", sub)
+        events.append(ev)
+    if not re.search(r'class="calendar-day', page):
+        raise RuntimeError("calendar not found in page")
+    return events
+
+
+def scrape_tk():
+    """月の一覧（日付とタイトル）＋ 今日以降の各日のページ（出演者）。ゲストは出演者欄にしか出ないので各日を読む。"""
+    base = "https://tk-nightclub.com/events/"
+    item = re.compile(r'<a href="(https://tk-nightclub\.com/events/[^"]+)">\s*<div class="page-event-fv__cont__inner__text">\s*'
+                      r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})"[^>]*>.*?<h3[^>]*>(.*?)</h3>', re.S)
+    last = (TODAY + dt.timedelta(days=TK_DAYS_AHEAD)).isoformat()
+    days, ok = {}, False
+    for y, m in months_ahead(1):
+        try:
+            page = fetch(f"{base}?month={y}-{m:02d}")
+            ok = True
+        except Exception as e:
+            print(f"  tk {y}/{m}: {e}", file=sys.stderr)
+            continue
+        for href, date, h3 in item.findall(page):
+            if TODAY.isoformat() <= date <= last:
+                days[date] = (href, to_text(h3).replace("\n", " ").strip())
+    if not ok:
+        raise RuntimeError("list pages unavailable")
+    events = []
+    for date, (href, title) in sorted(days.items()):
+        acts = []
+        try:
+            body = fetch(href)
+            for p in re.findall(r'single-event-cont__text__dj-ttl[^>]*>.*?</h4>\s*<p[^>]*>(.*?)</p>', body, re.S):
+                acts += split_acts(re.sub(r"\s*/\s*", " / ", to_text(p).replace("\n", " ")))
+        except Exception as e:
+            print(f"  tk {date}: {e}", file=sys.stderr)
+        ev = live_event("tk", date, date, href, title or "TK NIGHTCLUB", dedupe(acts), "22:00")
+        events.append(ev)
+    return events
+
+
 def watch_list():
     """clubberia で検索するアーティスト名。follow.json ＋ 同期済みのお気に入り（取れなければ follow.json だけ）。"""
     names = []
@@ -802,6 +868,7 @@ def drop_duplicates(events):
 
 SCRAPERS = {"cman": scrape_cman, "clubberia": scrape_clubberia, "asia": scrape_asia, "circus": scrape_circus, "zero": scrape_zero, "womb": scrape_womb,
             "vent": scrape_vent, "dommune": scrape_dommune,
+            "v2": scrape_v2, "tk": scrape_tk,
             "liquid": scrape_liquid, "unit": scrape_unit, "www": scrape_www, "oeast": scrape_oeast}
 
 
@@ -873,6 +940,20 @@ def build_labels(follow):
     return out
 
 
+def clean_open(s):
+    """開場時刻の欄に長い案内文が入ってくる会場があるので、最初の時刻だけ HH:MM で残す（画面の時刻欄が崩れるため）。"""
+    s = (s or "").strip()
+    if re.fullmatch(r"\d{1,2}:\d{2}", s):
+        return s
+    m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*([AP])\.?M|(\d{1,2}):(\d{2})", s, re.I)
+    if not m:
+        return ""
+    if m.group(4):
+        return f"{int(m.group(4)):02d}:{m.group(5)}"
+    h = int(m.group(1)) % 12 + (12 if m.group(3).upper() == "P" else 0)
+    return f"{h:02d}:{m.group(2) or '00'}"
+
+
 # ---------------------------------------------------------------- merge & write
 
 def main():
@@ -930,6 +1011,10 @@ def main():
     cutoff = (TODAY - dt.timedelta(days=KEEP_PAST_DAYS)).isoformat()
     events = drop_duplicates([e for e in merged.values() if (e.get("end_date") or e["date"]) >= cutoff])
     for e in events:
+        raw = (e.get("open") or "").strip()
+        e["open"] = clean_open(raw)
+        if raw != e["open"] and raw not in (e.get("text") or ""):
+            e["text"] = (raw + "\n" + (e.get("text") or "")).strip()
         e["text"] = strip_prose(e.get("text", ""))
     events.sort(key=lambda e: (e["date"], e["venue"], e["title"]))
 
