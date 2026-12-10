@@ -976,7 +976,7 @@ def build_labels(follow):
     path = DATA / "labels.json"
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     out = {}
-    for item in follow.get("labels", []):
+    for item in list(follow.get("labels", [])) + list(follow.get("optional_labels", [])):
         name, mbid = (item, None) if isinstance(item, str) else (item.get("name"), item.get("mbid"))
         if not name:
             continue
@@ -1079,10 +1079,12 @@ def main():
     # フォローしているアーティスト・レーベル（data/follow.json）と、レーベルの所属アーティスト
     follow_path = DATA / "follow.json"
     follow = json.loads(follow_path.read_text(encoding="utf-8")) if follow_path.exists() else {}
-    follow = {"artists": [str(a) for a in follow.get("artists", [])], "labels": follow.get("labels", [])}
+    follow = {"artists": [str(a) for a in follow.get("artists", [])], "labels": follow.get("labels", []),
+              "optional_labels": follow.get("optional_labels", [])}   # optional = 各自が「好みを設定」で選んだときだけ効くレーベル
     labels = build_labels(follow)
     follow_out = {"artists": follow["artists"],
-                  "labels": [x if isinstance(x, str) else x.get("name") for x in follow["labels"]]}
+                  "labels": [x if isinstance(x, str) else x.get("name") for x in follow["labels"]],
+                  "optional_labels": [x if isinstance(x, str) else x.get("name") for x in follow["optional_labels"]]}
 
     out = {"updated": now if targets else prev.get("updated", now), "sources": sources,
            "follow": follow_out, "labels": {k: v["artists"] for k, v in labels.items()}, "events": events}

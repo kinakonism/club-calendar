@@ -47,7 +47,7 @@ const PREFS_MAX_KEYS = 300;
 
 function cleanPrefs_(d) {
   const out = {};
-  ['artists', 'keywords', 'genres', 'going', 'maybe'].forEach(function (k) {
+  ['artists', 'keywords', 'genres', 'labels', 'going', 'maybe'].forEach(function (k) {
     out[k] = (Array.isArray(d && d[k]) ? d[k] : []).slice(0, 500).map(function (x) { return String(x).slice(0, 100); });
   });
   return out;
@@ -135,7 +135,10 @@ function matchEvents_(data, prefs, today) {
   const follow = data.follow || {};
   const artists = (follow.artists || []).concat(prefs.artists || []).filter(function (x) { return norm_(x); })
     .map(function (x) { return [x, core_(x), wordRe_(stripName_(x) || x)]; });
-  const rosters = (follow.labels || []).map(function (l) {
+  // 全員共通のレーベル ＋ この利用者が選んだレーベル（一覧にあるものだけ）
+  const chosen = (prefs.labels || []).map(norm_);
+  const mine = (follow.optional_labels || []).filter(function (l) { return chosen.indexOf(norm_(l)) >= 0 && (follow.labels || []).indexOf(l) < 0; });
+  const rosters = (follow.labels || []).concat(mine).map(function (l) {
     const set = {};
     ((data.labels || {})[l] || []).forEach(function (a) { [norm_(a), core_(a)].forEach(function (n) { if (n.length >= 3) set[n] = true; }); });
     return [l, set];

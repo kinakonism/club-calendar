@@ -85,7 +85,9 @@
   "labels": [
    "Warp",
    "mau5trap",
-   "hau5trap",
+   "hau5trap"
+  ],
+  "optional_labels": [
    "Anjunabeats",
    "Anjunadeep",
    "Hospital Records"

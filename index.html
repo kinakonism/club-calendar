@@ -227,6 +227,8 @@ header.top nav { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex
 .roster { margin-top: 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel-2); }
 .roster .names { margin-top: 10px; max-height: 220px; overflow-y: auto; font-size: 13px; line-height: 1.8; color: var(--muted); overflow-wrap: anywhere; }
 .pick.label[aria-expanded="true"] { border-color: var(--accent); }
+.pick.label { cursor: pointer; opacity: .75; }
+.pick.label.on { opacity: 1; }
 button.pick.label { cursor: pointer; }
 .roster .pick[aria-pressed="true"]::before { content: none; }
 .act { display: inline-flex; align-items: stretch; border: 1px solid var(--line); border-radius: 4px; max-width: 100%; overflow: hidden; }
@@ -384,8 +386,8 @@ const vname = e => e.venue_name || (VENUES[e.venue] || {}).name || e.venue;
 const isLive = v => !!(VENUES[v] || {}).live;
 
 // ---------- state
-const PREF_KEYS = ["artists", "keywords", "genres", "going", "maybe"];   // going / maybe は印を付けたイベントのID
-const state = { prefs: { artists: [], keywords: [], genres: [], going: [], maybe: [] }, venues: {}, onlyHits: false, forYouSort: "date", month: TODAY.slice(0, 7), sel: TODAY };
+const PREF_KEYS = ["artists", "keywords", "genres", "labels", "going", "maybe"];   // going / maybe は印を付けたイベントのID
+const state = { prefs: { artists: [], keywords: [], genres: [], labels: [], going: [], maybe: [] }, venues: {}, onlyHits: false, forYouSort: "date", month: TODAY.slice(0, 7), sel: TODAY };
 try {
   const saved = JSON.parse(localStorage.getItem(STORE) || "null");
   if (saved && saved.prefs) for (const k of PREF_KEYS) if (Array.isArray(saved.prefs[k])) state.prefs[k] = saved.prefs[k].map(String);
@@ -532,8 +534,12 @@ function syncSection() {
     h("div", { style: "margin-top:8px" }, status)];
 }
 // リポジトリ側（data/follow.json）で固定フォローしているアーティスト・レーベルと、レーベルの所属アーティスト
-const FOLLOW = { artists: (DATA.follow && DATA.follow.artists) || [], labels: (DATA.follow && DATA.follow.labels) || [] };
-const ROSTERS = FOLLOW.labels.map(l => [l, new Set(((DATA.labels || {})[l] || []).flatMap(a => [norm(a), core(a)]).filter(n => n.length >= 3))]);
+// labels = 全員に効く常時フォロー / optional = 各自が「好みを設定」で選んだときだけ効くレーベル（選択は prefs.labels）
+const FOLLOW = { artists: (DATA.follow && DATA.follow.artists) || [], labels: (DATA.follow && DATA.follow.labels) || [],
+  optional: ((DATA.follow && DATA.follow.optional_labels) || []).filter(l => !((DATA.follow && DATA.follow.labels) || []).includes(l)) };
+const ALL_ROSTERS = [...FOLLOW.labels, ...FOLLOW.optional].map(l => [l, new Set(((DATA.labels || {})[l] || []).flatMap(a => [norm(a), core(a)]).filter(n => n.length >= 3))]);
+const labelOn = l => FOLLOW.labels.includes(l) || state.prefs.labels.some(x => norm(x) === norm(l));
+let ROSTERS = ALL_ROSTERS.filter(([l]) => labelOn(l));   // いま効いているレーベルだけ。computeMatches のたびに作り直す
 const prefKey = (kind, v) => kind === "artists" ? core(v) : norm(v);
 const isFollowed = v => FOLLOW.artists.some(x => core(x) === core(v));
 const labelsOf = v => ROSTERS.filter(([, set]) => variants(v).some(x => set.has(x))).map(([l]) => l);
@@ -567,6 +573,7 @@ for (const e of EVENTS) {
 // 「Can」のような短い名前が他の単語の一部に当たらないよう、英数字の境界を見る
 const wordRe = s => new RegExp("(?<![a-z0-9])" + escRe(norm(s)) + "(?![a-z0-9])");
 function computeMatches() {
+  ROSTERS = ALL_ROSTERS.filter(([l]) => labelOn(l));
   const allArtists = [...FOLLOW.artists, ...state.prefs.artists.filter(x => !isFollowed(x))];
   const A = allArtists.filter(x => norm(x)).map(x => [x, core(x), wordRe(stripName(x) || x)]);
   const L = ROSTERS.map(([l, set]) => [l, set, wordRe(l)]);
@@ -659,7 +666,7 @@ function renderPlans() {
 }
 function renderTop() {
   renderPlans();
-  const n = state.prefs.artists.length + state.prefs.keywords.length + state.prefs.genres.length + FOLLOW.artists.length + FOLLOW.labels.length;
+  const n = state.prefs.artists.length + state.prefs.keywords.length + state.prefs.genres.length + state.prefs.labels.length + FOLLOW.artists.length + FOLLOW.labels.length;
   const up = upcoming();
   const byHits = state.forYouSort === "hits";
   // 日付順: アーティスト／レーベル一致を先に、その中で近い日から。ヒット数順: 一致の強さ（点数）が高い順、同点は近い日から。
@@ -827,13 +834,18 @@ function rosterBox(l) {
   const playing = new Map();
   for (const e of EVENTS) if (e.last >= TODAY) e._vars.flat().forEach(x => { if (!playing.has(x)) playing.set(x, e); });
   const on = list.filter(a => playing.has(core(a))), off = list.filter(a => !playing.has(core(a)));
+  const fixed = FOLLOW.labels.includes(l), following = labelOn(l);
   return h("div", { class: "roster" },
+    fixed ? h("div", { class: "hint", style: "margin-bottom:8px" }, "このレーベルは全員共通で追っています（外せません）。")
+      : h("div", { style: "margin-bottom:10px" }, h("button", { class: "pick", "aria-pressed": String(following),
+          onclick: () => { toggle("labels", l); fillPrefs(); } }, following ? `${l} を追っています（押すとやめる）` : `${l} を追う`)),
     h("div", { class: "hint" }, `${l} の所属アーティスト ${list.length}組（リリース数の多い順・MusicBrainz調べ）`),
     on.length ? h("div", { class: "picks", style: "margin-top:8px" }, on.map(a => h("button", { class: "pick", "aria-pressed": "true",
       onclick: () => { prefsDlg.close(); openEvent(playing.get(core(a))); } }, `${a} — 出演あり`))) : null,
     h("div", { class: "names" }, off.join(" ・ ")));
 }
 function fillPrefs() {
+  const allLabels = [...FOLLOW.labels, ...FOLLOW.optional];
   const ta = h("textarea", { class: "code", "aria-label": "好みデータ(JSON)" });
   ta.value = JSON.stringify(state.prefs);
   const msg = h("span", { class: "hint" });
@@ -842,13 +854,13 @@ function fillPrefs() {
     h("div", { class: "hint" }, "一致したイベントが「あなた向け」とカレンダーで強調されます。このブラウザに保存されます（下の「端末間で同期」で他の端末と揃えられます）。"),
     prefSection("artists", "アーティスト", "例: DJ Nobu", topCounts(e => e.lineup || [], "artists", 14)),
     h("h4", {}, "レーベル（所属アーティストごと追う）"),
-    h("div", { class: "picks" }, FOLLOW.labels.length
-      ? FOLLOW.labels.map(l => h("button", { class: "pick label", "aria-expanded": String(openLabel === l),
+    h("div", { class: "picks" }, allLabels.length
+      ? allLabels.map(l => h("button", { class: "pick label" + (labelOn(l) ? " on" : ""), "aria-expanded": String(openLabel === l),
           onclick: () => { openLabel = openLabel === l ? null : l; fillPrefs(); } },
-          l, h("span", { class: "lb" }, `  ${((DATA.labels || {})[l] || []).length}組 ${openLabel === l ? "▴" : "▾"}`)))
+          (labelOn(l) ? "★ " : "") + l, h("span", { class: "lb" }, `  ${((DATA.labels || {})[l] || []).length}組 ${openLabel === l ? "▴" : "▾"}`)))
       : h("span", { class: "hint" }, "未登録")),
-    openLabel && FOLLOW.labels.includes(openLabel) ? rosterBox(openLabel) : null,
-    h("div", { class: "hint", style: "margin-top:8px" }, "レーベルと常時フォローの追加は「追加リクエスト」から送ってください。"),
+    openLabel && allLabels.includes(openLabel) ? rosterBox(openLabel) : null,
+    h("div", { class: "hint", style: "margin-top:8px" }, "★ が追っているレーベルです。レーベル名を押すと所属アーティストが開き、そこで追う・やめるを選べます。一覧にないレーベルは「追加リクエスト」から送ってください。"),
     prefSection("keywords", "パーティー名などのキーワード", "例: BLACK SMOKER / りんご音楽祭", null),
     prefSection("genres", "ジャンル", "例: Techno", topCounts(e => e.genres || [], "genres", 16)),
     syncSection(),
