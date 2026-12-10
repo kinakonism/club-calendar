@@ -3,6 +3,9 @@
   "labels": [
     {"name": "Warp", "mbid": "46f0f4cd-8aab-4b33-b698-f459faf64190"},
     {"name": "mau5trap", "mbid": "7537b81d-1721-468f-ad2c-66b369432069"},
-    {"name": "hau5trap", "mbid": "4cf85332-733e-4b88-9856-7221030a6750"}
+    {"name": "hau5trap", "mbid": "4cf85332-733e-4b88-9856-7221030a6750"},
+    {"name": "Anjunabeats", "mbid": "4fcdf709-d710-4524-ae76-0d1c19c77d42"},
+    {"name": "Anjunadeep", "mbid": "5b66608b-878d-4d7a-a96b-6da38356f6c8"},
+    {"name": "Hospital Records", "mbid": "8562598d-60d1-4bd6-8b85-4d709e951770"}
   ]
 }

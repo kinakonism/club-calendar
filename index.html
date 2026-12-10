@@ -72,6 +72,7 @@ header.top .meta { color: var(--muted); font: 11.5px var(--mono); }
 .warn { margin: 10px 0 0; padding: 9px 13px; border: 1px solid var(--asia); border-radius: 10px; font-size: 13px; color: var(--asia); }
 
 /* section heading */
+[hidden] { display: none !important; }   /* 下の display:flex が hidden 属性を打ち消さないように */
 h2 { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 46px 0 14px; font: 400 30px/1 var(--display); letter-spacing: .03em; text-transform: uppercase; }
 h2 .idx { font: 700 11.5px var(--mono); letter-spacing: .12em; color: var(--hot); transform: translateY(-9px); text-shadow: 0 0 10px var(--hot); }
 h2 small { font: 400 12.5px var(--body); letter-spacing: .02em; text-transform: none; color: var(--muted); }
@@ -129,6 +130,7 @@ h2 small { font: 400 12.5px var(--body); letter-spacing: .02em; text-transform: 
 .chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--vc, var(--muted)); opacity: .3; }
 .chip[aria-pressed="true"] { color: var(--text); border-color: color-mix(in srgb, var(--vc, var(--muted)) 60%, var(--line)); background: color-mix(in srgb, var(--vc, var(--muted)) 9%, transparent); }
 .chip[aria-pressed="true"]::before { opacity: 1; box-shadow: 0 0 10px var(--vc, transparent); }
+.sortbar { display: flex; gap: 8px; margin: 0 0 10px; }
 .chip.v-rdc::before { background: var(--rainbow); }
 .chip.plain::before { display: none; }
 .chip.plain[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent; font-weight: 700; }
@@ -383,14 +385,15 @@ const isLive = v => !!(VENUES[v] || {}).live;
 
 // ---------- state
 const PREF_KEYS = ["artists", "keywords", "genres", "going", "maybe"];   // going / maybe は印を付けたイベントのID
-const state = { prefs: { artists: [], keywords: [], genres: [], going: [], maybe: [] }, venues: {}, onlyHits: false, month: TODAY.slice(0, 7), sel: TODAY };
+const state = { prefs: { artists: [], keywords: [], genres: [], going: [], maybe: [] }, venues: {}, onlyHits: false, forYouSort: "date", month: TODAY.slice(0, 7), sel: TODAY };
 try {
   const saved = JSON.parse(localStorage.getItem(STORE) || "null");
   if (saved && saved.prefs) for (const k of PREF_KEYS) if (Array.isArray(saved.prefs[k])) state.prefs[k] = saved.prefs[k].map(String);
   if (saved && saved.venues) state.venues = saved.venues;
+  if (saved && saved.forYouSort === "hits") state.forYouSort = "hits";
 } catch (_) { /* 保存領域が使えなくても表示はできる */ }
 function store() {
-  try { localStorage.setItem(STORE, JSON.stringify({ prefs: state.prefs, venues: state.venues })); } catch (_) {}
+  try { localStorage.setItem(STORE, JSON.stringify({ prefs: state.prefs, venues: state.venues, forYouSort: state.forYouSort })); } catch (_) {}
 }
 function save() { store(); queuePush(); }
 
@@ -658,9 +661,17 @@ function renderTop() {
   renderPlans();
   const n = state.prefs.artists.length + state.prefs.keywords.length + state.prefs.genres.length + FOLLOW.artists.length + FOLLOW.labels.length;
   const up = upcoming();
-  const mine = up.filter(e => e.score > 0).sort((a, b) => (b.strong - a.strong) || a.date.localeCompare(b.date) || b.score - a.score);
-  document.getElementById("forYouNote").textContent = n ? `${mine.length}件・アーティスト／レーベル一致を先に表示` : "";
-  fill(document.getElementById("forYou"), rowList(mine, 10,
+  const byHits = state.forYouSort === "hits";
+  // 日付順: アーティスト／レーベル一致を先に、その中で近い日から。ヒット数順: 一致の強さ（点数）が高い順、同点は近い日から。
+  const mine = up.filter(e => e.score > 0).sort(byHits
+    ? (a, b) => b.score - a.score || b.hits.length - a.hits.length || a.date.localeCompare(b.date)
+    : (a, b) => (b.strong - a.strong) || a.date.localeCompare(b.date) || b.score - a.score);
+  document.getElementById("forYouNote").textContent = n ? `${mine.length}件・${byHits ? "一致の多い順" : "アーティスト／レーベル一致を先に、日付順"}` : "";
+  const sortBtn = (key, label) => h("button", { class: "chip plain", "aria-pressed": String(state.forYouSort === key),
+    onclick: () => { if (state.forYouSort !== key) { state.forYouSort = key; store(); renderTop(); } } }, label);
+  fill(document.getElementById("forYou"),
+    mine.length > 1 ? h("div", { class: "sortbar", role: "group", "aria-label": "あなた向けの並び順" }, sortBtn("date", "日付順"), sortBtn("hits", "ヒット数順")) : null,
+    rowList(mine, 10,
     n ? "登録している好みに一致する今後のイベントはありません。" :
         "好みが未登録です。イベントを開いて出演者の☆やジャンルを押すと登録され、一致するイベントがここに並びます。"));
   const fresh = up.filter(isNew).sort((a, b) => b.score - a.score || (b.first_seen || "").localeCompare(a.first_seen || "") || a.date.localeCompare(b.date));
