@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-12T19:51+09:00",
+ "updated": "2026-12-13T17:56+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 22,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 21,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 44,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 26,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 25,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 97,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 67,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 68,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "www": {
    "ok": true,
-   "count": 152,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 154,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 99,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 100,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "cman": {
    "ok": true,
    "count": 136,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-12T19:51+09:00"
+   "count": 18,
+   "checked": "2026-12-13T17:56+09:00"
   },
   "edm": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-12T19:51+09:00"
+   "checked": "2026-12-13T17:56+09:00"
   }
  },
  "follow": {
@@ -1116,205 +1116,6 @@
   ]
  },
  "events": [
-  {
-   "id": "liquid:edl2_20261107",
-   "venue": "liquid",
-   "date": "2026-11-07",
-   "url": "https://www.liquidroom.net/schedule/edl2_20261107",
-   "title": "ELECTRIC DELAY LAND Vol.2",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "ELECTRIC DELAY LAND Vol.2"
-   ],
-   "text": "ELECTRIC DELAY LAND Vol.2\nELECTRIC DELAY LAND Vol.2",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:after-fdf26",
-   "venue": "oeast",
-   "date": "2026-11-07",
-   "url": "https://shibuya-o.com/east/schedule/after-fdf26/",
-   "title": "\"after FdF’26\"",
-   "open": "23:30",
-   "genres": [],
-   "lineup": [
-    "<O-EAST> Acid Pauli",
-    "Sylvan Esso (Dj set) <東問屋> Peter Power & Demian Araya",
-    "Thomash (hybrid live set)"
-   ],
-   "text": "\"after FdF’26\"\n<O-EAST> Acid Pauli / Sylvan Esso (Dj set) <東問屋> Peter Power & Demian Araya / Thomash (hybrid live set)",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:ツタロックdig-live-vol-21",
-   "venue": "oeast",
-   "date": "2026-11-07",
-   "url": "https://shibuya-o.com/east/schedule/%e3%83%84%e3%82%bf%e3%83%ad%e3%83%83%e3%82%afdig-live-vol-21/",
-   "title": "ツタロックDIG LIVE Vol.21",
-   "open": "15:00",
-   "genres": [],
-   "lineup": [
-    "the奥歯’s",
-    "ORCALAND",
-    "grating hunny",
-    "komsume",
-    "bokula.",
-    "Wienners"
-   ],
-   "text": "ツタロックDIG LIVE Vol.21\nthe奥歯’s / ORCALAND / grating hunny / komsume / bokula. / Wienners",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15465",
-   "venue": "unit",
-   "date": "2026-11-07",
-   "url": "https://www.unit-tokyo.com/schedule/15465/",
-   "title": "TOKYO SKI NIGHT",
-   "open": "",
-   "genres": [],
-   "lineup": [],
-   "text": "TOKYO SKI NIGHT",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14674",
-   "venue": "unit",
-   "date": "2026-11-07",
-   "url": "https://www.unit-tokyo.com/schedule/14674/",
-   "title": "「Us」",
-   "open": "16:45",
-   "genres": [],
-   "lineup": [
-    "JIJIM"
-   ],
-   "text": "「Us」\nJIJIM",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "vent:ku-haku-6",
-   "venue": "vent",
-   "date": "2026-11-07",
-   "url": "http://vent-tokyo.net/schedule/ku-haku-6/",
-   "title": "ku-haku",
-   "open": "23:00",
-   "genres": [
-    "Techno"
-   ],
-   "lineup": [
-    "Sandrien",
-    "CRAZY NEO",
-    "AYUMI",
-    "KIRIHHARA",
-    "NICK × SOJOURNA",
-    "WASABI",
-    "SK × SHIE"
-   ],
-   "text": "Sandrien\nCRAZY NEO\nAYUMI\nKIRIHHARA\nNICK × SOJOURNA\nWASABI\nSK × SHIE",
-   "price": "¥4000",
-   "venue_name": "VENT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:110726",
-   "venue": "womb",
-   "date": "2026-11-07",
-   "url": "https://www.womb.co.jp/ja/events/110726",
-   "title": "WOMB PRESENTS HERNAN CATTANEO",
-   "open": "23:00",
-   "genres": [
-    "Progressive House",
-    "Techno",
-    "House"
-   ],
-   "lineup": [
-    "HERNAN CATTANEO",
-    "DJ OGAWA",
-    "RINDEAU",
-    "Rio Kawamoto",
-    "TORAO",
-    "MONKEY TIMERS",
-    "GLASS ELEVATOR",
-    "YUICHIRO KOTANI"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥4000\nADVANCE TICKETS: ¥3500",
-   "price": "DOOR: ¥4000 / ADVANCE TICKETS: ¥3500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020155",
-   "venue": "www",
-   "date": "2026-11-07",
-   "url": "https://www-shibuya.jp/schedule/020155.php",
-   "title": "Billionhappy [Eastern Margins] / MCR-T [Live From Earth] / lilbesh ramko / kegøn / PAS TASTA / Yurushitenyan — CANTEEN presents attic – Live from Margins : Tokyo",
-   "open": "24:00",
-   "genres": [],
-   "lineup": [
-    "Billionhappy [Eastern Margins]",
-    "MCR-T [Live From Earth]",
-    "lilbesh ramko",
-    "kegøn",
-    "PAS TASTA",
-    "Yurushitenyan"
-   ],
-   "text": "Billionhappy [Eastern Margins] / MCR-T [Live From Earth] / lilbesh ramko / kegøn / PAS TASTA / Yurushitenyan",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:020042",
-   "venue": "www",
-   "date": "2026-11-07",
-   "url": "https://www-shibuya.jp/schedule/020042.php",
-   "title": "GRAY / Loco — J.E.T. TOUR SERIES – GRAY & LOCO LIVE IN JAPAN 2026",
-   "open": "17:30",
-   "genres": [],
-   "lineup": [
-    "GRAY",
-    "Loco"
-   ],
-   "text": "GRAY / Loco — J.E.T. TOUR SERIES – GRAY & LOCO LIVE IN JAPAN 2026\nGRAY / Loco",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:020183",
-   "venue": "www",
-   "date": "2026-11-07",
-   "url": "https://www-shibuya.jp/schedule/020183.php",
-   "title": "Grape Kiki — Grape Kiki pre 葡萄狩り、待ち合わせはWWW",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "Grape Kiki"
-   ],
-   "text": "Grape Kiki — Grape Kiki pre 葡萄狩り、待ち合わせはWWW\nGrape Kiki",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "zero:yonaguni-fiesta-1107",
-   "venue": "zero",
-   "date": "2026-11-07",
-   "url": "https://zerotokyo.jp/event/yonaguni-fiesta-1107/",
-   "title": "YONAGUNI FIESTA",
-   "open": "23:00",
-   "genres": [
-    "All Mix",
-    "Reggaeton"
-   ],
-   "lineup": [],
-   "text": "11PM\n[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS / LATIN HITS / ALL MIX〉\nCYBERJAPAN DANCERS：MIYURI / MINAMI\n[B3 RING]\n〈GLOBAL TOP HITS / BACHATA / SALSA / MERENGUE / DEMBOW / BRAZILIAN FUNK〉\nYONAGUNI FIESTA\n💎 VIP RESERVATION\nFor VIP reservations, please check our website.",
-   "price": "WOMEN：¥3,000- / MEN：¥4,000- / FASTPASS TICKET： / WOMEN：¥2,500- (優先入場・入場料金含む) / MEN：¥3,500- (優先入場・入場料金含む) / 整列開始：10PM / ※各種優待対象外",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "cman:death-cab-for-cutie_2026-2026-11-08-大阪",
    "venue": "cman",
@@ -8590,7 +8391,7 @@
    "lineup": [
     "KAGVYA"
    ],
-   "text": "KAGVYA\nKAGVYA\nHIPHOP CREW",
+   "text": "KAGVYA\nKAGVYA",
    "venue_name": "V2 TOKYO",
    "first_seen": null
   },
@@ -9348,12 +9149,8 @@
    "title": "glaive tokyo Additional show",
    "open": "19:00",
    "genres": [],
-   "lineup": [
-    "glaive",
-    "lilbesh ramko",
-    "doggie"
-   ],
-   "text": "glaive\nlilbesh ramko\ndoggie\nADV: 4,000+1D\nTicket/ ZAIKO",
+   "lineup": [],
+   "text": "【公演中止のお知らせ】\n【Show Cancellation Notice】\nWe sincerely apologize to everyone who was looking forward to the show and for the short notice.\nFurther details regarding ticket refunds will be announced as soon as they are confirmed.",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
   },
@@ -12517,6 +12314,31 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "asia:261229-pht-basskingdom",
+   "venue": "asia",
+   "date": "2026-12-29",
+   "url": "https://clubasia.jp/events/261229-pht-basskingdom",
+   "title": "2026'FINALL・PARTY HARD TUESDAY × V.I.P HI-POWER PRESENTS BASS KINGDOM \"SOUND SESSION & RUB A DUB SHOWCASE\"",
+   "open": "23:00",
+   "genres": [
+    "Reggae / Dancehall"
+   ],
+   "lineup": [
+    "BOY-KEN",
+    "SHIBA-YANKEE",
+    "YOU THE ROCK",
+    "ATOOSHI",
+    "KEN-U",
+    "DOMINO-KAT",
+    "FULL",
+    "PARTY HARD TUESDAY",
+    "毎週火曜心配無用"
+   ],
+   "text": "2026'FINALL・PARTY HARD TUESDAY\n×\nV.I.P HI-POWER PRESENTS, BASS KINGDOM\n\"SOUND SESSION & RUB A DUB SHOWCASE\"\n2026.12.29 TUE\nOPEN : 23:00 / CLOSE : MORNING\nADM : ¥3,500\nADV : ¥3,000\nzaiko ticket : https://cultureofasia.zaiko.io/buy/1CFM:Ugv:aea0d\n【MAIN FLOOR】\n- ARTIST -\nBOY-KEN\nSHIBA-YANKEE\nYOU THE ROCK★\nATOOSHI\nKEN-U\nDOMINO-KAT\nFULL\n- SOUND -\nTHUNDER KILLA\nBIG BLAZE WILDERS\nBLACK NINJA\nARTICAL PRIDE\nYARZ\nJIGGY ROCK\nMASTER BRIDGE\n【1F LOUNGE】\nPARTY HARD TUESDAY\n毎週火曜心配無用\n- SOUND -\nRACY BULLET & MORE…\n- SOUND SYSTEM -\nV.I.P HI-POWER\nNOISE SOUND SYSTEM",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "cman:loudness-2025-2026-extra-2026-12-29-東京",
    "venue": "cman",
    "date": "2026-12-29",
@@ -13132,7 +12954,15 @@
     "Techno"
    ],
    "lineup": [
-    "SVEN VÄTH"
+    "SVEN VÄTH",
+    "DJ AKi",
+    "TOMMY WADA",
+    "SATOSHI OTSUKI",
+    "KEiTA",
+    "Licaxxx",
+    "CYK",
+    "kengotaki",
+    "Rat"
    ],
    "text": "23:00-4:30\n【当日券/DOOR】 BEFORE 1:00 ¥8000 ‖ AFTER 1:00 ¥5000\n【早割券/EARLY BIRD】 (100枚限定/LIMITED 100) ¥5000 ▶︎完売/SOLD OUT\n【前売券/ADVANCE TICKETS】¥6000",
    "price": "【当日券/DOOR】 BEFORE 1:00 ¥8000 ‖ AFTER 1:00 ¥5000 / 【早割券/EARLY BIRD】 (100枚限定/LIMITED 100) ¥5000 ▶︎完売/SOLD OUT / 【前売券/ADVANCE TICKETS】¥6000",
@@ -16190,6 +16020,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:yosugala-new-year-band-set-live-2027年もよろしくね！東京編",
+   "venue": "oeast",
+   "date": "2027-02-13",
+   "url": "https://shibuya-o.com/east/schedule/yosugala-new-year-band-set-live-2027%e5%b9%b4%e3%82%82%e3%82%88%e3%82%8d%e3%81%97%e3%81%8f%e3%81%ad%ef%bc%81%e6%9d%b1%e4%ba%ac%e7%b7%a8/",
+   "title": "yosugala NEW YEAR BAND SET LIVE -2027年もよろしくね！東京編-",
+   "open": "16:15",
+   "genres": [],
+   "lineup": [
+    "yosugala"
+   ],
+   "text": "yosugala",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "unit:15250",
    "venue": "unit",
    "date": "2027-02-13",
@@ -18002,6 +17847,21 @@
    "first_seen": null
   },
   {
+   "id": "unit:15721",
+   "venue": "unit",
+   "date": "2027-03-15",
+   "url": "https://www.unit-tokyo.com/schedule/15721/",
+   "title": "“Day9-Drug of Aurora-”",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "9DayzGlitchClubTokyo"
+   ],
+   "text": "“Day9-Drug of Aurora-”\n9DayzGlitchClubTokyo",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "oeast:ravidavi-東名阪ツアー2nd-anniversary-live",
    "venue": "oeast",
    "date": "2027-03-16",
@@ -19449,6 +19309,22 @@
    "first_seen": null
   },
   {
+   "id": "www:020300",
+   "venue": "www",
+   "date": "2027-04-30",
+   "url": "https://www-shibuya.jp/schedule/020300.php",
+   "title": "Faulieu. / and more — Faulieu. 2man LIVE",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "Faulieu.",
+    "and more"
+   ],
+   "text": "Faulieu. / and more — Faulieu. 2man LIVE\nFaulieu. / and more",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "cman:so-so-oneman-live-2027-2027-05-01-東京",
    "venue": "cman",
    "date": "2027-05-01",
@@ -19612,6 +19488,24 @@
    "text": "Maki presents.「三色」2027\nMaki",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020309",
+   "venue": "www",
+   "date": "2027-05-19",
+   "url": "https://www-shibuya.jp/schedule/020309.php",
+   "title": "Steve Ignorant Band -CRASS / SAIGAN TERROR / ZENOCIDE / DJ：HIKARU — 「NAGASAKI NIGHTMARE 」Steve Ignorant band Performing CRASS JAPAN TOUR 2027",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "Steve Ignorant Band -CRASS",
+    "SAIGAN TERROR",
+    "ZENOCIDE",
+    "DJ:HIKARU"
+   ],
+   "text": "Steve Ignorant Band -CRASS / SAIGAN TERROR / ZENOCIDE / DJ:HIKARU",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "cman:man-with-a-mission_2027-2027-05-20-栃木",
