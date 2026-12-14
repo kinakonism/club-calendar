@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-13T17:56+09:00",
+ "updated": "2026-12-14T18:17+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "circus": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "womb": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "vent": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "liquid": {
    "ok": true,
-   "count": 97,
-   "checked": "2026-12-13T17:56+09:00"
+   "count": 100,
+   "checked": "2026-12-14T18:17+09:00"
   },
   "unit": {
    "ok": true,
    "count": 68,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "www": {
    "ok": true,
    "count": 154,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 136,
-   "checked": "2026-12-13T17:56+09:00"
+   "count": 139,
+   "checked": "2026-12-14T18:17+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 18,
-   "checked": "2026-12-13T17:56+09:00"
+   "count": 17,
+   "checked": "2026-12-14T18:17+09:00"
   },
   "edm": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-13T17:56+09:00"
+   "checked": "2026-12-14T18:17+09:00"
   }
  },
  "follow": {
@@ -1116,181 +1116,6 @@
   ]
  },
  "events": [
-  {
-   "id": "cman:death-cab-for-cutie_2026-2026-11-08-大阪",
-   "venue": "cman",
-   "date": "2026-11-08",
-   "url": "https://www.creativeman.co.jp/event/death-cab-for-cutie_2026/",
-   "title": "DEATH CAB FOR CUTIE（大阪）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "DEATH CAB FOR CUTIE"
-   ],
-   "text": "DEATH CAB FOR CUTIE（大阪）\nDEATH CAB FOR CUTIE\n当日券あり",
-   "venue_name": "大阪（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:bachikanshikokni_aisaretai-2026-11-08-東京",
-   "venue": "cman",
-   "date": "2026-11-08",
-   "url": "https://www.creativeman.co.jp/event/bachikanshikokni_aisaretai/",
-   "title": "バチカン市国に愛されたい（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "バチカン市国に愛されたい"
-   ],
-   "text": "バチカン市国に愛されたい（東京）\nバチカン市国に愛されたい",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:edl2_20261108",
-   "venue": "liquid",
-   "date": "2026-11-08",
-   "url": "https://www.liquidroom.net/schedule/edl2_20261108",
-   "title": "ELECTRIC DELAY LAND Vol.2",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "ELECTRIC DELAY LAND Vol.2"
-   ],
-   "text": "ELECTRIC DELAY LAND Vol.2\nELECTRIC DELAY LAND Vol.2",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:bikn-shibuya-2026",
-   "venue": "oeast",
-   "date": "2026-11-08",
-   "url": "https://shibuya-o.com/east/schedule/bikn-shibuya-2026/",
-   "title": "BiKN shibuya 2026",
-   "open": "11:00",
-   "genres": [],
-   "lineup": [],
-   "text": "BiKN shibuya 2026",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14041",
-   "venue": "unit",
-   "date": "2026-11-08",
-   "url": "https://www.unit-tokyo.com/schedule/14041/",
-   "title": "『IN n’ OUT』【公演中止】",
-   "open": "16:15",
-   "genres": [],
-   "lineup": [
-    "水咲加奈"
-   ],
-   "text": "『IN n’ OUT』【公演中止】\n水咲加奈",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:110826",
-   "venue": "womb",
-   "date": "2026-11-08",
-   "url": "https://www.womb.co.jp/ja/events/110826",
-   "title": "NESTAL",
-   "open": "23:00",
-   "genres": [
-    "K-POP"
-   ],
-   "lineup": [
-    "JUNK.PARK",
-    "CHIKA",
-    "MUTSUMI PAPA",
-    "KENDI",
-    "MAO"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥2000 (1DRINK付/ 1DRINK INCLUDED)",
-   "price": "DOOR: ¥2000 (1DRINK付/ 1DRINK INCLUDED)",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:019829",
-   "venue": "www",
-   "date": "2026-11-08",
-   "url": "https://www-shibuya.jp/schedule/019829.php",
-   "title": "ACO — 『MULIEBRITY〜ACO 30th Anniversary All Time Best〜』ワンマンライブ",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "ACO"
-   ],
-   "text": "ACO — 『MULIEBRITY〜ACO 30th Anniversary All Time Best〜』ワンマンライブ\nACO",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019850",
-   "venue": "www",
-   "date": "2026-11-08",
-   "url": "https://www-shibuya.jp/schedule/019850.php",
-   "title": "バチカン市国に愛されたい — 2nd ONEMAN TOUR「僕らのしあわせの定義」",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "バチカン市国に愛されたい"
-   ],
-   "text": "バチカン市国に愛されたい",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "zero:drop-the-beat-1108",
-   "venue": "zero",
-   "date": "2026-11-08",
-   "url": "https://zerotokyo.jp/event/drop-the-beat-1108/",
-   "title": "DROP THE BEAT",
-   "open": "23:00",
-   "genres": [
-    "Hip Hop",
-    "House",
-    "Open Format",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "Nia Varan",
-    "Marco",
-    "404ghostboy",
-    "HADES",
-    "MAGOLLA",
-    "KENNY",
-    "IORI",
-    "LIL HAPPY",
-    "Mike",
-    "Guy",
-    "Akira",
-    "BIRTHDAY PICK UP LIVE:CR.GAEL",
-    "Neejas Rala",
-    "P-three",
-    "kanbow",
-    "Laimu.",
-    "BUMP",
-    "RIKU",
-    "JOTARO",
-    "NOB",
-    "MUN",
-    "HARUWA",
-    "ARIEL",
-    "SIMON POP",
-    "JENGA",
-    "O2",
-    "LUCAS",
-    "YUCO",
-    "YOSHIKI"
-   ],
-   "text": "11PM\n[B3 RING]\n〈OPEN FORMAT〉\nLIVE：Nia Varan / Marco / 404ghostboy / HADES\nDJ：MAGOLLA / KENNY / IORI / LIL HAPPY / Mike / Guy / Akira\nPOP UP：R1ØT HØL1C\n[B2 BOX]\n〈HIP HOP〉\n-INFINITY EXTRA-\nBIRTHDAY PICK UP LIVE：CR.GAEL / Neejas Rala / P-three\nLIVE：kanbow / Laimu.\nDJ：BUMP / RIKU / JOTARO / NOB / MUN\n[B2 R BAR]\n〈HOUSE / TECH HOUSE / TECHNO〉\n-CRUCIAL SOUND-\nDJ：HARUWA / ARIEL / SIMON POP / JENGA / O2 / LUCAS\n[B1 TERRACE]\n〈OPEN FORMAT〉\nDJ：YUCO / YOSHIKI / IORI / LIL HAPPY\nDROP THE BEAT",
-   "price": "DOOR：¥2,500-",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "cman:death-cab-for-cutie_2026-2026-11-09-東京",
    "venue": "cman",
@@ -7023,31 +6848,11 @@
    "venue": "asia",
    "date": "2026-12-05",
    "url": "https://clubasia.jp/events/emunkc",
-   "title": "ゑむNKC",
-   "open": "22:30",
-   "genres": [
-    "Live",
-    "Bass"
-   ],
-   "lineup": [
-    "DNGDNGDNG",
-    "MNKC",
-    "Akira Arasawa",
-    "Louis Shannon",
-    "de-sheevo",
-    "森",
-    "chomo",
-    "青",
-    "ヒロト",
-    "Aki Kitajima",
-    "Hi樂",
-    "IYO & TAICHI",
-    "SUNGA",
-    "Sakuma",
-    "Romy Mats",
-    "Ozwick"
-   ],
-   "text": "2026.12.5_SAT\n『ゑむNKC 』\n📍club asia\n🛹22:30-23:00 EVISEN試写会 (Japanese Super Rat)\n⏰23:00-05:00 ALL FLOORS OPEN\n────────\n✸ PRICE\n・~23:00 ¥2,000\n・adv ¥4,000+1D\n・door ¥5,000+1D\n・U23 ¥3,000+1D\n✸ TICKET\n・ZAIKO｜https://cultureofasia.zaiko.io/ja/e/mnkc-dngdngdng\n・RA｜https://ja.ra.co/events/2594516\n────────\n✸ MAIN FLOOR\n🛹22:30-23:00 EVISEN試写会(Japanese Super Rat)\n▼23:00~ ▼\nDNGDNGDNG (from Peru)\nMNKC\nAkira Arasawa\nLouis Shannon\nde-sheevo\n✸ LOUNGE FLOOR - Dance sports -\n森\nchomo\n青\nヒロト(JP)\nAki Kitajima\nHi樂\nIYO & TAICHI\n✸ 2nd FLOOR -Base-Floor -\nSUNGA(Base set)\nSakuma (Base set)\nRomy Mats\nOzwick",
+   "title": "emunkc",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
    "venue_name": "club asia",
    "first_seen": "2026-11-27"
   },
@@ -8771,7 +8576,7 @@
    "lineup": [
     "DOHA"
    ],
-   "text": "DOHA\nDOHA\nDJ / MUSIC & STAGE DIRECTOR",
+   "text": "DOHA\nDOHA",
    "venue_name": "V2 TOKYO",
    "first_seen": null
   },
@@ -9357,6 +9162,21 @@
    "text": "REIKO（東京）\nREIKO",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "liquid:venuerental_20261215",
+   "venue": "liquid",
+   "date": "2026-12-15",
+   "url": "https://www.liquidroom.net/schedule/venuerental_20261215",
+   "title": "ホールレンタル",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "ホールレンタル"
+   ],
+   "text": "ホールレンタル\nホールレンタル",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oeast:tendre-one-man-live-2026-『actually』",
@@ -9953,9 +9773,11 @@
    "genres": [],
    "lineup": [
     "riria",
-    "Saint Ludo"
+    "Saint Ludo",
+    "Kamui Wada",
+    "2swing"
    ],
-   "text": "LINE UP：\nriria\nSaint Ludo\n+MORE\nOPEN 23:00\nADV: ¥4,400\nTICKET: RA\nイープラス : https://eplus.jp/riria/",
+   "text": "LINE UP：\nriria\nSaint Ludo\nKamui Wada\n2swing\nOPEN 23:00\nADV: ¥4,400\nTICKET: RA\nイープラス : https://eplus.jp/riria/",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
   },
@@ -10111,7 +9933,8 @@
    "title": "AMNESIA IBIZA 50TH ANNIVERSARY",
    "open": "23:00",
    "genres": [
-    "Tech House"
+    "Tech House",
+    "Techno"
    ],
    "lineup": [
     "MARCO FARAONE",
@@ -10300,7 +10123,7 @@
    "lineup": [
     "LOUDNESS"
    ],
-   "text": "LOUDNESS（香川）\nLOUDNESS",
+   "text": "LOUDNESS（香川）\nLOUDNESS\n発売中",
    "venue_name": "香川（Creativeman）",
    "first_seen": "2026-12-01"
   },
@@ -10561,7 +10384,7 @@
    "lineup": [
     "LOUDNESS"
    ],
-   "text": "LOUDNESS（広島）\nLOUDNESS",
+   "text": "LOUDNESS（広島）\nLOUDNESS\n発売中",
    "venue_name": "広島（Creativeman）",
    "first_seen": "2026-12-01"
   },
@@ -10651,6 +10474,33 @@
    "first_seen": null
   },
   {
+   "id": "womb:122026",
+   "venue": "womb",
+   "date": "2026-12-20",
+   "url": "https://www.womb.co.jp/ja/events/122026",
+   "title": "ASK TASK – 1ST ANNIVERSARY",
+   "open": "23:00",
+   "genres": [
+    "Tech House"
+   ],
+   "lineup": [
+    "JEEN SEIGO",
+    "VINO",
+    "Y'K",
+    "You Liang",
+    "Dylahn",
+    "Kino Carey",
+    "KIBΘ",
+    "K4BUKI",
+    "RÉ:ØN",
+    "NAOHIRO YAKO"
+   ],
+   "text": "23:00\nDOOR: ¥1500",
+   "price": "DOOR: ¥1500",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "www:020179",
    "venue": "www",
    "date": "2026-12-20",
@@ -10716,6 +10566,37 @@
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "circus:lightner-vol-2",
+   "venue": "circus",
+   "date": "2026-12-21",
+   "url": "https://circus-tokyo.jp/event/lightner-vol-2/",
+   "title": "“LIGHTNER” vol.2",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "内田 聡一郎",
+    "sakuma",
+    "icoma",
+    "fuka",
+    "3GO",
+    "SPRINGLING",
+    "Law Noir",
+    "楽人",
+    "Yuuka",
+    "Hideki",
+    "GUNMO",
+    "takumax",
+    "anna",
+    "yoko",
+    "dodgesunny",
+    "hayato",
+    "hana"
+   ],
+   "text": "LINE UP：\n-B1F-\n内田 聡一郎\nsakuma\nicoma\nfuka(eyed)\n3GO\nSPRINGLING\nLaw Noir\n-1F-\n楽人\nYuuka\nHideki\nGUNMO\ntakumax\nanna\nyoko\ndodgesunny\nhayato\nhana\nOPEN 18:00-26:00\nDOOR: ¥2,500\nADV: ¥2,000\n美容学生: ¥1,500",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "liquid:decemberschildren_20261221",
@@ -12307,8 +12188,31 @@
     "Hard Dance",
     "Hardcore"
    ],
-   "lineup": [],
-   "text": "11PM\n[OTHER]\n【LINEUP】\nHellzappopin’ / キュニコ / LABOnes. / mimi kiddy / ネムレス armed with TARACHINE\n電脳一舞踏会 -納年祭-",
+   "lineup": [
+    "はっぱ",
+    "HiTOMi",
+    "KAYLLY",
+    "KURORO",
+    "N4Gi",
+    "NOIA",
+    "SDF",
+    "T.M.P",
+    "Alicemetix",
+    "d.j.ァネイロ",
+    "ど〜ぱみん",
+    "Hylen",
+    "YUKIYANAGI",
+    "zensen",
+    "前澤",
+    "BA-CHI",
+    "Choro_Q",
+    "えあ",
+    "イヌザキ",
+    "RuuChan",
+    "空野およぐ",
+    "suikoko"
+   ],
+   "text": "11PM\n[B4 Z HALL]\naran / DJ Noriken / ケンモチヒデフミ / kors k / Massive New Krew / PASTEL RADIO / RoughSketch / Ryu☆ / USAO\n[B4F ENTER]\n[B3 RING]\n[B2 BOX]\nはっぱ / HiTOMi / KAYLLY / KURORO / N4Gi / NOIA / SDF / T.M.P\n[B2 R BAR]\nAlicemetix / d.j.ァネイロ / ど〜ぱみん / Hylen / YUKIYANAGI / zensen / 前澤\n[B1 TERRACE]\nBA-CHI- / Choro_Q / えあ / イヌザキ / RuuChan / 空野およぐ / suikoko\n電脳一舞踏会 -納年祭-",
    "price": "DOOR : ￥5,000- / ADV : ￥4,000- / ※前売り券は、12月28日(月)23:00までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -12349,7 +12253,7 @@
    "lineup": [
     "LOUDNESS"
    ],
-   "text": "LOUDNESS（東京）\nLOUDNESS",
+   "text": "LOUDNESS（東京）\nLOUDNESS\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": "2026-12-01"
   },
@@ -14492,7 +14396,7 @@
    "lineup": [
     "SIRUP"
    ],
-   "text": "SIRUP（神奈川）\nSIRUP",
+   "text": "SIRUP（神奈川）\nSIRUP\n発売中",
    "venue_name": "神奈川（Creativeman）",
    "first_seen": null
   },
@@ -15357,6 +15261,21 @@
    "first_seen": null
   },
   {
+   "id": "liquid:singershigh_20270203",
+   "venue": "liquid",
+   "date": "2027-02-03",
+   "url": "https://www.liquidroom.net/schedule/singershigh_20270203",
+   "title": "シンガーズハイ — CLUB HIGH PARTY 2027",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "シンガーズハイ"
+   ],
+   "text": "シンガーズハイ — CLUB HIGH PARTY 2027\nシンガーズハイ",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "circus:tiffany-day-circus-tokyo-second-show",
    "venue": "circus",
    "date": "2027-02-04",
@@ -16155,6 +16074,21 @@
    "first_seen": null
   },
   {
+   "id": "cman:underscores27-2027-02-15-大阪",
+   "venue": "cman",
+   "date": "2027-02-15",
+   "url": "https://www.creativeman.co.jp/event/underscores27/",
+   "title": "underscores（大阪）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "underscores"
+   ],
+   "text": "underscores（大阪）\nunderscores",
+   "venue_name": "大阪（Creativeman）",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "cman:chapterhouse27-2027-02-16-東京",
    "venue": "cman",
    "date": "2027-02-16",
@@ -16180,7 +16114,7 @@
    "lineup": [
     "FATHER OF PEACE"
    ],
-   "text": "FATHER OF PEACE（東京）\nFATHER OF PEACE\n発売中",
+   "text": "FATHER OF PEACE（東京）\nFATHER OF PEACE\nSOLD OUT",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -16198,6 +16132,21 @@
    "text": "WEEZER（大阪）\nWEEZER\n発売中",
    "venue_name": "大阪（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "cman:underscores27-2027-02-16-東京",
+   "venue": "cman",
+   "date": "2027-02-16",
+   "url": "https://www.creativeman.co.jp/event/underscores27/",
+   "title": "underscores（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "underscores"
+   ],
+   "text": "underscores（東京）\nunderscores",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "oeast:tokyo-girls-girls-valentine",
@@ -16226,6 +16175,21 @@
    "text": "CHAPTERHOUSE（東京）\nCHAPTERHOUSE\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "cman:father-of-peace27-2027-02-17-東京",
+   "venue": "cman",
+   "date": "2027-02-17",
+   "url": "https://www.creativeman.co.jp/event/father-of-peace27/",
+   "title": "FATHER OF PEACE（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "FATHER OF PEACE"
+   ],
+   "text": "FATHER OF PEACE（東京）\nFATHER OF PEACE\n追加公演",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "liquid:applevinegarmusicaward2027_20270217",
@@ -16319,6 +16283,21 @@
    "text": "WEEZER（愛知）\nWEEZER\n発売中",
    "venue_name": "愛知（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "liquid:tsumiki_20270218",
+   "venue": "liquid",
+   "date": "2027-02-18",
+   "url": "https://www.liquidroom.net/schedule/tsumiki_20270218",
+   "title": "ツミキ — tsumiki 1st LIVE「DEMPA BOY」",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "ツミキ"
+   ],
+   "text": "ツミキ — tsumiki 1st LIVE「DEMPA BOY」\nツミキ",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "www:020232",
@@ -16477,7 +16456,7 @@
    "lineup": [
     "FATHER OF PEACE"
    ],
-   "text": "FATHER OF PEACE（京都）\nFATHER OF PEACE\n発売中",
+   "text": "FATHER OF PEACE（京都）\nFATHER OF PEACE\n残りわずか",
    "venue_name": "京都（Creativeman）",
    "first_seen": null
   },
@@ -16582,7 +16561,7 @@
    "lineup": [
     "SIRUP"
    ],
-   "text": "SIRUP（東京）\nSIRUP",
+   "text": "SIRUP（東京）\nSIRUP\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -16910,7 +16889,7 @@
    "lineup": [
     "FATHER OF PEACE"
    ],
-   "text": "FATHER OF PEACE（東京）\nFATHER OF PEACE\n発売中",
+   "text": "FATHER OF PEACE（東京）\nFATHER OF PEACE\nSOLD OUT",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -18913,7 +18892,7 @@
    "lineup": [
     "STARGLOW"
    ],
-   "text": "STARGLOW（東京）\nSTARGLOW",
+   "text": "STARGLOW（東京）\nSTARGLOW\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -18941,7 +18920,7 @@
    "lineup": [
     "STARGLOW"
    ],
-   "text": "STARGLOW（東京）\nSTARGLOW",
+   "text": "STARGLOW（東京）\nSTARGLOW\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
