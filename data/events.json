@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-16T00:11+09:00",
+ "updated": "2026-12-16T18:23+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 21,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 43,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 44,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "vent": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 20,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "liquid": {
    "ok": true,
-   "count": 100,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 101,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "unit": {
    "ok": true,
    "count": 68,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "www": {
    "ok": true,
-   "count": 160,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 162,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 103,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 104,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 139,
-   "checked": "2026-12-16T00:11+09:00"
+   "count": 140,
+   "checked": "2026-12-16T18:23+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "tk": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   },
   "edm": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-16T00:11+09:00"
+   "checked": "2026-12-16T18:23+09:00"
   }
  },
  "follow": {
@@ -7167,13 +7167,11 @@
    "venue": "asia",
    "date": "2026-12-08",
    "url": "https://clubasia.jp/events/261208-pht",
-   "title": "PARTY HARD TUESDAY",
-   "open": "24:00",
-   "genres": [
-    "Reggae / Dancehall"
-   ],
+   "title": "261208-pht",
+   "open": "",
+   "genres": [],
    "lineup": [],
-   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\n㊗️ ARTICAL PRIDE サトル！BDB!!!\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n----------\n2026.12/1.TUESDAY\n- Sound -\n◆ ARTICAL PRIDE\n@articalpride_satoru\n◆ SOY from HUMAN CREST\n@soy_humancrest\n@human_crest_official\n◆ KYOYA from ZODIAC DISCO\n@zodiacdiscosound\n@kyoyazodiacdiscosound\n◆ RACY BULLET\n@masamatixxx\n@kdp405\n@kenutyo\n@dominocat66\n@racy578\n@yoko_t_racy_bullet\n@sohbadly\n@pzee03\n@shin_to_badstoned\n@kaaana0318\n@kdp_info\n@goldyy_028\n@djwato_starlight_kdp010\n-FOOD-\n◆ マガリビby KIDOTAMA\n@magharibi_\n@tamamikido\nINFO :\n----------\n《ATTENTION》\n#partyhardtuesday #RacyBullet #reggaedancehall",
+   "text": "",
    "venue_name": "club asia",
    "first_seen": "2026-12-03"
   },
@@ -9153,9 +9151,28 @@
    "lineup": [
     "Zilqy"
    ],
-   "text": "Zilqy（東京）\nZilqy\n発売中",
+   "text": "Zilqy（東京）\nZilqy\n当日券あり",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "dommune:2026-121601",
+   "venue": "dommune",
+   "date": "2026-12-16",
+   "url": "https://www.dommune.com/streamings/2026/121601/",
+   "title": "｢鬼畜 青山正明」＜清談社Publico＞刊行記念 帰ってきた『危ないX号』―またはカリスマ・鬼畜・アウトローを語る試み",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "五庵保典",
+    "宇川直宏",
+    "釣崎清隆",
+    "柳下毅一郎",
+    "好事家ジェネ"
+   ],
+   "text": "",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "liquid:ali_20261216",
@@ -9269,6 +9286,21 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "www:020321",
+   "venue": "www",
+   "date": "2026-12-16",
+   "url": "https://www-shibuya.jp/schedule/020321.php",
+   "title": "電脳ヒメカ — 電脳ヒメカ特別衣装限定ONEMAN「ネガイボシ-黒-」第８戦",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "電脳ヒメカ"
+   ],
+   "text": "電脳ヒメカ — 電脳ヒメカ特別衣装限定ONEMAN「ネガイボシ-黒-」第８戦\n電脳ヒメカ",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "asia:club-asia-98-s-thursday-98connection〜year-end-party-sp〜",
    "venue": "asia",
    "date": "2026-12-17",
@@ -9315,7 +9347,7 @@
    "lineup": [
     "A Perfect Circle"
    ],
-   "text": "A Perfect Circle（大阪）\nA Perfect Circle\n発売中",
+   "text": "A Perfect Circle（大阪）\nA Perfect Circle\n当日券あり",
    "venue_name": "大阪（Creativeman）",
    "first_seen": null
   },
@@ -9330,7 +9362,7 @@
    "lineup": [
     "DOMi & JD BECK"
    ],
-   "text": "DOMi & JD BECK（大阪）\nDOMi & JD BECK\n発売中",
+   "text": "DOMi & JD BECK（大阪）\nDOMi & JD BECK\n当日券あり",
    "venue_name": "大阪（Creativeman）",
    "first_seen": null
   },
@@ -9605,7 +9637,7 @@
    "lineup": [
     "DOMi & JD BECK"
    ],
-   "text": "DOMi & JD BECK（愛知）\nDOMi & JD BECK\n発売中",
+   "text": "DOMi & JD BECK（愛知）\nDOMi & JD BECK\n当日券あり",
    "venue_name": "愛知（Creativeman）",
    "first_seen": null
   },
@@ -9789,7 +9821,7 @@
    "venue": "www",
    "date": "2026-12-18",
    "url": "https://www-shibuya.jp/schedule/020219.php",
-   "title": "Siero, BABYWOODROSE, Brrrsos, katujin(303), Kianna, yvnlazy, chex2, sudden star, lazydoll, ggslayer, iga, kawagang, ksbi, Ludio, twocupshawty, Higurashi, sid and more... — Siero presents \"CHAOSAGE \"",
+   "title": "Siero, BABYWOODROSE, Brrrsos, katujin(303), Kianna, yvnlazy, chex2, sudden star, lazydoll, ggslayer, iga, kawagang, ksbi, Ludio, twocupshawty, Higurashi, sid — Siero presents \"CHAOSAGE \"",
    "open": "18:00",
    "genres": [],
    "lineup": [],
@@ -13845,6 +13877,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020322",
+   "venue": "www",
+   "date": "2027-01-14",
+   "url": "https://www-shibuya.jp/schedule/020322.php",
+   "title": "never young beach — 日本武道館 試奏会",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "never young beach"
+   ],
+   "text": "never young beach — 日本武道館 試奏会\nnever young beach",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "www:020189",
    "venue": "www",
    "date": "2027-01-14",
@@ -13871,6 +13918,50 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "circus:silent-echo-1st-anniversary",
+   "venue": "circus",
+   "date": "2027-01-15",
+   "url": "https://circus-tokyo.jp/event/silent-echo-1st-anniversary/",
+   "title": "SILENT ECHO 1st ANNIVERSARY",
+   "open": "23:00",
+   "genres": [
+    "Drum & Bass",
+    "Jungle",
+    "Electro",
+    "Experimental"
+   ],
+   "lineup": [
+    "MAIN",
+    "CÅARL [CYBE",
+    "SOUND MUSIUM",
+    "GENOME",
+    "LOKSHOT [CYBE",
+    "DJ- *A-Z",
+    "DUST",
+    "EA B2B ATAMI",
+    "HONEY COMB CREW",
+    "KENTA",
+    "QROV",
+    "SYSO",
+    "D2",
+    "AMANE",
+    "DAILY FLAT",
+    "NOIA",
+    "NONLIZE",
+    "OSUSHIDAYO",
+    "WAYV",
+    "YUMA",
+    "HIYOCO",
+    "SP GUEST: CÅARL",
+    "POST-NEUROFUNK",
+    "HUMAN PRESSURE",
+    "LOKSHOT"
+   ],
+   "text": "LINE UP：\nMAIN\n-SP Guest-\nCÅARL [CYBE / SOUND MUSIUM / GENOME]\n-Guest-\nLOKSHOT [CYBE]\n-DJ- *A-Z\nDUST\nEA B2B ATAMI\nHONEY COMB CREW\nKENTA\nQROV\nSYSO (from TRANSITION)\n-MC-\nD2\n-VJ-\nWAWAWA\nFICA\nLOUNGE (TRANSITION PRESENTS) *A-Z\n-DJ-\nAMANE\nDAILY FLAT\nNOIA\nNONLIZE\nOSUSHIDAYO\nWAYV\nYUMA\n417\nHIYOCO\nOPEN 23:00\nDOOR: ¥3,500\nSP GUEST: CÅARL\nPOST-NEUROFUNK / HUMAN PRESSURE\nCAARL operates within a stark, forward-facing vision of post-neurofunk.\nSevere and stripped of excess, his productions reject empty spectacle in favor of weightandraw intensity.\nHis work has received support from VISION Radio, STUDIO, and FUXWITHIT.\nGUEST: LOKSHOT",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "liquid:converge_20270115",
@@ -14514,6 +14605,30 @@
    "first_seen": null
   },
   {
+   "id": "oeast:slappin",
+   "venue": "oeast",
+   "date": "2027-01-22",
+   "url": "https://shibuya-o.com/east/schedule/slappin/",
+   "title": "slappin",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "=O-EAST 3F=〈LIVE〉MFS",
+    "Neibiss〈DJ〉tofubeats",
+    "Stones Taro",
+    "Chiki Chiki Rambo 東間屋〈DJ〉Ta93",
+    "Nikkie",
+    "KotaroUchida with FUNTA$IA",
+    "Haneul",
+    "ryuu",
+    "neneeedy",
+    "Shoma fr,dambosound〈FOOD〉緩緩浪漫〈Flyer〉KENGO HIRANO"
+   ],
+   "text": "slappin",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "oeast:hakanai-3rd-anniversary-tour-『このセカイの終わりで、さよならのつづ",
    "venue": "oeast",
    "date": "2027-01-22",
@@ -14801,6 +14916,21 @@
    "text": "moreru / 明日の叙景 — 霊障通信 vol.1\nmoreru / 明日の叙景",
    "venue_name": "WWW",
    "first_seen": null
+  },
+  {
+   "id": "cman:buzz-star-tour-2027-2027-01-27-東京",
+   "venue": "cman",
+   "date": "2027-01-27",
+   "url": "https://www.creativeman.co.jp/event/buzz-star-tour-2027/",
+   "title": "BUZZ STAR TOUR 2027（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "BUZZ STAR TOUR 2027"
+   ],
+   "text": "BUZZ STAR TOUR 2027（東京）\nBUZZ STAR TOUR 2027",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "liquid:thebercedesmenz_20270127",
@@ -15449,6 +15579,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "womb:020527",
+   "venue": "womb",
+   "date": "2027-02-05",
+   "url": "https://www.womb.co.jp/ja/events/020527",
+   "title": "SOUND OF VAST PRESENTS WICKED",
+   "open": "23:00",
+   "genres": [
+    "House",
+    "Disco"
+   ],
+   "lineup": [
+    "Antal",
+    "Yamachang",
+    "Manami Sakamoto"
+   ],
+   "text": "23:00-4:30\nDOOR: ¥4000 *UNDER 23 ¥2500\nADVANCE TICKET: ¥3000",
+   "price": "DOOR: ¥4000 *UNDER 23 ¥2500 / ADVANCE TICKET: ¥3000",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "www:020313",
    "venue": "www",
    "date": "2027-02-05",
@@ -15571,6 +15722,31 @@
    "text": "Cosmic Mauve — Cosmic Mauve First One Man Live「Summer is Tender. Like Family.」\nCosmic Mauve",
    "venue_name": "WWW",
    "first_seen": null
+  },
+  {
+   "id": "zero:butterfly-effect-0206",
+   "venue": "zero",
+   "date": "2027-02-06",
+   "url": "https://zerotokyo.jp/event/butterfly-effect-0206/",
+   "title": "Butterfly Effect 2nd Anniversary feat.Sullivan King",
+   "open": "23:00",
+   "genres": [
+    "Bass",
+    "Dubstep",
+    "Trap"
+   ],
+   "lineup": [
+    "Sullivan King",
+    "Dubscribe",
+    "HiTOMi",
+    "SAKO",
+    "SID3 EFFECT",
+    "WATARU B2B WE DIE YOUNG"
+   ],
+   "text": "11PM\n[B4 Z HALL]\n〈DUBSTEP / TRAP / BASS MUSIC〉\n-Butterfly Effect-\nSPECIAL GUEST：Sullivan King\nGuest：Dubscribe\nDJ：HiTOMi / SAKO / SID3 EFFECT / WATARU B2B WE DIE YOUNG (A-Z)\nVJ：Jür Nishizato\nButterfly Effect 2nd Anniversary feat.Sullivan King",
+   "price": "DOOR：TBA / TICKET：B3 Z LOUNGE入場可能 / EARLY BIRD：¥3,500- (優先入場・入場料金含む) / FASTPASS TICKET：¥4,000- (優先入場・入場料金含む) / U-25 TICKET：¥3,500- (優先入場・入場料金含む) / GOLD PASS：¥7,500- (エントランス最優先入場、Z HALL入場保証・最前列エリア、B3 Z LOUNGE入場可能・別途1ドリンク代) / ※U-25 TICKET / 2027年2月6日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※GOLD PASS 特典 / エントランス最優先入場、Z HALL入場保証・最前列エリア、B3 Z LOUNGE入場可能・別途1ドリンク代 / ※レイアウトは変更になる場合があります。 / ※前売り券は、12月17日20:00販売開始 / 整列開始：10PM",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "zero:tba-24",
@@ -15843,6 +16019,21 @@
    "text": "OLIVIA DEAN（神奈川）\nOLIVIA DEAN",
    "venue_name": "神奈川（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "liquid:yoloz_20270211",
+   "venue": "liquid",
+   "date": "2027-02-11",
+   "url": "https://www.liquidroom.net/schedule/yoloz_20270211",
+   "title": "YOLOZ — 3rd Anniversary ONE MAN LIVE -BAND SET-「LIFEJACK」",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "YOLOZ"
+   ],
+   "text": "YOLOZ — 3rd Anniversary ONE MAN LIVE -BAND SET-「LIFEJACK」\nYOLOZ",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "oeast:dovetail【s-n-004】",
