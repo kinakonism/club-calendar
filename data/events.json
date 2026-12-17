@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-16T18:23+09:00",
+ "updated": "2026-12-17T10:39+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-12-16T18:23+09:00"
+   "count": 20,
+   "checked": "2026-12-17T10:39+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "womb": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "vent": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-16T18:23+09:00"
+   "count": 18,
+   "checked": "2026-12-17T10:39+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "unit": {
    "ok": true,
    "count": 68,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "www": {
    "ok": true,
-   "count": 162,
-   "checked": "2026-12-16T18:23+09:00"
+   "count": 166,
+   "checked": "2026-12-17T10:39+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 104,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 140,
-   "checked": "2026-12-16T18:23+09:00"
+   "count": 142,
+   "checked": "2026-12-17T10:39+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-16T18:23+09:00"
+   "count": 14,
+   "checked": "2026-12-17T10:39+09:00"
   },
   "edm": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-16T18:23+09:00"
+   "checked": "2026-12-17T10:39+09:00"
   }
  },
  "follow": {
@@ -1116,154 +1116,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:exodus-vol.258",
-   "venue": "asia",
-   "date": "2026-11-11",
-   "url": "https://clubasia.jp/events/exodus-vol.258",
-   "title": "EXODUS vol.258",
-   "open": "23:00",
-   "genres": [
-    "Hip Hop",
-    "Bass"
-   ],
-   "lineup": [
-    "Lil'Yukichi",
-    "FUJI TRILL",
-    "YU-RI",
-    "DJ KOTARO",
-    "KUROMAKU",
-    "Leisu",
-    "KANT",
-    "yak",
-    "Loku",
-    "BAN",
-    "KotaroUchida",
-    "LΞMΞ",
-    "CUE KITAZAWA",
-    "Kuronosu",
-    "LIVE TATTOO",
-    "kazü",
-    "LIVE PAINT",
-    "EightBall",
-    "EXHIBITION"
-   ],
-   "text": "🔥 EXODUS｜2026.11.11 WED 🔥\n📍#clubasia 1F･2F OPEN ➤ 23:00\nOPEN - 24:00 ENTRANCE FREE !\n✸ MUSIC：HIP HOP / TECHNO / ROCK / DRUM & BASS / PHONK\nOn November 11, Lil'Yukichi joins as the special guest.\nEXODUS keeps getting hotter. Pull up and check it.\n-————\n✸ 𝐆𝐔𝐄𝐒𝐓\nLil'Yukichi @lilyukichan\n✸ 𝐄𝐗𝐎𝐃𝐔𝐒 𝐃𝐉’𝐬\nFUJI TRILL @fuji_trill\nYU-RI @dj_yu_ri\nDJ KOTARO @dj_kotaro_\nKUROMAKU @9609_kuromaku\nLeisu @leisurely_w0lf\nKANT @kan.t.kotoro\nyak @yak_swamp\nLoku @loku_369\nBAN @hvckslum3\nKotaroUchida @ktrucd\nLΞMΞ @leme429_reimei\nCUE KITAZAWA @9xcue9\nKuronosu @kuron_osuta\n✸ 𝐋𝐈𝐕𝐄 𝐓𝐀𝐓𝐓𝐎𝐎\nkazü @kazu.inkman\n✸ 𝐋𝐈𝐕𝐄 𝐏𝐀𝐈𝐍𝐓\nEightBall @eightballsmfworld\n✸ 𝐄𝐗𝐇𝐈𝐁𝐈𝐓𝐈𝐎𝐍\n✸ 𝐄𝐍𝐓𝐑𝐀𝐍𝐂𝐄\n23:00 - 24:00 ENTRANCE FREE\n24:00 - Till Dawn ¥2,000 +1D\nW/ PHOTO FLYER ¥1,500 +1D",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-111102",
-   "venue": "dommune",
-   "date": "2026-11-11",
-   "url": "https://www.dommune.com/streamings/2026/111102/",
-   "title": "Pre to QUERICO x DARKER THAN WAX 15 years",
-   "open": "22:00",
-   "genres": [],
-   "lineup": [
-    "DEAN CHEW",
-    "QUERICO CREW",
-    "HANNA KIRISHIMA",
-    "VJ SATI"
-   ],
-   "text": "Pre to QUERICO x DARKER THAN WAX 15 years ●DJ & TALK：DEAN CHEW, QUERICO CREW & HANNA KIRISHIMA / VJ SATI.",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-111101",
-   "venue": "dommune",
-   "date": "2026-11-11",
-   "url": "https://www.dommune.com/streamings/2026/111101/",
-   "title": "白夜書房 PRESENTS ｢WHAT'S GOING ON 吉田豪ミュージシャンインタビューズ」Vol.1&Vol.2 出版記念番組!! 吉田豪 ｢WHAT'S GOING ON LIVE!! at DOMMUNE!! featuring KAZUYOSHI NAKAMURA」",
-   "open": "19:30",
-   "genres": [],
-   "lineup": [
-    "中村一義"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:jumadiba_20261111",
-   "venue": "liquid",
-   "date": "2026-11-11",
-   "url": "https://www.liquidroom.net/schedule/jumadiba_20261111",
-   "title": "JUMADIBA — JUMADIBA ONE MAN LIVE 2026 - Kibarashi -",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "JUMADIBA"
-   ],
-   "text": "JUMADIBA — JUMADIBA ONE MAN LIVE 2026 - Kibarashi -\nJUMADIBA",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:massive-music-showcase-vol-1",
-   "venue": "oeast",
-   "date": "2026-11-11",
-   "url": "https://shibuya-o.com/east/schedule/massive-music-showcase-vol-1/",
-   "title": "Massive Music Showcase Vol.1",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [],
-   "text": "Massive Music Showcase Vol.1",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "womb:111126",
-   "venue": "womb",
-   "date": "2026-11-11",
-   "url": "https://www.womb.co.jp/ja/events/111126",
-   "title": "WTW",
-   "open": "23:00",
-   "genres": [
-    "House"
-   ],
-   "lineup": [
-    "YOUNGISLAND",
-    "YO.AN",
-    "s.a.y",
-    "Stack"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020119",
-   "venue": "www",
-   "date": "2026-11-11",
-   "url": "https://www-shibuya.jp/schedule/020119.php",
-   "title": "DaTuRa-ダチュラ- — Concept Tour 『毒林檎狂宴』TOUR FINAL -Mad DaTuRa party-",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "DaTuRa-ダチュラ-"
-   ],
-   "text": "DaTuRa-ダチュラ- — Concept Tour 『毒林檎狂宴』TOUR FINAL -Mad DaTuRa party-\nDaTuRa-ダチュラ-",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:019943",
-   "venue": "www",
-   "date": "2026-11-11",
-   "url": "https://www-shibuya.jp/schedule/019943.php",
-   "title": "田我流 — 田我流ノ日 2026",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "田我流"
-   ],
-   "text": "田我流 — 田我流ノ日 2026\n田我流",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
   {
    "id": "asia:clubasiathursday-11122",
    "venue": "asia",
@@ -7167,11 +7019,13 @@
    "venue": "asia",
    "date": "2026-12-08",
    "url": "https://clubasia.jp/events/261208-pht",
-   "title": "261208-pht",
-   "open": "",
-   "genres": [],
+   "title": "PARTY HARD TUESDAY",
+   "open": "24:00",
+   "genres": [
+    "Reggae / Dancehall"
+   ],
    "lineup": [],
-   "text": "",
+   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\n㊗️ ARTICAL PRIDE サトル！BDB!!!\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n----------\n2026.12/1.TUESDAY\n- Sound -\n◆ ARTICAL PRIDE\n@articalpride_satoru\n◆ SOY from HUMAN CREST\n@soy_humancrest\n@human_crest_official\n◆ KYOYA from ZODIAC DISCO\n@zodiacdiscosound\n@kyoyazodiacdiscosound\n◆ RACY BULLET\n@masamatixxx\n@kdp405\n@kenutyo\n@dominocat66\n@racy578\n@yoko_t_racy_bullet\n@sohbadly\n@pzee03\n@shin_to_badstoned\n@kaaana0318\n@kdp_info\n@goldyy_028\n@djwato_starlight_kdp010\n-FOOD-\n◆ マガリビby KIDOTAMA\n@magharibi_\n@tamamikido\nINFO :\n----------\n《ATTENTION》\n#partyhardtuesday #RacyBullet #reggaedancehall",
    "venue_name": "club asia",
    "first_seen": "2026-12-03"
   },
@@ -9795,8 +9649,8 @@
     "YUADA",
     "ABOUT SOFIYA"
    ],
-   "text": "23:00-4:30\n▶︎当日券/DOOR: TBA\n▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売)\n▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
-   "price": "▶︎当日券/DOOR: TBA / ▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売) / ▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
+   "text": "23:00-4:30\n▶︎当日券/DOOR: ¥6000 ★LINE友だちの方はトーク画面提示で¥5500\n▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売)\n▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
+   "price": "▶︎当日券/DOOR: ¥6000 ★LINE友だちの方はトーク画面提示で¥5500 / ▶︎限定 100枚前売券/LIMITED 100 ADVANCE TICKET: ¥5000 (完売) / ▶︎一般前売券/GENERAL ADVANCE TICKET: ¥5500",
    "venue_name": "WOMB",
    "first_seen": null
   },
@@ -10372,8 +10226,8 @@
     "RÉ:ØN",
     "NAOHIRO YAKO"
    ],
-   "text": "23:00\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
+   "text": "23:00\nDOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
+   "price": "DOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
    "venue_name": "WOMB",
    "first_seen": "2026-12-14"
   },
@@ -10543,8 +10397,8 @@
     "YOXIKI",
     "YURI VALEN"
    ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
+   "text": "23:00-4:30\nDOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
+   "price": "DOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
    "venue_name": "WOMB",
    "first_seen": "2026-11-26"
   },
@@ -10675,8 +10529,8 @@
     "SABLEYE",
     "MUNAGE"
    ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
+   "text": "23:00-4:30\nDOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
+   "price": "DOOR: ¥1500 ★LINE友だちの方はトーク画面提示で¥1000",
    "venue_name": "WOMB",
    "first_seen": "2026-11-30"
   },
@@ -10816,8 +10670,8 @@
     "ERIMIYA",
     "ABOUT SOFIYA"
    ],
-   "text": "23:00-4:30\nDOOR: ¥2000",
-   "price": "DOOR: ¥2000",
+   "text": "23:00-4:30\nDOOR: ¥2000 ★LINE友だちの方はトーク画面提示で¥1500",
+   "price": "DOOR: ¥2000 ★LINE友だちの方はトーク画面提示で¥1500",
    "venue_name": "WOMB",
    "first_seen": "2026-12-03"
   },
@@ -10988,8 +10842,8 @@
     "Tommy Gold",
     "Koki Byrd"
    ],
-   "text": "23:00-4:30\nDOOR: ¥2000 *BEFORE 0:00 ¥1500",
-   "price": "DOOR: ¥2000 *BEFORE 0:00 ¥1500",
+   "text": "23:00-4:30\nDOOR: ¥2000 *BEFORE 0:00 ¥1500 ★LINE友だちの方はトーク画面提示で¥1500",
+   "price": "DOOR: ¥2000 *BEFORE 0:00 ¥1500 ★LINE友だちの方はトーク画面提示で¥1500",
    "venue_name": "WOMB",
    "first_seen": "2026-12-04"
   },
@@ -11250,8 +11104,8 @@
     "H2KGRAPHICS",
     "MORIYA"
    ],
-   "text": "23:00-4:30\nDOOR: ¥4000 *UNDER 23 & BEFORE 0:00: ¥2500\nADVANCE TICKETS: ¥3000",
-   "price": "DOOR: ¥4000 *UNDER 23 & BEFORE 0:00: ¥2500 / ADVANCE TICKETS: ¥3000",
+   "text": "23:00-4:30\nDOOR: ¥4000 *UNDER 23 & BEFORE 0:00: ¥2500 ★LINE友だちの方はトーク画面提示で¥3500\nADVANCE TICKETS: ¥3000",
+   "price": "DOOR: ¥4000 *UNDER 23 & BEFORE 0:00: ¥2500 ★LINE友だちの方はトーク画面提示で¥3500 / ADVANCE TICKETS: ¥3000",
    "venue_name": "WOMB",
    "first_seen": null
   },
@@ -11831,8 +11685,8 @@
     "LYOM",
     "SOULUNA"
    ],
-   "text": "23:00-4:30\nDOOR: ¥3000 *UNDER 23 ¥2000\nADVANCE TICKET: ¥2500",
-   "price": "DOOR: ¥3000 *UNDER 23 ¥2000 / ADVANCE TICKET: ¥2500",
+   "text": "23:00-4:30\nDOOR: ¥3000 *UNDER 23 ¥2000 ★LINE友だちの方はトーク画面提示で¥2500\nADVANCE TICKET: ¥2500",
+   "price": "DOOR: ¥3000 *UNDER 23 ¥2000 ★LINE友だちの方はトーク画面提示で¥2500 / ADVANCE TICKET: ¥2500",
    "venue_name": "WOMB",
    "first_seen": "2026-12-01"
   },
@@ -14208,6 +14062,26 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "www:020323",
+   "venue": "www",
+   "date": "2027-01-16",
+   "url": "https://www-shibuya.jp/schedule/020323.php",
+   "title": "Aspara / DJ mew / Hamon / ast midori / 1093 / 春麗 — field β",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "Aspara",
+    "DJ mew",
+    "Hamon",
+    "ast midori",
+    "1093",
+    "春麗"
+   ],
+   "text": "Aspara / DJ mew / Hamon / ast midori / 1093 / 春麗 — field β\nAspara / DJ mew / Hamon / ast midori / 1093 / 春麗",
+   "venue_name": "WWWβ",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "www:020212",
    "venue": "www",
    "date": "2027-01-16",
@@ -15304,6 +15178,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020324",
+   "venue": "www",
+   "date": "2027-01-31",
+   "url": "https://www-shibuya.jp/schedule/020324.php",
+   "title": "Gran☆Ciel — Gran☆Ciel 9th one-man live -Never End-",
+   "open": "14:00",
+   "genres": [],
+   "lineup": [
+    "Gran☆Ciel"
+   ],
+   "text": "Gran☆Ciel — Gran☆Ciel 9th one-man live -Never End-\nGran☆Ciel",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "www:020098",
    "venue": "www",
    "date": "2027-01-31",
@@ -15594,8 +15483,8 @@
     "Yamachang",
     "Manami Sakamoto"
    ],
-   "text": "23:00-4:30\nDOOR: ¥4000 *UNDER 23 ¥2500\nADVANCE TICKET: ¥3000",
-   "price": "DOOR: ¥4000 *UNDER 23 ¥2500 / ADVANCE TICKET: ¥3000",
+   "text": "23:00-4:30\nDOOR: ¥4000 *UNDER 23 ¥2500 ★LINE 友だちの方はトーク画面提示で¥3500\nADVANCE TICKET: ¥3000",
+   "price": "DOOR: ¥4000 *UNDER 23 ¥2500 ★LINE 友だちの方はトーク画面提示で¥3500 / ADVANCE TICKET: ¥3000",
    "venue_name": "WOMB",
    "first_seen": "2026-12-16"
   },
@@ -16131,6 +16020,24 @@
    "text": "COCK ROACH結成30周年presents第一弾 地球大会〜亜種の宴～\n人蓄乱弾 / REDЯUM / downy / COCK ROACH",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "womb:021227",
+   "venue": "womb",
+   "date": "2027-02-12",
+   "url": "https://www.womb.co.jp/ja/events/021227",
+   "title": "DISCOVER. TOKYO",
+   "open": "23:00",
+   "genres": [
+    "Gay Mix"
+   ],
+   "lineup": [
+    "BRADY PRINCE"
+   ],
+   "text": "23:00-4:30\nTBA",
+   "price": "TBA",
+   "venue_name": "WOMB",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "zero:tba-33",
@@ -17353,6 +17260,21 @@
    "first_seen": null
   },
   {
+   "id": "www:020123",
+   "venue": "www",
+   "date": "2027-02-28",
+   "url": "https://www-shibuya.jp/schedule/020123.php",
+   "title": "アイリフドーパ — アイリフドーパ presents “EUROPA” powered by ONE MAN DUNGEON",
+   "open": "17:15",
+   "genres": [],
+   "lineup": [
+    "アイリフドーパ"
+   ],
+   "text": "アイリフドーパ — アイリフドーパ presents “EUROPA” powered by ONE MAN DUNGEON\nアイリフドーパ",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "zero:tba-48",
    "venue": "zero",
    "date": "2027-02-28",
@@ -18035,6 +17957,22 @@
    "text": "",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "www:020314",
+   "venue": "www",
+   "date": "2027-03-14",
+   "url": "https://www-shibuya.jp/schedule/020314.php",
+   "title": "maya ongaku / Henry Solomon — rhythm echo noise",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "maya ongaku",
+    "Henry Solomon"
+   ],
+   "text": "maya ongaku / Henry Solomon — rhythm echo noise\nmaya ongaku / Henry Solomon",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "www:020124",
@@ -19512,6 +19450,21 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "cman:zilqy-2027_duality-2027-04-28-東京",
+   "venue": "cman",
+   "date": "2027-04-28",
+   "url": "https://www.creativeman.co.jp/event/zilqy-2027_duality/",
+   "title": "Zilqy（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "Zilqy"
+   ],
+   "text": "Zilqy（東京）\nZilqy\n発売中",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "liquid:flowercompanyz_20270429",
    "venue": "liquid",
    "date": "2027-04-29",
@@ -19525,6 +19478,21 @@
    "text": "フラワーカンパニーズ — フラワーカンパニーズ 38周年ツアー「38 SPECIALS」\nフラワーカンパニーズ",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "cman:zilqy-2027_duality-2027-04-30-東京",
+   "venue": "cman",
+   "date": "2027-04-30",
+   "url": "https://www.creativeman.co.jp/event/zilqy-2027_duality/",
+   "title": "Zilqy（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "Zilqy"
+   ],
+   "text": "Zilqy（東京）\nZilqy\n発売中",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "oeast:ヒトリエ-from-kedamono-to-ayakashi-asia-tour-2027",
