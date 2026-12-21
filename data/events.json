@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-20T08:39+09:00",
+ "updated": "2026-12-21T09:03+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "circus": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "womb": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "vent": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "liquid": {
    "ok": true,
-   "count": 104,
-   "checked": "2026-12-20T08:39+09:00"
+   "count": 105,
+   "checked": "2026-12-21T09:03+09:00"
   },
   "unit": {
    "ok": true,
    "count": 68,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "www": {
    "ok": true,
-   "count": 167,
-   "checked": "2026-12-20T08:39+09:00"
+   "count": 168,
+   "checked": "2026-12-21T09:03+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 107,
-   "checked": "2026-12-20T08:39+09:00"
+   "count": 108,
+   "checked": "2026-12-21T09:03+09:00"
   },
   "cman": {
    "ok": true,
    "count": 144,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 11,
-   "checked": "2026-12-20T08:39+09:00"
+   "count": 10,
+   "checked": "2026-12-21T09:03+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-20T08:39+09:00"
+   "checked": "2026-12-21T09:03+09:00"
   }
  },
  "follow": {
@@ -1117,112 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "liquid:thebeatgarden_20261115",
-   "venue": "liquid",
-   "date": "2026-11-15",
-   "url": "https://www.liquidroom.net/schedule/thebeatgarden_20261115",
-   "title": "THE BEAT GARDEN — THE BEAT GARDEN one man live tour 2026 NITRO POP",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "THE BEAT GARDEN"
-   ],
-   "text": "THE BEAT GARDEN — THE BEAT GARDEN one man live tour 2026 NITRO POP\nTHE BEAT GARDEN",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:『expop再会-2026』",
-   "venue": "oeast",
-   "date": "2026-11-15",
-   "url": "https://shibuya-o.com/east/schedule/%e3%80%8eexpop%e5%86%8d%e4%bc%9a-2026%e3%80%8f/",
-   "title": "exPoP!!!!!再会 2026 Spotify O-nest / Spotify O-EAST / Spotify O-WEST duo MUSIC EXCHANGE / clubasia / WOMB LIVE / 7th FLOOR",
-   "open": "12:00",
-   "genres": [],
-   "lineup": [],
-   "text": "exPoP!!!!!再会 2026 Spotify O-nest / Spotify O-EAST / Spotify O-WEST duo MUSIC EXCHANGE / clubasia / WOMB LIVE / 7th FLOOR",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14847",
-   "venue": "unit",
-   "date": "2026-11-15",
-   "url": "https://www.unit-tokyo.com/schedule/14847/",
-   "title": "「RAYZM Spread Tour 2026」",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [
-    "RAY"
-   ],
-   "text": "「RAYZM Spread Tour 2026」\nRAY",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "www:020128",
-   "venue": "www",
-   "date": "2026-11-15",
-   "url": "https://www-shibuya.jp/schedule/020128.php",
-   "title": "(sic)boy / AssToro / kegøn / MERI / Nust B / Yvnlazy / 山田ギャル神宮 / Sid the Lynch/ JACKSON kaki — (sic)boy Presents「blacknails」Vol.3 1st Anniversary Supported by Pickyou",
-   "open": "17:45",
-   "genres": [],
-   "lineup": [
-    "(sic)boy",
-    "AssToro",
-    "kegøn",
-    "MERI",
-    "Nust B",
-    "Yvnlazy",
-    "山田ギャル神宮",
-    "Sid the Lynch/ JACKSON kaki"
-   ],
-   "text": "(sic)boy / AssToro / kegøn / MERI / Nust B / Yvnlazy / 山田ギャル神宮 / Sid the Lynch/ JACKSON kaki",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:019997",
-   "venue": "www",
-   "date": "2026-11-15",
-   "url": "https://www-shibuya.jp/schedule/019997.php",
-   "title": "田中有紀 / ChouCho — Two-man Live 田中有紀 歌姫修行 ～ ChouCho編 ～",
-   "open": "16:15",
-   "genres": [],
-   "lineup": [
-    "田中有紀",
-    "ChouCho"
-   ],
-   "text": "田中有紀 / ChouCho — Two-man Live 田中有紀 歌姫修行 ～ ChouCho編 ～\n田中有紀 / ChouCho",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "zero:boubaku-1115",
-   "venue": "zero",
-   "date": "2026-11-15",
-   "url": "https://zerotokyo.jp/event/boubaku-1115/",
-   "title": "暴爆.vol零",
-   "open": "23:00",
-   "genres": [
-    "All Mix"
-   ],
-   "lineup": [
-    "NOIA",
-    "Ba-Chi",
-    "K∀EDE",
-    "HiYOCO",
-    "RuuChan",
-    "elv3tty",
-    "多分悪魔が",
-    "osushidayo"
-   ],
-   "text": "11PM\n[B3 RING]\nVJ：A-beer / RakuLogic / Yajim.\n[B2 BOX]\n[B2 R BAR]\n[B1 TERRACE]\nNOIA / Ba-Chi- / K∀EDE / HiYOCO / RuuChan / elv3tty / 多分悪魔が / osushidayo\n暴爆.vol零",
-   "price": "DOOR：¥2,500-",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "asia:261116club",
    "venue": "asia",
@@ -9706,7 +9600,7 @@
     "木崎賢治",
     "弘石雅和",
     "福田裕彦",
-    "浅田裕介",
+    "浅田祐介",
     "江夏正晃"
    ],
    "text": "",
@@ -10284,6 +10178,26 @@
    "text": "LINE UP：\n-MAIN FLOOR-\nGentlemens Club (2 Hours 360° Set)\nNOWAY* x 2swing (NO SWING NO CLUB)\nJacotanu x OTA X VECSILLE (SIDEWAYS CLUB)\nTsuvasur x Watei x Sou (DUBNEEZ CLUB)\nSLEEPY HEVD x guck x EA (ジェントルメンズとギャルClub)\nR1pq x tabuchi x yooyo (Childrens Club)\n-XMAS LOUNGE-\nSAKO B2B Mocha\nVECSILLE B2B akane\nTAMA B2B yurinob B2B djthreestar\nCORE音\nCRAZYHYUGA B2B HIYOCO\nand more!\nOPEN 23:00\nEARLY BIRD TIER 2: ¥2,800\nADVANCE TICKET: ¥3,000\nXMAS PAIR TICKET (2名分): ¥5,000\nTICKET: peatix",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": null
+  },
+  {
+   "id": "liquid:shibuyaluisantvol63_20261225",
+   "venue": "liquid",
+   "date": "2026-12-25",
+   "url": "https://www.liquidroom.net/schedule/shibuyaluisantvol63_20261225",
+   "title": "shibuya luisant Vol.63",
+   "open": "17:15",
+   "genres": [],
+   "lineup": [
+    "shibuya luisant Vol.63",
+    "INUWASI",
+    "Kolokol",
+    "ジエメイ",
+    "yosugala",
+    "YOLOZ"
+   ],
+   "text": "shibuya luisant Vol.63\nshibuya luisant Vol.63 / INUWASI / Kolokol / ジエメイ / yosugala / YOLOZ",
+   "venue_name": "LIQUIDROOM",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "oeast:kirito-tour-2026-2027-「override」1225",
@@ -12871,6 +12785,22 @@
    "first_seen": null
   },
   {
+   "id": "oeast:abc-vs-janne〜respect-cover-2man-live-the-final〜",
+   "venue": "oeast",
+   "date": "2027-01-11",
+   "url": "https://shibuya-o.com/east/schedule/abc-vs-janne%e3%80%9crespect-cover-2man-live-the-final%e3%80%9c/",
+   "title": "ABC vs Janne〜Respect Cover 2man LIVE The FINAL〜",
+   "open": "16:15",
+   "genres": [],
+   "lineup": [
+    "<Janne Da Arc Respect Band> Vo 夕霧(DaizyStripper",
+    "the god and death stars)/ Ba 燿(摩天楼オペラ)/ Dr 遠海准司(己龍)"
+   ],
+   "text": "ABC vs Janne〜Respect Cover 2man LIVE The FINAL〜\n<Janne Da Arc Respect Band> Vo 夕霧(DaizyStripper / the god and death stars)/ Ba 燿(摩天楼オペラ)/ Dr 遠海准司(己龍)",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "unit:14828",
    "venue": "unit",
    "date": "2027-01-11",
@@ -13075,12 +13005,14 @@
    "venue": "www",
    "date": "2027-01-13",
    "url": "https://www-shibuya.jp/schedule/020178.php",
-   "title": "ぎゅる子 / なちぴ/ and more... — ALLT STUDIO pre. UNSEN",
+   "title": "ぎゅる子 / なちぴ / 前髪ぱっつん少年 / Akari24 — ALLT STUDIO pre. UNSEN",
    "open": "18:30",
    "genres": [],
    "lineup": [
     "ぎゅる子",
-    "なちぴ/ and more..."
+    "なちぴ",
+    "前髪ぱっつん少年",
+    "Akari24"
    ],
    "text": "",
    "venue_name": "WWW",
@@ -13831,9 +13763,37 @@
    "url": "https://zerotokyo.jp/event/coincidence-0121/",
    "title": "COINCIDENCE",
    "open": "23:00",
-   "genres": [],
-   "lineup": [],
-   "text": "11PM\nCOINCIDENCE",
+   "genres": [
+    "All Mix",
+    "Drum & Bass",
+    "Hip Hop",
+    "House",
+    "Latin",
+    "Pops",
+    "Techno"
+   ],
+   "lineup": [
+    "YUTARO",
+    "GolilLa aka 侑也",
+    "SHUN-SHUN",
+    "MOTOMICHI",
+    "JET",
+    "YOPITCH",
+    "MC NON.",
+    "YUKINO",
+    "Kenskzm",
+    "DADO",
+    "etomo",
+    "fuma",
+    "WISK",
+    "CH1KA",
+    "HALTZ",
+    "SHINTARO",
+    "NASA",
+    "GUM",
+    "HARUTO"
+   ],
+   "text": "11PM\n[B3 RING]\n〈ALL MIX〉\nGUEST DJ：YUTARO\nDJ：GolilLa aka 侑也 / SHUN-SHUN / MOTOMICHI / JET / YOPITCH\nMC：MC NON.\nDANCERS：CHISA / Rui\nParty Queen Tokyo DANCERS\n[B2 BOX]\n〈Drum&Bass〉\n-Fullmoo’n’-\n[B2 R BAR]\n〈HOUSE / TECHNO〉\n-VIBRIBA-\nDJ：YUKINO / Kenskzm / DADO / etomo / fuma / WISK / CH1KA / HALTZ\n[B1 TERRACE]\n〈HIPHOP / LATIN / POPS〉\nDJ：SHINTARO / NASA / GUM / HARUTO\n[OTHER]\nPOP UP：零【ze:ro】by LYL\nPromoter：AKILA LAMODA\nCOINCIDENCE",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-23"
@@ -14006,9 +13966,34 @@
     "All Mix"
    ],
    "lineup": [
+    "kz",
+    "TAKU INOUE",
+    "BANVOX",
+    "DJ AKi + YUUKi MC",
+    "Pa's Lam System",
+    "Go-qualia",
+    "Midnight Young Song",
+    "melo",
+    "DÉ DÉ MOUSE",
+    "Guchon",
+    "Carpainter",
+    "KOTONOHOUSE",
+    "Maozon",
+    "y0c1e",
+    "Quarta330",
+    "Silvanian Families",
+    "tomad",
+    "D-YAMA",
+    "hara",
+    "Genick B2B OBXR.",
+    "Nor B2B nyankobrq",
+    "Nemonoika B2B Batsu",
+    "SOICHIRO UCHIDA",
+    "Kohei Taki",
+    "malobug",
     "Naohiro Yako"
    ],
-   "text": "AFTERIMAGE -NAOHIRO YAKO 25 YEARS OF VISUAL JOURNEY-\n────────\n❍ PRICE\n・Early Bird ¥4,000 + 1D\n・adv ¥4,500 + 1D\n・door ¥5,000 + 1D\n❍ TICKET｜ZAIKO\nhttps://cultureofasia.zaiko.io/ja/e/afterimage-naohiroyako\n────────\n❍ 1st LINEUP\nVJ：Naohiro Yako (flapper3 Inc.)\n…and more\n---------------------\nNaohiro Yako (flapper3 Inc.)\nhttp://flapper3.co.jp\nhttps://www.instagram.com/yako_flpr3\nhttps://x.com/yako_FLPR3",
+   "text": "AFTERIMAGE -NAOHIRO YAKO 25 YEARS OF VISUAL JOURNEY-\n────────\n❍ PRICE\n・Early Bird ¥4,000 + 1D\n・adv ¥4,500 + 1D\n・door ¥5,000 + 1D\n❍ TICKET｜ZAIKO\nhttps://cultureofasia.zaiko.io/ja/e/afterimage-naohiroyako\n────────\n❍ MAIN FLOOR\nVJ：Naohiro Yako (flapper3 Inc.)\nkz (livetune)\nTAKU INOUE\nBANVOX\nDJ AKi + YUUKi MC\nPa’s Lam System\nGo-qualia\nMidnight Young Song(okadada × DJ WILDPARTY)\nmelo\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ 2nd FLOOR\nDÉ DÉ MOUSE\nGuchon\nCarpainter\nKOTONOHOUSE\nMaozon\ny0c1e\nQuarta330\nSilvanian Families\ntomad\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ 1st FLOOR\nD-YAMA\nhara\nGenick B2B OBXR.\nNor B2B nyankobrq\nNemonoika B2B Batsu\nSOICHIRO UCHIDA (LECO)\nKohei Taki\nmalobug\nNaohiro Yako (flapper3 Inc.)\nhttp://flapper3.co.jp\nhttps://www.instagram.com/yako_flpr3\nhttps://x.com/yako_FLPR3",
    "venue_name": "club asia",
    "first_seen": "2026-11-28"
   },
@@ -16697,6 +16682,23 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "www:020330",
+   "venue": "www",
+   "date": "2027-02-27",
+   "url": "https://www-shibuya.jp/schedule/020330.php",
+   "title": "sanetii / トンボコープ / 浪漫派マシュマロ — SPARK _SELF vol.2 -How do you want to spark?-",
+   "open": "16:15",
+   "genres": [],
+   "lineup": [
+    "sanetii",
+    "トンボコープ",
+    "浪漫派マシュマロ"
+   ],
+   "text": "sanetii / トンボコープ / 浪漫派マシュマロ — SPARK _SELF vol.2 -How do you want to spark?-\nsanetii / トンボコープ / 浪漫派マシュマロ",
+   "venue_name": "WWW X",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "zero:mixtokyo-neo",
    "venue": "zero",
    "date": "2027-02-27",
@@ -17165,13 +17167,13 @@
    "venue": "liquid",
    "date": "2027-03-09",
    "url": "https://www.liquidroom.net/schedule/orangespinycrab_20270309",
-   "title": "オレンジスパイ二クラブ — オレンジスパイニクラブ 15周年企画「ザ・ベスト20 Vol.4」THE FINAL",
+   "title": "オレンジスパイ二クラブ — オレンジスパイニクラブ 15周年企画「ザ・ベスト20 THE FINAL」",
    "open": "18:15",
    "genres": [],
    "lineup": [
     "オレンジスパイ二クラブ"
    ],
-   "text": "オレンジスパイ二クラブ — オレンジスパイニクラブ 15周年企画「ザ・ベスト20 Vol.4」THE FINAL\nオレンジスパイ二クラブ",
+   "text": "オレンジスパイ二クラブ — オレンジスパイニクラブ 15周年企画「ザ・ベスト20 THE FINAL」\nオレンジスパイ二クラブ",
    "venue_name": "LIQUIDROOM",
    "first_seen": "2026-12-20"
   },
