@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-21T09:03+09:00",
+ "updated": "2026-12-22T11:29+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "circus": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "womb": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "vent": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 20,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 105,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 68,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 69,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "www": {
    "ok": true,
-   "count": 168,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 169,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 108,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 110,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 144,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 145,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 10,
-   "checked": "2026-12-21T09:03+09:00"
+   "count": 32,
+   "checked": "2026-12-22T11:29+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-21T09:03+09:00"
+   "checked": "2026-12-22T11:29+09:00"
   }
  },
  "follow": {
@@ -1117,116 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:261116club",
-   "venue": "asia",
-   "date": "2026-11-16",
-   "url": "https://clubasia.jp/events/261116club",
-   "title": "りんご音楽祭2026お礼参りツアー \"アフターパーティー渋谷編 DAY1\"",
-   "open": "23:00",
-   "genres": [
-    "All Mix"
-   ],
-   "lineup": [
-    "あっこゴリラ",
-    "TIVE",
-    "$till.J.Cark",
-    "FKD",
-    "SAMO",
-    "SUNGA",
-    "DJ 花見",
-    "Yacheemi",
-    "TOMMY",
-    "HAZUKI",
-    "Kentarou",
-    "dj sleeper",
-    "りんご音楽祭"
-   ],
-   "text": "TICKET > > > DOOR ONLY ¥2,000 (+1D)\n- - -\n✷ LIVE\nあっこゴリラ @akkogorilla\nTIVE @tive_by_me\n$till.J.Cark @still_j_cark\nFKD @fkd_vbpk\n✷ DJs\nSAMO @muusamo_\nSUNGA @sunga_eezee\nDJ 花見 @dj.hanami\nYacheemi (餓鬼レンジャー) @yacheemi\nTOMMY (BOY) @tommy_okutomi\nHAZUKI @djhazuki8\nKentarou (Timeless) @kentarou9528\ndj sleeper @dj_sleeper\n✷ Dancer\nBOXER @boxerdancedancedance\nYacheemi (餓鬼レンジャー)\n✷ FOOD\nるろう家 @ruro_ya_official\n- - -\nりんご音楽祭\n@ringofes",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:tetsuyakomuro_20261116",
-   "venue": "liquid",
-   "date": "2026-11-16",
-   "url": "https://www.liquidroom.net/schedule/tetsuyakomuro_20261116",
-   "title": "⼩室哲哉 — Tetsuya Komuro “Short circuit eats long story”",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "小室哲哉"
-   ],
-   "text": "⼩室哲哉 — Tetsuya Komuro “Short circuit eats long story”\n小室哲哉",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:1116_marquee-fes-day1",
-   "venue": "oeast",
-   "date": "2026-11-16",
-   "url": "https://shibuya-o.com/east/schedule/1116_marquee-fes-day1/",
-   "title": "MARQUEE Fes.-day1-",
-   "open": "14:00",
-   "genres": [],
-   "lineup": [],
-   "text": "MARQUEE Fes.-day1-",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15371",
-   "venue": "unit",
-   "date": "2026-11-16",
-   "url": "https://www.unit-tokyo.com/schedule/15371/",
-   "title": "404",
-   "open": "17:30",
-   "genres": [],
-   "lineup": [
-    "東京",
-    "君がいない街",
-    "Lala",
-    "Aonowa"
-   ],
-   "text": "404\n東京 / 君がいない街 / Lala / Aonowa",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "www:020184",
-   "venue": "www",
-   "date": "2026-11-16",
-   "url": "https://www-shibuya.jp/schedule/020184.php",
-   "title": "Maison de Queen / ジエメイ / 魔法少女になり隊 / LADYBABY(BAND) / Rolling Quartz / バンドじゃないもん！MAXX NAKAYOSHI — EVERLAND",
-   "open": "16:45",
-   "genres": [],
-   "lineup": [
-    "Maison de Queen",
-    "ジエメイ",
-    "魔法少女になり隊",
-    "LADYBABY(BAND)",
-    "Rolling Quartz",
-    "バンドじゃないもん!MAXX NAKAYOSHI"
-   ],
-   "text": "",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:019959",
-   "venue": "www",
-   "date": "2026-11-16",
-   "url": "https://www-shibuya.jp/schedule/019959.php",
-   "title": "ゲシュタルト乙女 — 2026 ゲシュタルト乙女「働くこと、休むこと」アルバムリリースツアー",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "ゲシュタルト乙女"
-   ],
-   "text": "ゲシュタルト乙女",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
   {
    "id": "asia:261117-pht",
    "venue": "asia",
@@ -9585,6 +9475,21 @@
    "first_seen": null
   },
   {
+   "id": "asia:261222-pht",
+   "venue": "asia",
+   "date": "2026-12-22",
+   "url": "https://clubasia.jp/events/261222-pht",
+   "title": "PARTY HARD TUESDAY",
+   "open": "24:00",
+   "genres": [
+    "Reggae / Dancehall"
+   ],
+   "lineup": [],
+   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n----------\n2026.12/22.TUESDAY\nMerry X’mas!!!\n- Sound -\n◆ BIG BLAZE WILDERS\n◆ TETSU FLIP & YASS from POWER PLAYERZ\n◆ RACY BULLET\n-FOOD-\n◆ マガリビby KIDOTAMA\nINFO : https://clubasia.jp/en/events/261222-pht\n----------\n《ATTENTION》\n#partyhardtuesday #RacyBullet #reggaedancehall",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "dommune:2026-122201",
    "venue": "dommune",
    "date": "2026-12-22",
@@ -9910,6 +9815,33 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "asia:club-asia-thursday-xmas-eve-edition",
+   "venue": "asia",
+   "date": "2026-12-24",
+   "url": "https://clubasia.jp/events/club-asia-thursday-xmas-eve-edition",
+   "title": "club asia THURSDAY Xmas Eve Edition ❄️",
+   "open": "23:00",
+   "genres": [
+    "Dj",
+    "Dance"
+   ],
+   "lineup": [
+    "LINEUP 🎄",
+    "CELTER",
+    "kenchan",
+    "Licaxxx",
+    "Romy Mats",
+    "SOGI × Tai Okuno",
+    "Terax × aki igarashi",
+    "YUUGOH × MIUTE",
+    "Shoma fr,dambosound × TAKERU",
+    "ryuu × MoEPiKA"
+   ],
+   "text": "2026.12.24_THU 23:00-\n『 🕯️club asia THURSDAY Xmas Eve Edition ❄️ 』➤ #clubasia\nVENUE：club asia｜📍2nd & LOUNGE FLOOR\nPRICE： ¥2,000\n🎄 LINEUP 🎄\n🔔2nd FLOOR (A to Z)\nCELTER\nkenchan\nLicaxxx\nRomy Mats\n🎁 LOUNGE FLOOR\nSOGI × Tai Okuno\nTerax × aki igarashi\nYUUGOH × MIUTE\nShoma fr,dambosound × TAKERU (ONOMATOPE )\nryuu × MoEPiKA",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "circus:ゆっきゅんと徳利の最高のクリスマス・イヴやる",
    "venue": "circus",
    "date": "2026-12-24",
@@ -9924,6 +9856,23 @@
    "text": "[act]\nゆっきゅん\n徳利\n開場 18:30 / 開演 19:00\n終演 20:30\n特典会 20:40~21:30\n閉場 21:40\n前売￥3500／当日￥4000 (DRINK代別途)\nticket/ イープラス",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "dommune:2026-122401",
+   "venue": "dommune",
+   "date": "2026-12-24",
+   "url": "https://www.dommune.com/streamings/2026/122401/",
+   "title": "A24 × JONAH HILL『Y2K』SPECIAL",
+   "open": "19:00",
+   "genres": [],
+   "lineup": [
+    "宇川直宏",
+    "ヒロシニコフ",
+    "後藤護"
+   ],
+   "text": "",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "liquid:sakamotoshintarou_20261224",
@@ -10146,7 +10095,7 @@
     "神と和解せよ",
     "玲音"
    ],
-   "text": "────────\n❍ FEE\n・adv ¥3,500 + 1D\n・door ¥4,000 + 1D\n❍ TICKET\nhttps://cultureofasia.zaiko.io/ja/e/bownen-whats\n────────\n❍ MAIN FLOOR\nCloset Crushers (picco B2B 水槽)\nDJ WILDPARTY\nhigma\nicesawder\nPSYQUI\nYUC'e\nyosumi\n前澤\nchaosgroove\nchlumi\nムラタナナ\n❍ 2F FLOOR\nEye B2B IQYU\nMarble\nmuyu\nSEE\nあたたかい水族館\n雨宮みやび\nど〜ぱみん\nA-beer\nRakuLogic\n❍ 1F FLOOR\nBatsu\nnaePi-YO\nRay_Oh\nRuuChan\nSigria × Choro_Q\nあぽろ\n神と和解せよ\n玲音",
+   "text": "────────\n❍ FEE\n・̶a̶d̶v̶ ̶¥̶3̶,̶5̶0̶0̶ ̶+̶ ̶1̶D̶\n・̶追̶加̶販̶売̶｜̶a̶d̶v̶ ̶¥̶3̶,̶5̶0̶0̶ ̶+̶ ̶1̶D̶\n・door ¥4,000 + 1D\n❍ TICKET｜SOLD OUT\nhttps://cultureofasia.zaiko.io/ja/e/bownen-whats\n────────\n❍ MAIN FLOOR\nCloset Crushers (picco B2B 水槽)\nDJ WILDPARTY\nhigma\nicesawder\nPSYQUI\nYUC'e\nyosumi\n前澤\nchaosgroove\nchlumi\nムラタナナ\n❍ 2F FLOOR\nEye B2B IQYU\nMarble\nmuyu\nSEE\nあたたかい水族館\n雨宮みやび\nど〜ぱみん\nA-beer\nRakuLogic\n❍ 1F FLOOR\nBatsu\nnaePi-YO\nRay_Oh\nRuuChan\nSigria × Choro_Q\nあぽろ\n神と和解せよ\n玲音",
    "venue_name": "club asia",
    "first_seen": "2026-12-04"
   },
@@ -10419,6 +10368,7 @@
     "YDIZZY",
     "釈迦坊主",
     "JUBEE",
+    "Free Slumza",
     "D-SETO",
     "S TILL I DIE",
     "rirugiliyangugili",
@@ -10427,6 +10377,13 @@
     "who28",
     "KVGGLV",
     "山田ギャル神宮",
+    "G:nt",
+    "Miku The Dude",
+    "FUJI TRILL",
+    "DJ KOTARO",
+    "krynX",
+    "KUROMAKU",
+    "G4CH4",
     "FULLMATIC XX",
     "ATSUKI",
     "DJ itako",
@@ -10449,7 +10406,7 @@
     "泉",
     "LIL CAT"
    ],
-   "text": "────────\n❍ FEE\n・E̶a̶r̶l̶y̶ ̶B̶i̶r̶d̶ ̶¥̶3̶,̶5̶0̶0̶+̶1̶D̶ SOLDOUT\n・Adv ¥4,000+1D\n・Door ¥4,500+1D\n❍ TICKET\nhttps://cultureofasia.zaiko.io/ja/e/block-exodus\n────────\n[ LINE UP ]\n❍ MAIN FLOOR\nTYOSiN\n042ghxst\nYDIZZY\n釈迦坊主\nJUBEE\nD-SETO\nS TILL I DIE\nrirugiliyangugili\nKNZZ\nLeon Fanourakis\nwho28\nKVGGLV\n山田ギャル神宮\n❍ 2nd FLOOR\nFULLMATIC XX\nATSUKI\nDJ itako\nDJ Ogdoad\nmisa nakamura\nkyuuu\nyak\nJellyf!sh\n❍ LOUNGE FLOOR\nYU-RI\nLeisu\nHIGH-TONE\nKANT\nBAN\nLoku\nSTORM\n$hirutaro\n❍ VJ REAKS\nREAKS\n❍ CAMERA\nJET\n泉\nLIL CAT\n❍ FOOD\nHell See\n────────\n❍ 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧\n2026.12.23 wed\n𝐄𝐗𝐎𝐃𝐔𝐒 \"𝐂𝐎𝐌𝐏𝐈𝐋𝐀𝐓𝐈𝐎𝐍 𝐀𝐋𝐁𝐔𝐌\"\nRELEASE!!!!",
+   "text": "────────\n❍ FEE\n・E̶a̶r̶l̶y̶ ̶B̶i̶r̶d̶ ̶¥̶3̶,̶5̶0̶0̶+̶1̶D̶ SOLDOUT\n・Adv ¥4,000+1D\n・Door ¥4,500+1D\n❍ TICKET\nhttps://cultureofasia.zaiko.io/ja/e/block-exodus\n────────\n[ LINE UP ]\n❍ MAIN FLOOR\nTYOSiN\n042ghxst\nYDIZZY\n釈迦坊主\nJUBEE\nFree Slumza\nD-SETO\nS TILL I DIE\nrirugiliyangugili\nKNZZ\nLeon Fanourakis\nwho28\nKVGGLV\n山田ギャル神宮\nG:nt\nMiku The Dude\nFUJI TRILL\nDJ KOTARO\nkrynX\nKUROMAKU\nG4CH4\n❍ 2nd FLOOR\nFULLMATIC XX\nATSUKI\nDJ itako\nDJ Ogdoad\nmisa nakamura\nkyuuu\nyak\nJellyf!sh\n❍ LOUNGE FLOOR\nYU-RI\nLeisu\nHIGH-TONE\nKANT\nBAN\nLoku\nSTORM\n$hirutaro\n❍ VJ REAKS\nREAKS\n❍ CAMERA\nJET\n泉\nLIL CAT\n❍ FOOD\nHell See\n────────\n❍ 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧\n2026.12.23 wed\n𝐄𝐗𝐎𝐃𝐔𝐒 \"𝐂𝐎𝐌𝐏𝐈𝐋𝐀𝐓𝐈𝐎𝐍 𝐀𝐋𝐁𝐔𝐌\"\nRELEASE!!!!",
    "venue_name": "club asia",
    "first_seen": "2026-11-22"
   },
@@ -10751,9 +10708,9 @@
     "OTA B2B Rash Bonë",
     "Oyubi",
     "Submerse",
-    "VECSILLE B2B MOOTOO"
+    "VECSILLE B2B MOOTOE"
    ],
-   "text": "[ TCKET ]\n----------------------------\n✹ SPRAYFEST is back this year to celebrate the 5th anniversary of SPRAYBOX.\n[ Ticket Information ]\n────────\n□ FEE\n・adv ¥3,500\n・adv (音源付) ¥4,500\n・door ¥4,500\n□ TICKET｜RA\nhttps://ja.ra.co/events/2551563\n────────\nLINE_UP\n✹ SPECIAL GUEST：\nDJ Q (UK)\n□ MAIN FLOOR\nBANGA RALLY (Jacotanu & kyo)\nCarpainter B2B andrew\nOBXR.\nviwiv\nSPRAYBOX\neastaudio SOUNDSYSTEM\nCatarrh Nisin\nNumb'n'dub\nONJUICY\nVJs\nPoifull\nwawawa\n□ 2nd FLOOR\n2swing vs Uh-U!\nHEAVEN'S GATE CREW\nKO3\nNEKO MAFIA\nsekizu1 B2B ZAZEN\nWATARU\n□ LOUNGE FLOOR\nGuchon\nHALU\nOgasawara\nOTA B2B Rash Bonë\nOyubi\nSubmerse\nVECSILLE B2B MOOTOO",
+   "text": "[ TCKET ]\n----------------------------\n✹ SPRAYFEST is back this year to celebrate the 5th anniversary of SPRAYBOX.\n[ Ticket Information ]\n────────\n□ FEE\n・adv ¥3,500\n・adv (音源付) ¥4,500\n・door ¥4,500\n□ TICKET｜RA\nhttps://ja.ra.co/events/2551563\n────────\nLINE_UP\n✹ SPECIAL GUEST：\nDJ Q (UK)\n□ MAIN FLOOR\nBANGA RALLY (Jacotanu & kyo)\nCarpainter B2B andrew\nOBXR.\nviwiv\nSPRAYBOX\neastaudio SOUNDSYSTEM\nCatarrh Nisin\nNumb'n'dub\nONJUICY\nVJs\nPoifull\nwawawa\n□ 2nd FLOOR\n2swing vs Uh-U!\nHEAVEN'S GATE CREW\nKO3\nNEKO MAFIA\nsekizu1 B2B ZAZEN\nWATARU\n□ LOUNGE FLOOR\nGuchon\nHALU\nOgasawara\nOTA B2B Rash Bonë\nOyubi\nSubmerse\nVECSILLE B2B MOOTOE",
    "venue_name": "club asia",
    "first_seen": "2026-11-22"
   },
@@ -11000,7 +10957,7 @@
    "lineup": [
     "ROCK BEATS CANCER presents ROCK"
    ],
-   "text": "ROCK BEATS CANCER presents ROCK（東京）\nROCK BEATS CANCER presents ROCK",
+   "text": "ROCK BEATS CANCER presents ROCK（東京）\nROCK BEATS CANCER presents ROCK\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": "2026-12-04"
   },
@@ -11569,7 +11526,7 @@
     "YU-RI",
     "ZOOMA",
     "HIGH-TONE",
-    "Plup-K",
+    "Pulp-K",
     "MIUTE",
     "Yena",
     "多様な価値観",
@@ -11585,7 +11542,7 @@
     "LIVE TATTOO:ROTTEN SMITH",
     "LIVE PAINT:EightBall"
    ],
-   "text": "────────\n❍ FEE\n❍ TICKET\nhttps://cultureofasia.zaiko.io/e/exodus-4some\n────────\n❍ MAIN FLOOR\nFUJI TRILL\nSpiderWeb\nNyture\nBFN TOKYOTRILL\nLil Mafuyu & GYW BAY DAGR\nDJ KOTARO\nLil'Yukichi\nmezz & anne\nChxef You\nRICK BAIN\nKUROMAKU\nLeisu\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ 2nd FLOOR\nYU-RI\nZOOMA\nHIGH-TONE\nPlup-K\nMIUTE\nYena from SpiderWeb\n多様な価値観\nKotaroUchida\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ LOUNGE FLOOR\nATSUKI\nKANT\nyak\nLoku\nBAN\nkyuuu\nDaniel (The Cards I Play)\nKI\n■ LIVE TATTOO：ROTTEN SMITH\n■ LIVE PAINT：EightBall\n■ FOOD：るろう家",
+   "text": "────────\n❍ FEE\n❍ TICKET\nhttps://cultureofasia.zaiko.io/e/exodus-4some\n────────\n❍ MAIN FLOOR\nFUJI TRILL\nSpiderWeb\nNyture\nBFN TOKYOTRILL\nLil Mafuyu & GYW BAY DAGR\nDJ KOTARO\nLil'Yukichi\nmezz & anne\nChxef You\nRICK BAIN\nKUROMAKU\nLeisu\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ 2nd FLOOR\nYU-RI\nZOOMA\nHIGH-TONE\nPulp-K\nMIUTE\nYena from SpiderWeb\n多様な価値観\nKotaroUchida\n┈┈┈┈┈┈┈┈┈┈┈┈\n❍ LOUNGE FLOOR\nATSUKI\nKANT\nyak\nLoku\nBAN\nkyuuu\nDaniel (The Cards I Play)\nKI\n■ LIVE TATTOO：ROTTEN SMITH\n■ LIVE PAINT：EightBall\n■ FOOD：るろう家",
    "venue_name": "club asia",
    "first_seen": "2026-12-08"
   },
@@ -11639,6 +11596,22 @@
    "text": "J 2026「放火魔大暴年会」\nand more...",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2026-12-30",
+   "venue": "tk",
+   "date": "2026-12-30",
+   "url": "https://tk-nightclub.com/events/12-30-2/",
+   "title": "NO NAME",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "tAisuke",
+    "KIYOTO and more"
+   ],
+   "text": "NO NAME\ntAisuke / KIYOTO and more",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "unit:15635",
@@ -12051,6 +12024,31 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "tk:2027-01-01",
+   "venue": "tk",
+   "date": "2027-01-01",
+   "url": "https://tk-nightclub.com/events/1-1-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI",
+    "AKIRA",
+    "NOBODY FRFR",
+    "PHIZZY",
+    "TEPPAI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI / AKIRA / NOBODY FRFR / PHIZZY / TEPPAI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:close-11",
    "venue": "zero",
    "date": "2027-01-01",
@@ -12077,6 +12075,27 @@
    "text": "「アイドル甲子園 in Spotify O-EAST」-DAY1- supported by My-th",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "tk:2027-01-02",
+   "venue": "tk",
+   "date": "2027-01-02",
+   "url": "https://tk-nightclub.com/events/1-2-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "vent:new-year-party",
@@ -12124,6 +12143,28 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "tk:2027-01-03",
+   "venue": "tk",
+   "date": "2027-01-03",
+   "url": "https://tk-nightclub.com/events/1-3-2/",
+   "title": "MAKE'S",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "MAKE'S\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:close-13",
    "venue": "zero",
    "date": "2027-01-03",
@@ -12167,6 +12208,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "tk:2027-01-04",
+   "venue": "tk",
+   "date": "2027-01-04",
+   "url": "https://tk-nightclub.com/events/1-4-2/",
+   "title": "IGNITION",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI",
+    "SENA"
+   ],
+   "text": "IGNITION\nYU-KI / RYOSUKE / DA1 / FTH / DAIKI / SENA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:close-14",
    "venue": "zero",
    "date": "2027-01-04",
@@ -12193,6 +12254,26 @@
    "text": "IDOL CONTENT EXPO～新春Premium Circuit LIVE!!!2027～",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "tk:2027-01-05",
+   "venue": "tk",
+   "date": "2027-01-05",
+   "url": "https://tk-nightclub.com/events/1-5-2/",
+   "title": "STAR TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "STAR TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "zero:close-15",
@@ -12238,6 +12319,26 @@
    "text": "Merry BAD TUNE.凱旋武者修⾏TOUR 2026\nMerry BAD TUNE.",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-06",
+   "venue": "tk",
+   "date": "2027-01-06",
+   "url": "https://tk-nightclub.com/events/1-6-2/",
+   "title": "WEDNESDAY LAND",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "AVY",
+    "KENTY",
+    "DRAGO",
+    "SENA",
+    "LIUN"
+   ],
+   "text": "WEDNESDAY LAND\nYU-KI / AVY / KENTY / DRAGO / SENA / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "zero:close-16",
@@ -12313,6 +12414,25 @@
    "first_seen": "2026-11-22"
   },
   {
+   "id": "tk:2027-01-07",
+   "venue": "tk",
+   "date": "2027-01-07",
+   "url": "https://tk-nightclub.com/events/1-7-2/",
+   "title": "HILIFE",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "TJO",
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "HILIFE\nTJO / AVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:close-17",
    "venue": "zero",
    "date": "2027-01-07",
@@ -12333,7 +12453,7 @@
    "date": "2027-01-08",
    "url": "https://clubasia.jp/events/galplus-1.8",
    "title": "GAL+",
-   "open": "23:00",
+   "open": "23:30",
    "genres": [
     "Future Bass",
     "Pop"
@@ -12341,7 +12461,7 @@
    "lineup": [
     "苺りなはむ",
     "KOTONOHOUSE",
-    "picco+きあと",
+    "picco with きあと",
     "SHACHI",
     "Eye",
     "BUDDHAHOUSE",
@@ -12353,7 +12473,7 @@
     "PAPPY LOVE",
     "Mone"
    ],
-   "text": "────────\n❍ FEE\nADV ¥4,000+1D\nADV GAL割 ¥3,500+1D\nPRIORITY ¥10,000+1D\nVIP ¥20,000+1D\n❍ TICKET｜check on profile link 🔗\nぴあ https://w.pia.jp/t/gal-plus/\ne+ https://eplus.jp/gal/\n────────\n-1st LINE UP-\n❍ MAIN FLOOR\n苺りなはむ\nKOTONOHOUSE\npicco+きあと\nSHACHI\nEye\nBUDDHAHOUSE\nyAmmy & パン・ルナリーフィ\n❍ SUB FLOOR\nyummma\nあぽろ\nidreamu\nutumiyaqcom\n❍ BAR\nPAPPY LOVE\nMone (OKINI☆PARTY'S)",
+   "text": "────────\n❍ FEE\nADV ¥4,000+1D\nADV GAL割 ¥3,500+1D\nPRIORITY ¥10,000+1D\nVIP ¥20,000+1D\n❍ TICKET｜check on profile link 🔗\nぴあ https://w.pia.jp/t/gal-plus/\ne+ https://eplus.jp/gal/\n────────\n-1st LINE UP-\n❍ MAIN FLOOR\n苺りなはむ\nKOTONOHOUSE\npicco with きあと\nSHACHI\nEye\nBUDDHAHOUSE\nyAmmy & パン・ルナリーフィ\n❍ SUB FLOOR\nyummma\nあぽろ\nidreamu\nutumiyaqcom\n❍ BAR\nPAPPY LOVE\nMone (OKINI☆PARTY'S)",
    "venue_name": "club asia",
    "first_seen": "2026-12-20"
   },
@@ -12432,6 +12552,27 @@
    "text": "OddRe: JAPAN TOUR 2026-2027\"UNDERGROUND MIRRORBALL - ELEVATION\"\nOddRe:",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-08",
+   "venue": "tk",
+   "date": "2027-01-08",
+   "url": "https://tk-nightclub.com/events/1-8-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "unit:15305",
@@ -12523,7 +12664,7 @@
     "WATARU",
     "OPENING DJ:TRID3NT"
    ],
-   "text": "11PM\n[B4 Z HALL]\n〈BASS MUSIC / TECHNO / HOUSE〉\n-NEON STARS-\nGUEST：2WASTED\nDJ：6tan / NOWAY* / SPRAYBOX / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-\n2027年ZEROTOKYO最初のパーティーはお年玉企画!!\nなんと「エントランス無料」の超太っ腹サービス!!\nZEROTOKYOオリジナルのNEON STARSをフィーチャーしてのニューイヤーパーティー!!\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "text": "11PM\n[B4 Z HALL]\n〈BASS MUSIC / TECHNO / HOUSE〉\n-NEON STARS-\nGUEST：2WASTED\nDJ：6tan / NOWAY* / SPRAYBOX / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B1 TERRACE]\n〈HOUSE〉\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-\n2027年ZEROTOKYO最初のパーティーはお年玉企画!!\nなんと「エントランス無料」の超太っ腹サービス!!\nZEROTOKYOオリジナルのNEON STARSをフィーチャーしてのニューイヤーパーティー!!\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
    "price": "TICKET：DRINK CHARGE ¥1,000- / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -12580,6 +12721,28 @@
    "first_seen": null
   },
   {
+   "id": "tk:2027-01-09",
+   "venue": "tk",
+   "date": "2027-01-09",
+   "url": "https://tk-nightclub.com/events/1-9-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "tAisuke",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\ntAisuke / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "unit:14780",
    "venue": "unit",
    "date": "2027-01-09",
@@ -12625,10 +12788,25 @@
    "venue": "www",
    "date": "2027-01-09",
    "url": "https://www-shibuya.jp/schedule/020217.php",
-   "title": "思い出野郎Aチーム｜鈴木真海子｜Youth of Roots｜w.a.u & Friends｜uin & Friends｜CBS & Chicken Is Nice｜AMAPINIGHT｜Bar Chit Chat｜BEAT SUMOU｜TOSHIKI HAYASHI(%C)｜TAJIMA HAL｜安藤つ良し｜凸凹。｜MONKWORKBASE and More... — WWW presents PISTACHIO STUDIO",
+   "title": "鈴木真海子 / 思い出野郎Aチーム / kiki vivi lily with Whelmey / w.a.u & Friends / rice water Groove ＆ DJ Komogi / 原島\"ど真ん中\"宙芳 / TAJIMA HAL / 安藤つ良し / CBS & Chicken Is Nice / Youth of Roots / uin & Friends / SCRATCH SUMOU / 凸凹。 / TOSHIKI HAYASHI(%C) — WWW presents PISTACHIO STUDIO",
    "open": "17:00",
    "genres": [],
-   "lineup": [],
+   "lineup": [
+    "鈴木真海子",
+    "思い出野郎Aチーム",
+    "kiki vivi lily with Whelmey",
+    "w.a.u & Friends",
+    "rice water Groove & DJ Komogi",
+    "原島\"ど真ん中\"宙芳",
+    "TAJIMA HAL",
+    "安藤つ良し",
+    "CBS & Chicken Is Nice",
+    "Youth of Roots",
+    "uin & Friends",
+    "SCRATCH SUMOU",
+    "凸凹。",
+    "TOSHIKI HAYASHI(%C)"
+   ],
    "text": "",
    "venue_name": "WWW & WWW X & WWW β",
    "first_seen": null
@@ -12679,6 +12857,28 @@
    "first_seen": null
   },
   {
+   "id": "tk:2027-01-10",
+   "venue": "tk",
+   "date": "2027-01-10",
+   "url": "https://tk-nightclub.com/events/1-10-2/",
+   "title": "MAKE'S",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "MAKE'S\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "unit:15550",
    "venue": "unit",
    "date": "2027-01-10",
@@ -12726,6 +12926,28 @@
    "first_seen": null
   },
   {
+   "id": "zero:sync-0110",
+   "venue": "zero",
+   "date": "2027-01-10",
+   "url": "https://zerotokyo.jp/event/sync-0110/",
+   "title": "SYNC.",
+   "open": "23:00",
+   "genres": [
+    "Afro / Amapiano",
+    "Bass Tech",
+    "Hip Hop",
+    "Latin",
+    "Pops",
+    "Tech House",
+    "Techno"
+   ],
+   "lineup": [],
+   "text": "11PM\n[OTHER]\n🎧 LINEUP\nTBA\nSYNC.\n// CONCEPT",
+   "price": "DOOR：¥2,500-",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:tba-7",
    "venue": "zero",
    "date": "2027-01-10",
@@ -12765,7 +12987,7 @@
    "lineup": [
     "BE:FIRST"
    ],
-   "text": "BE:FIRST（東京）\nBE:FIRST",
+   "text": "BE:FIRST（東京）\nBE:FIRST\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -12799,6 +13021,26 @@
    "text": "ABC vs Janne〜Respect Cover 2man LIVE The FINAL〜\n<Janne Da Arc Respect Band> Vo 夕霧(DaizyStripper / the god and death stars)/ Ba 燿(摩天楼オペラ)/ Dr 遠海准司(己龍)",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "tk:2027-01-11",
+   "venue": "tk",
+   "date": "2027-01-11",
+   "url": "https://tk-nightclub.com/events/1-11-2/",
+   "title": "IGNITION",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI",
+    "SENA"
+   ],
+   "text": "IGNITION\nYU-KI / RYOSUKE / DA1 / FTH / DAIKI / SENA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "unit:14828",
@@ -12858,7 +13100,7 @@
    "lineup": [
     "BE:FIRST"
    ],
-   "text": "BE:FIRST（東京）\nBE:FIRST",
+   "text": "BE:FIRST（東京）\nBE:FIRST\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -12923,6 +13165,26 @@
    "text": "「ハッピーニューラナキュラっ！」\nラナキュラ",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-12",
+   "venue": "tk",
+   "date": "2027-01-12",
+   "url": "https://tk-nightclub.com/events/1-12-2/",
+   "title": "STAR TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "STAR TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:020026",
@@ -13001,6 +13263,26 @@
    "first_seen": null
   },
   {
+   "id": "tk:2027-01-13",
+   "venue": "tk",
+   "date": "2027-01-13",
+   "url": "https://tk-nightclub.com/events/1-13-2/",
+   "title": "WEDNESDAY LAND",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "AVY",
+    "KENTY",
+    "DRAGO",
+    "SENA",
+    "LIUN"
+   ],
+   "text": "WEDNESDAY LAND\nYU-KI / AVY / KENTY / DRAGO / SENA / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "www:020178",
    "venue": "www",
    "date": "2027-01-13",
@@ -13051,6 +13333,25 @@
    "text": "VMO with MERZBOW presents DARK MATTER\nVMO with MERZBOW - 音楽 / Kezzardrix - 映像 / MES - レーザー / 丸井通勢 - 照明 / runurunu - 立体造形",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-11-21"
+  },
+  {
+   "id": "tk:2027-01-14",
+   "venue": "tk",
+   "date": "2027-01-14",
+   "url": "https://tk-nightclub.com/events/1-14-2/",
+   "title": "HILIFE",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "TJO",
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "HILIFE\nTJO / AVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "unit:15213",
@@ -13208,6 +13509,27 @@
    "text": "特区-2027-\nNEO JAPONISM guest:AOAO / INUWASI / UtaGe! / ジエメイ / chuLa / TENRIN / NANIMONO",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "tk:2027-01-15",
+   "venue": "tk",
+   "date": "2027-01-15",
+   "url": "https://tk-nightclub.com/events/1-15-2/",
+   "title": "TOKYO CAR WEEK PARTY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "TOKYO CAR WEEK PARTY\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "vent:move-%e3%83%a0%e3%83%bc%e3%83%b4-2",
@@ -13382,6 +13704,28 @@
    "text": "yonige tough love tour\nyonige",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "tk:2027-01-16",
+   "venue": "tk",
+   "date": "2027-01-16",
+   "url": "https://tk-nightclub.com/events/1-16-3/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nYU-KI / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "unit:15277",
@@ -13560,6 +13904,28 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "tk:2027-01-17",
+   "venue": "tk",
+   "date": "2027-01-17",
+   "url": "https://tk-nightclub.com/events/1-17-2/",
+   "title": "MAKE'S",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "RYOSUKE",
+    "DRAGO",
+    "SENA",
+    "FTH",
+    "DAIKI",
+    "TETSU"
+   ],
+   "text": "MAKE'S\nKIYOTO / 2WASTED / RYOSUKE / DRAGO / SENA / FTH / DAIKI / TETSU",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "www:020027",
    "venue": "www",
    "date": "2027-01-17",
@@ -13575,6 +13941,46 @@
    "first_seen": null
   },
   {
+   "id": "zero:new-jack-city-0117",
+   "venue": "zero",
+   "date": "2027-01-17",
+   "url": "https://zerotokyo.jp/event/new-jack-city-0117/",
+   "title": "NEW JACK CITY",
+   "open": "23:00",
+   "genres": [
+    "Afro House",
+    "Hip Hop",
+    "House",
+    "Open Format",
+    "Techno"
+   ],
+   "lineup": [
+    "MAGOLLA",
+    "KENNY",
+    "BUMP",
+    "kanbow",
+    "snacc thief",
+    "BARREL",
+    "LIL HAPPY",
+    "YOSHIKI",
+    "JOTARO",
+    "Hydra",
+    "NOB",
+    "RUI",
+    "AFRO HOUSE",
+    "MIKE",
+    "ARIEL",
+    "RIKEI",
+    "SIMON POP",
+    "O2",
+    "KUPPA"
+   ],
+   "text": "11PM\n[B3 RING]\n〈OPEN FORMAT〉\nDJ：MAGOLLA / KENNY / BUMP\n[B2 BOX]\n〈HIP HOP〉\nLIVE：kanbow / snacc thief\nDJ：BARREL / LIL HAPPY / YOSHIKI / JOTARO / Hydra / NOB / RUI\n[B2 R BAR]\n〈HOUSE / TECHNO / AFRO HOUSE〉\nMIKE / ARIEL / RIKEI / SIMON POP / (non) / O2 / KUPPA\nNEW JACK CITY",
+   "price": "DOOR：¥2,500-",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "zero:tba-13",
    "venue": "zero",
    "date": "2027-01-17",
@@ -13586,6 +13992,26 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-18",
+   "venue": "tk",
+   "date": "2027-01-18",
+   "url": "https://tk-nightclub.com/events/1-18-2/",
+   "title": "IGNITION",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "RYOSUKE",
+    "DA1",
+    "FTH",
+    "DAIKI",
+    "SENA"
+   ],
+   "text": "IGNITION\nYU-KI / RYOSUKE / DA1 / FTH / DAIKI / SENA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "oeast:blue-25th-anniversary-tour-2027-day1",
@@ -13601,6 +14027,26 @@
    "text": "Blue 25th Anniversary Tour 【振替公演】\nBlue",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-19",
+   "venue": "tk",
+   "date": "2027-01-19",
+   "url": "https://tk-nightclub.com/events/1-19-2/",
+   "title": "STAR TUESDAY",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "DJ FUMI★YEAH",
+    "AVY",
+    "DRAGO",
+    "FTH",
+    "LIUN",
+    "HAYA"
+   ],
+   "text": "STAR TUESDAY\nDJ FUMI★YEAH / AVY / DRAGO / FTH / LIUN / HAYA",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:020270",
@@ -13661,6 +14107,26 @@
    "text": "Blue 25th Anniversary Tour 【振替公演】\nBlue",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-20",
+   "venue": "tk",
+   "date": "2027-01-20",
+   "url": "https://tk-nightclub.com/events/1-20-2/",
+   "title": "WEDNESDAY LAND",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "YU-KI",
+    "AVY",
+    "KENTY",
+    "DRAGO",
+    "SENA",
+    "LIUN"
+   ],
+   "text": "WEDNESDAY LAND\nYU-KI / AVY / KENTY / DRAGO / SENA / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:019830",
@@ -13740,6 +14206,24 @@
    "text": "SYNAPSE #003 byライブナタリー\nlynch / ROTTENGRAFFTY",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-21",
+   "venue": "tk",
+   "date": "2027-01-21",
+   "url": "https://tk-nightclub.com/events/1-21-2/",
+   "title": "HILIFE",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "AVY",
+    "RYOYA",
+    "RYOSUKE",
+    "LIUN"
+   ],
+   "text": "HILIFE\nAVY / RYOYA / RYOSUKE / LIUN",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:020118",
@@ -13909,6 +14393,29 @@
    "text": "hakanai",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "tk:2027-01-22",
+   "venue": "tk",
+   "date": "2027-01-22",
+   "url": "https://tk-nightclub.com/events/1-22-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "KAIRI",
+    "DRAGO",
+    "FTH",
+    "DAIKI",
+    "Darik Glu"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKIYOTO / 2WASTED / AVY / RYOSUKE / KAIRI / DRAGO / FTH / DAIKI / Darik Glu",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:020272",
@@ -15389,7 +15896,7 @@
    "lineup": [
     "OLIVIA DEAN"
    ],
-   "text": "OLIVIA DEAN（神奈川）\nOLIVIA DEAN",
+   "text": "OLIVIA DEAN（神奈川）\nOLIVIA DEAN\n発売中",
    "venue_name": "神奈川（Creativeman）",
    "first_seen": null
   },
@@ -15473,6 +15980,21 @@
    "first_seen": null
   },
   {
+   "id": "circus:rip-with-bakey",
+   "venue": "circus",
+   "date": "2027-02-12",
+   "url": "https://circus-tokyo.jp/event/rip-with-bakey/",
+   "title": "RIP with Bakey",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "Bakey"
+   ],
+   "text": "LINE UP：\nBakey\nand more\nOPEN 23:00\nEarly Bird: ¥2,000\nGeneral: ¥3,000\nDOOR: ¥3,500\nTICKET：RA",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "cman:02weezer-2027-02-12-東京",
    "venue": "cman",
    "date": "2027-02-12",
@@ -15537,6 +16059,21 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
+  },
+  {
+   "id": "circus:starjunk-95-circus-tokyo-debut",
+   "venue": "circus",
+   "date": "2027-02-13",
+   "url": "https://circus-tokyo.jp/event/starjunk-95-circus-tokyo-debut/",
+   "title": "STARJUNK 95 CIRCUS TOKYO DEBUT",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "STARJUNK 95"
+   ],
+   "text": "LINE UP：\nSTARJUNK 95\nand more\nOPEN 23:00\n日本在住者限定：¥3,750\nADV: ¥4,000\nTICKET: ITM",
+   "venue_name": "CIRCUS Tokyo",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "cman:02weezer-2027-02-13-東京",
@@ -15714,7 +16251,7 @@
    "lineup": [
     "underscores"
    ],
-   "text": "underscores（大阪）\nunderscores",
+   "text": "underscores（大阪）\nunderscores\n発売中",
    "venue_name": "大阪（Creativeman）",
    "first_seen": "2026-12-14"
   },
@@ -15774,7 +16311,7 @@
    "lineup": [
     "underscores"
    ],
-   "text": "underscores（東京）\nunderscores",
+   "text": "underscores（東京）\nunderscores\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": "2026-12-14"
   },
@@ -15928,6 +16465,21 @@
    "text": "ツミキ — tsumiki 1st LIVE「DEMPA BOY」\nツミキ",
    "venue_name": "LIQUIDROOM",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "oeast:二丁目の魁カミングアウト-ワンマンライブ2027・冬",
+   "venue": "oeast",
+   "date": "2027-02-18",
+   "url": "https://shibuya-o.com/east/schedule/%e4%ba%8c%e4%b8%81%e7%9b%ae%e3%81%ae%e9%ad%81%e3%82%ab%e3%83%9f%e3%83%b3%e3%82%b0%e3%82%a2%e3%82%a6%e3%83%88-%e3%83%af%e3%83%b3%e3%83%9e%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%962027%e3%83%bb%e5%86%ac/",
+   "title": "『いいな！いいな！アイドルって！』",
+   "open": "18:30",
+   "genres": [],
+   "lineup": [
+    "二丁目の魁カミングアウト"
+   ],
+   "text": "二丁目の魁カミングアウト",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "www:020232",
@@ -16979,7 +17531,7 @@
    "lineup": [
     "BE:FIRST"
    ],
-   "text": "BE:FIRST（埼玉）\nBE:FIRST",
+   "text": "BE:FIRST（埼玉）\nBE:FIRST\n発売中",
    "venue_name": "埼玉（Creativeman）",
    "first_seen": null
   },
@@ -17050,7 +17602,7 @@
    "lineup": [
     "BE:FIRST"
    ],
-   "text": "BE:FIRST（埼玉）\nBE:FIRST",
+   "text": "BE:FIRST（埼玉）\nBE:FIRST\n発売中",
    "venue_name": "埼玉（Creativeman）",
    "first_seen": null
   },
@@ -17564,6 +18116,23 @@
    "first_seen": null
   },
   {
+   "id": "www:020332",
+   "venue": "www",
+   "date": "2027-03-16",
+   "url": "https://www-shibuya.jp/schedule/020332.php",
+   "title": "karate / CODEINE / OGRE YOU ASSHOLE — Numero Group & imakinn records present \"Sakura Nights 2027”",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "karate",
+    "CODEINE",
+    "OGRE YOU ASSHOLE"
+   ],
+   "text": "karate / CODEINE / OGRE YOU ASSHOLE — Numero Group & imakinn records present \"Sakura Nights 2027”\nkarate / CODEINE / OGRE YOU ASSHOLE",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "oeast:play-vol-174",
    "venue": "oeast",
    "date": "2027-03-17",
@@ -17633,9 +18202,11 @@
    "open": "18:00",
    "genres": [],
    "lineup": [
-    "mizuirono_inu"
+    "mizuirono_inu",
+    "mizuirono_inu",
+    "bacho"
    ],
-   "text": "mizuirono_inu — FUCKIN' BEAUTIFUL WORLD\nmizuirono_inu",
+   "text": "mizuirono_inu — FUCKIN' BEAUTIFUL WORLD\nmizuirono_inu / mizuirono_inu / bacho",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
   },
@@ -17948,7 +18519,7 @@
    "lineup": [
     "すたぽら(StarLight PolaRis)"
    ],
-   "text": "すたぽら（StarLight PolaRis）（東京）\nすたぽら(StarLight PolaRis)",
+   "text": "すたぽら（StarLight PolaRis）（東京）\nすたぽら(StarLight PolaRis)\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -18038,7 +18609,7 @@
    "lineup": [
     "すたぽら(StarLight PolaRis)"
    ],
-   "text": "すたぽら（StarLight PolaRis）（東京）\nすたぽら(StarLight PolaRis)",
+   "text": "すたぽら（StarLight PolaRis）（東京）\nすたぽら(StarLight PolaRis)\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
   },
@@ -18365,6 +18936,21 @@
    "first_seen": null
   },
   {
+   "id": "unit:15734",
+   "venue": "unit",
+   "date": "2027-03-30",
+   "url": "https://www.unit-tokyo.com/schedule/15734/",
+   "title": "STATE CHAMPS \"JAPAN TOUR 2027\"",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "STATE CHAMPS (USA)"
+   ],
+   "text": "STATE CHAMPS \"JAPAN TOUR 2027\"\nSTATE CHAMPS (USA)",
+   "venue_name": "UNIT",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "liquid:dennouhimeca_20270331",
    "venue": "liquid",
    "date": "2027-03-31",
@@ -18501,6 +19087,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:廻花-1st-live「想いの丈の測り方」",
+   "venue": "oeast",
+   "date": "2027-04-04",
+   "url": "https://shibuya-o.com/east/schedule/%e5%bb%bb%e8%8a%b1-1st-live%e3%80%8c%e6%83%b3%e3%81%84%e3%81%ae%e4%b8%88%e3%81%ae%e6%b8%ac%e3%82%8a%e6%96%b9%e3%80%8d/",
+   "title": "廻花 1st LIVE「想いの丈の測り方」",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "廻花"
+   ],
+   "text": "廻花 1st LIVE「想いの丈の測り方」\n廻花",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "www:019935",
    "venue": "www",
    "date": "2027-04-04",
@@ -18589,6 +19190,21 @@
    "text": "SQUEEZE（東京）\nSQUEEZE\n発売中",
    "venue_name": "東京（Creativeman）",
    "first_seen": null
+  },
+  {
+   "id": "cman:reiko-sugar27-2027-04-09-東京",
+   "venue": "cman",
+   "date": "2027-04-09",
+   "url": "https://www.creativeman.co.jp/event/reiko-sugar27/",
+   "title": "REIKO（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "REIKO"
+   ],
+   "text": "REIKO（東京）\nREIKO",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "cman:squeeze26-2027-04-09-大阪",
