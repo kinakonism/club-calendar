@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-22T11:29+09:00",
+ "updated": "2026-12-23T09:54+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "circus": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 41,
-   "checked": "2026-12-22T11:29+09:00"
+   "count": 40,
+   "checked": "2026-12-23T09:54+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 23,
-   "checked": "2026-12-22T11:29+09:00"
+   "count": 24,
+   "checked": "2026-12-23T09:54+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-22T11:29+09:00"
+   "count": 21,
+   "checked": "2026-12-23T09:54+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 105,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "unit": {
    "ok": true,
    "count": 69,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "www": {
    "ok": true,
-   "count": 169,
-   "checked": "2026-12-22T11:29+09:00"
+   "count": 170,
+   "checked": "2026-12-23T09:54+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "cman": {
    "ok": true,
    "count": 145,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "tk": {
    "ok": true,
    "count": 32,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-22T11:29+09:00"
+   "checked": "2026-12-23T09:54+09:00"
   }
  },
  "follow": {
@@ -1117,160 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:261117-pht",
-   "venue": "asia",
-   "date": "2026-11-17",
-   "url": "https://clubasia.jp/events/261117-pht",
-   "title": "PARTY HARD TUESDAY",
-   "open": "24:00",
-   "genres": [
-    "Reggae / Dancehall"
-   ],
-   "lineup": [],
-   "text": "🔊㊋ / #毎週火曜心配無用\nPARTY HARD TUESDAY\n#パーハー ▷ clubasia *New 1F LOUNGE\nOPEN ▶︎ 24:00\n𝐃𝐨𝐨𝐫 : ¥2000 + 1D\n----------\n2026.11/17.TUESDAY\n- Sound -\n◆ DERO from ITALY\n@deromuzic\n◆ DJ OZIKILLER\n@aho_ojisan\n@djozikiller\n◆ FYAH MENTAL\n@fyahmental_garam\n◆ DJ NALU\n@nalu_bks\n-FOOD-\n◆ Out Side\n@outside_0422\n@djallen2002\n----------\n《ATTENTION》",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "cman:atsuko-okatsuka26-2026-11-17-東京",
-   "venue": "cman",
-   "date": "2026-11-17",
-   "url": "https://www.creativeman.co.jp/event/atsuko-okatsuka26/",
-   "title": "ATSUKO OKATSUKA（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "ATSUKO OKATSUKA"
-   ],
-   "text": "ATSUKO OKATSUKA（東京）\nATSUKO OKATSUKA\nSOLD OUT",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:shibuyaluisant_20261117",
-   "venue": "liquid",
-   "date": "2026-11-17",
-   "url": "https://www.liquidroom.net/schedule/shibuyaluisant_20261117",
-   "title": "Appare! / yosugala — shibuya luisant Vol.61",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "Appare!",
-    "yosugala"
-   ],
-   "text": "Appare! / yosugala — shibuya luisant Vol.61\nAppare! / yosugala",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:1117_marquee-fes-day2",
-   "venue": "oeast",
-   "date": "2026-11-17",
-   "url": "https://shibuya-o.com/east/schedule/1117_marquee-fes-day2/",
-   "title": "MARQUEE Fes.-day2-",
-   "open": "14:00",
-   "genres": [],
-   "lineup": [],
-   "text": "MARQUEE Fes.-day2-",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15377",
-   "venue": "unit",
-   "date": "2026-11-17",
-   "url": "https://www.unit-tokyo.com/schedule/15377/",
-   "title": "Chu~sDay♡",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "NUANCE",
-    "会心の一撃",
-    "Lion net girl",
-    "RAY"
-   ],
-   "text": "Chu~sDay♡\nNUANCE / 会心の一撃 / Lion net girl / RAY",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:111726",
-   "venue": "womb",
-   "date": "2026-11-17",
-   "url": "https://www.womb.co.jp/ja/events/111726",
-   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
-   "open": "23:00",
-   "genres": [
-    "Electro House",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "JUSTIN OWEN",
-    "WONDERBOI",
-    "Cody-K",
-    "S4KU",
-    "SABLEYE",
-    "MUNAGE"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020120",
-   "venue": "www",
-   "date": "2026-11-17",
-   "url": "https://www-shibuya.jp/schedule/020120.php",
-   "title": "HIGHSPIRITS — HIGHSPIRITS 10th Anniversary Live",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "HIGHSPIRITS"
-   ],
-   "text": "HIGHSPIRITS — HIGHSPIRITS 10th Anniversary Live\nHIGHSPIRITS",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:020139",
-   "venue": "www",
-   "date": "2026-11-17",
-   "url": "https://www-shibuya.jp/schedule/020139.php",
-   "title": "電脳ヒメカ — 電脳ヒメカ特別衣装限定ONEMAN「ネガイボシ-黒-」第7戦",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "電脳ヒメカ"
-   ],
-   "text": "電脳ヒメカ — 電脳ヒメカ特別衣装限定ONEMAN「ネガイボシ-黒-」第7戦\n電脳ヒメカ",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "zero:tohji-officialafterparty-1117",
-   "venue": "zero",
-   "date": "2026-11-17",
-   "url": "https://zerotokyo.jp/event/tohji-officialafterparty-1117/",
-   "title": "Tohji Last Live Tokyo MALL Official After Party",
-   "open": "24:00",
-   "genres": [
-    "Hip Hop"
-   ],
-   "lineup": [
-    "nasthug",
-    "ZENDO",
-    "XUNA & ZENDAMAN",
-    "Double Clapperz",
-    "Will Be Saiga and more..."
-   ],
-   "text": "[B4 Z HALL]\nnasthug / ZENDO / XUNA & ZENDAMAN / Double Clapperz / Will Be Saiga and more…\nTohji Last Live Tokyo MALL Official After Party",
-   "price": "DOOR：¥4,000- (別途1ドリンク) / ADV：¥3,000- (別途1ドリンク、優先入場・入場料金含む・整理番号付) / 整列開始：22:30 / ※各種優待対象外",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "asia:exodus-vol.259",
    "venue": "asia",
@@ -9875,6 +9721,23 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "dommune:2026-122402",
+   "venue": "dommune",
+   "date": "2026-12-24",
+   "url": "https://www.dommune.com/streamings/2026/122402/",
+   "title": "｢芸術実践校 Try the RADICAL」開講記念プログラム",
+   "open": "21:30",
+   "genres": [],
+   "lineup": [
+    "宇川直宏",
+    "相馬千秋",
+    "山本浩貴"
+   ],
+   "text": "21:30–24:00\n｢芸術実践校 Try the RADICAL」開講記念プログラム ●第0講 レクチャー：宇川直宏 ●司会進行・ディスカッション：伊藤道史、鈴木萌夏、西田編集長 ●第0講 ディスカッション ※予定：宇川直宏、相馬千秋、山本浩貴",
+   "venue_name": "DOMMUNE",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "liquid:sakamotoshintarou_20261224",
    "venue": "liquid",
    "date": "2026-12-24",
@@ -10356,7 +10219,7 @@
    "venue": "asia",
    "date": "2026-12-26",
    "url": "https://clubasia.jp/events/block-exodus",
-   "title": "BLOCK “EXODUS COMPILATION ALBUM\" RELEASE PARTY",
+   "title": "BLOCK \"EXODUS COMPILATION ALBUM\" RELEASE PARTY",
    "open": "23:00",
    "genres": [
     "Hip Hop",
@@ -10680,7 +10543,7 @@
    "venue": "asia",
    "date": "2026-12-27",
    "url": "https://clubasia.jp/events/sprayfest-26",
-   "title": "SPRAYBOX Presents「SPRAYFEST ‘26",
+   "title": "SPRAYBOX Presents「SPRAYFEST ’26",
    "open": "23:00",
    "genres": [
     "Bassline",
@@ -10710,7 +10573,7 @@
     "Submerse",
     "VECSILLE B2B MOOTOE"
    ],
-   "text": "[ TCKET ]\n----------------------------\n✹ SPRAYFEST is back this year to celebrate the 5th anniversary of SPRAYBOX.\n[ Ticket Information ]\n────────\n□ FEE\n・adv ¥3,500\n・adv (音源付) ¥4,500\n・door ¥4,500\n□ TICKET｜RA\nhttps://ja.ra.co/events/2551563\n────────\nLINE_UP\n✹ SPECIAL GUEST：\nDJ Q (UK)\n□ MAIN FLOOR\nBANGA RALLY (Jacotanu & kyo)\nCarpainter B2B andrew\nOBXR.\nviwiv\nSPRAYBOX\neastaudio SOUNDSYSTEM\nCatarrh Nisin\nNumb'n'dub\nONJUICY\nVJs\nPoifull\nwawawa\n□ 2nd FLOOR\n2swing vs Uh-U!\nHEAVEN'S GATE CREW\nKO3\nNEKO MAFIA\nsekizu1 B2B ZAZEN\nWATARU\n□ LOUNGE FLOOR\nGuchon\nHALU\nOgasawara\nOTA B2B Rash Bonë\nOyubi\nSubmerse\nVECSILLE B2B MOOTOE",
+   "text": "[ TICKET ]\n----------------------------\n✹ SPRAYFEST is back this year to celebrate the 5th anniversary of SPRAYBOX.\n[ Ticket Information ]\n────────\n□ FEE\n・adv ¥3,500\n・adv (音源付) ¥4,500\n・door ¥4,500\n□ TICKET｜RA\nhttps://ja.ra.co/events/2551563\n────────\nLINE_UP\n✹ SPECIAL GUEST：\nDJ Q (UK)\n□ MAIN FLOOR\nBANGA RALLY (Jacotanu & kyo)\nCarpainter B2B andrew\nOBXR.\nviwiv\nSPRAYBOX\neastaudio SOUNDSYSTEM\nCatarrh Nisin\nNumb'n'dub\nONJUICY\nVJs\nPoifull\nwawawa\n□ 2nd FLOOR\n2swing vs Uh-U!\nHEAVEN'S GATE CREW\nKO3\nNEKO MAFIA\nsekizu1 B2B ZAZEN\nWATARU\n□ LOUNGE FLOOR\nGuchon\nHALU\nOgasawara\nOTA B2B Rash Bonë\nOyubi\nSubmerse\nVECSILLE B2B MOOTOE",
    "venue_name": "club asia",
    "first_seen": "2026-11-22"
   },
@@ -11225,7 +11088,7 @@
    "lineup": [
     "LOUDNESS"
    ],
-   "text": "LOUDNESS（東京）\nLOUDNESS\n発売中",
+   "text": "LOUDNESS（東京）\nLOUDNESS\nSOLD OUT",
    "venue_name": "東京（Creativeman）",
    "first_seen": "2026-12-01"
   },
@@ -12662,9 +12525,14 @@
     "NOWAY*",
     "SPRAYBOX",
     "WATARU",
-    "OPENING DJ:TRID3NT"
+    "OPENING DJ:TRID3NT",
+    "SHINTARO",
+    "HATSUYUKI",
+    "TGER",
+    "Atsushi",
+    "Simon Pop"
    ],
-   "text": "11PM\n[B4 Z HALL]\n〈BASS MUSIC / TECHNO / HOUSE〉\n-NEON STARS-\nGUEST：2WASTED\nDJ：6tan / NOWAY* / SPRAYBOX / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B1 TERRACE]\n〈HOUSE〉\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-\n2027年ZEROTOKYO最初のパーティーはお年玉企画!!\nなんと「エントランス無料」の超太っ腹サービス!!\nZEROTOKYOオリジナルのNEON STARSをフィーチャーしてのニューイヤーパーティー!!\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
+   "text": "11PM\n[B4 Z HALL]\n〈BASS MUSIC / TECHNO / HOUSE〉\n-NEON STARS-\nGUEST：2WASTED\nDJ：6tan / NOWAY* / SPRAYBOX / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B2 R BAR]\n〈HIPHOP / R&B〉\nDJ：SHINTARO / HATSUYUKI / TGER / Atsushi / Simon Pop\n[B1 TERRACE]\n〈HOUSE〉\nZEROTOKYO NEW YEARS PARTY NEON STARS Vol.06 -ENTRANCE FREE!!-\n2027年ZEROTOKYO最初のパーティーはお年玉企画!!\nなんと「エントランス無料」の超太っ腹サービス!!\nZEROTOKYOオリジナルのNEON STARSをフィーチャーしてのニューイヤーパーティー!!\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
    "price": "TICKET：DRINK CHARGE ¥1,000- / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -13818,9 +13686,20 @@
    ],
    "lineup": [
     "JSTJR",
-    "DALJAE"
+    "DALJAE",
+    "ROVA",
+    "HATSUYUKI",
+    "FUMI",
+    "DANG",
+    "LINA OGATA",
+    "BA-CHI",
+    "8号",
+    "Kousuke Tsuyuki",
+    "Osuke",
+    "Yuki Matsubara",
+    "MAHIRU MORISAKI"
    ],
-   "text": "11PM\n[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-Locker Room-\nSPECIAL GUEST：JSTJR\nDJ：DALJAE\nVJ：Hatoto\nLocker Room feat. JSTJR\nハードテクノパーティー「Locker Room」にLA拠点のレイヴ・マスターJSTJR来日!!",
+   "text": "11PM\n[B4 Z HALL]\n〈HARD TECHNO / TECHNO〉\n-Locker Room-\nSPECIAL GUEST：JSTJR\nDJ：DALJAE\nVJ：Hatoto\n[B2 R BAR]\n〈HIPHOP / R&B〉\nDJ：ROVA / HATSUYUKI / FUMI / DANG\n[B1 TERRACE]\n〈HOUSE〉\nDJ：LINA OGATA / BA-CHI- / 8号 / Kousuke Tsuyuki / Osuke / Yuki Matsubara / MAHIRU MORISAKI\nLocker Room feat. JSTJR\nハードテクノパーティー「Locker Room」にLA拠点のレイヴ・マスターJSTJR来日!!",
    "price": "DOOR：¥4,000- / FASTPASS TICKET：¥3,000- (優先入場・入場料金含む) / U-25 TICKET：¥2,500- (優先入場・入場料金含む) / 20TH PASS (20歳の方限定)：ENTRANCE FREE / 入場無料 / ※U-25 TICKET / 2027年1月16日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※20TH PASS / 2027年1月16日午後11時の時点で20歳の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、1月16日(土)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -14455,9 +14334,23 @@
     "PUSTER",
     "RISE",
     "XANA",
-    "YAGI"
+    "YAGI",
+    "SHINTARO",
+    "HATSUYUKI",
+    "TOMI-NORI",
+    "FUMI",
+    "SATOSHI",
+    "Simon Pop",
+    "ZIMA",
+    "Hisappi",
+    "Kousuke Tsuyuki",
+    "Osuke",
+    "m∀tthew",
+    "AMANE",
+    "HTK",
+    "Who-ta?"
    ],
-   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\nINTERFACE 1st Anniversary Party",
+   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\n[B2 R BAR]\n〈HIPHOP / R&B〉\nDJ：SHINTARO / HATSUYUKI / TOMI-NORI / FUMI / SATOSHI / Simon Pop\n[B1 TERRACE]\n〈HOUSE〉\nDJ：ZIMA / Hisappi / Kousuke Tsuyuki / Osuke / m∀tthew / AMANE / HTK / Who-ta？\nINTERFACE 1st Anniversary Party",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥2,800- (優先入場・入場料金含む) / 20TH PASS (20歳の方限定)：ENTRANCE FREE / 入場無料 / ※20TH PASS / 2027年1月22日午後11時の時点で20歳の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、1月22日(金)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -14565,6 +14458,28 @@
    "text": "MAHIRU ONE-MAN LIVE TOUR 2026-2027 Auralisia THE FINAL\n茉ひる",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "tk:2027-01-23",
+   "venue": "tk",
+   "date": "2027-01-23",
+   "url": "https://tk-nightclub.com/events/1-23-2",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KOMORI",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKOMORI / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "unit:14714",
@@ -15014,6 +14929,23 @@
    "text": "OZORA One Day in Tokyo 2027 NIGHT TIME (第二部)",
    "venue_name": "Spotify O-EAST",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "vent:vent_20270130",
+   "venue": "vent",
+   "date": "2027-01-30",
+   "url": "http://vent-tokyo.net/schedule/vent_20270130/",
+   "title": "TAKKYU ISHINO",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "TAKKYU ISHINO",
+    "And more"
+   ],
+   "text": "TAKKYU ISHINO\nAnd more",
+   "price": "¥4000",
+   "venue_name": "VENT",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "www:020260",
@@ -17384,6 +17316,21 @@
    "text": "ザ・クロマニヨンズ — ザ・クロマニヨンズ ツアー Hola! Leopardo 2027\nザ・クロマニヨンズ",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "www:020333",
+   "venue": "www",
+   "date": "2027-03-03",
+   "url": "https://www-shibuya.jp/schedule/020333.php",
+   "title": "333 — 333 HAPPY GO LUCKY!!!",
+   "open": "18:30",
+   "genres": [],
+   "lineup": [
+    "333"
+   ],
+   "text": "333 — 333 HAPPY GO LUCKY!!!\n333",
+   "venue_name": "WWW",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "liquid:gum9_20270304",
