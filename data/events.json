@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-28T09:27+09:00",
+ "updated": "2026-12-29T12:21+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "circus": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "womb": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "vent": {
    "ok": true,
    "count": 24,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "unit": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "www": {
    "ok": true,
    "count": 182,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 113,
-   "checked": "2026-12-28T09:27+09:00"
+   "count": 116,
+   "checked": "2026-12-29T12:21+09:00"
   },
   "cman": {
    "ok": true,
    "count": 147,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "tk": {
    "ok": true,
    "count": 32,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-28T09:27+09:00"
+   "checked": "2026-12-29T12:21+09:00"
   }
  },
  "follow": {
@@ -1117,142 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:hot-gyal-movement-tokyo",
-   "venue": "asia",
-   "date": "2026-11-23",
-   "url": "https://clubasia.jp/events/hot-gyal-movement-tokyo",
-   "title": "HOT GYAL MOVEMENT -TOKYO-",
-   "open": "23:00",
-   "genres": [
-    "Dance",
-    "Reggae / Dancehall"
-   ],
-   "lineup": [],
-   "text": "11.23_MON 23:00-\n『アッギャルムーブメント-東京-』\nTICKET：¥3,000+1D\nDOOR : ¥3,500+1D\nINSPIRE来日ショーケース🇯🇵🇯🇲東京編🗼!!!!\n@studio.jeunesse 渋谷校の２周年企画✨!!\nNAGA君はスペシャルゲストも登場のHOT GYAL& BAD MANのダンスホール作品🇯🇲🔫🔥\n\"HOT GYAL MOVEMENT -TOKYO-\"🗼🇯🇵\nDon't miss @heyitsinspire 's finest performance\nand the hottest dancehall party in Tokyo❤️‍🔥\nIt's not just a party, it's a MOVEMENT❤️💛💚\nDM @studio.jeunesse for tickets🎟️\n《ATTENTION》",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "circus:前澤-excessive-release-party-2",
-   "venue": "circus",
-   "date": "2026-11-23",
-   "url": "https://circus-tokyo.jp/event/%e5%89%8d%e6%be%a4-excessive-release-party-2/",
-   "title": "前澤 “EXCESSIVE” RELEASE PARTY",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [],
-   "text": "ticket/ livepoket",
-   "venue_name": "CIRCUS Tokyo",
-   "first_seen": null
-  },
-  {
-   "id": "cman:wolf-alice26-2026-11-23-東京",
-   "venue": "cman",
-   "date": "2026-11-23",
-   "url": "https://www.creativeman.co.jp/event/wolf-alice26/",
-   "title": "WOLF ALICE（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "WOLF ALICE"
-   ],
-   "text": "WOLF ALICE（東京）\nWOLF ALICE\n当日券あり",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:riddimsaunter_20261123",
-   "venue": "liquid",
-   "date": "2026-11-23",
-   "url": "https://www.liquidroom.net/schedule/riddimsaunter_20261123",
-   "title": "Riddim Saunter — Seasons of Love Tour 2026",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "Riddim Saunter"
-   ],
-   "text": "Riddim Saunter — Seasons of Love Tour 2026\nRiddim Saunter",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:night-tempo-presents-ザ・昭和グルーヴ・ツアー-100-supported-by-ニカソー",
-   "venue": "oeast",
-   "date": "2026-11-23",
-   "url": "https://shibuya-o.com/east/schedule/night-tempo-presents-%e3%82%b6%e3%83%bb%e6%98%ad%e5%92%8c%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%b4%e3%83%bb%e3%83%84%e3%82%a2%e3%83%bc-100-supported-by-%e3%83%8b%e3%82%ab%e3%82%bd%e3%83%bc/",
-   "title": "ザ・昭和グルーヴ・ツアー 100 supported by ニカソー",
-   "open": "17:00",
-   "genres": [],
-   "lineup": [
-    "Night Tempo",
-    "相田翔子",
-    "VJ:MIKURU YAMASHITA(BOXOP)"
-   ],
-   "text": "ザ・昭和グルーヴ・ツアー 100 supported by ニカソー\nNight Tempo / 相田翔子 / VJ:MIKURU YAMASHITA(BOXOP)",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14786",
-   "venue": "unit",
-   "date": "2026-11-23",
-   "url": "https://www.unit-tokyo.com/schedule/14786/",
-   "title": "玩具大戦2026",
-   "open": "15:00",
-   "genres": [],
-   "lineup": [
-    "Rhythmic Toy World",
-    "アルカラ",
-    "LACCO TOWER",
-    "MAGIC OF LiFE",
-    "忘れらんねえよ",
-    "千野隆尋(GOOD ON THE REEL)",
-    "MAMI(SCANDAL)",
-    "松本明人",
-    "横山直弘"
-   ],
-   "text": "玩具大戦2026",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "www:020029",
-   "venue": "www",
-   "date": "2026-11-23",
-   "url": "https://www-shibuya.jp/schedule/020029.php",
-   "title": "Kamui [Guest Act] Need a Flex / jellyy / TOKYO世界 / lilbesh ramko / Tee Shyne / S.J.soldier / ピーナッツくん / Menace無 [Opening Act] Nia Varan — Kamui ONE MAN LIVE",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "Kamui [Guest Act] Need a Flex",
-    "jellyy",
-    "TOKYO世界",
-    "lilbesh ramko",
-    "Tee Shyne",
-    "S.J.soldier",
-    "ピーナッツくん",
-    "Menace無 [Opening Act] Nia Varan"
-   ],
-   "text": "",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019882",
-   "venue": "www",
-   "date": "2026-11-23",
-   "url": "https://www-shibuya.jp/schedule/019882.php",
-   "title": "Luciela — 1st One Man Live -白紙-",
-   "open": "16:00",
-   "genres": [],
-   "lineup": [
-    "Luciela"
-   ],
-   "text": "Luciela — 1st One Man Live -白紙-\nLuciela",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
   {
    "id": "asia:party-hard-tuesday-×-mobile-spot",
    "venue": "asia",
@@ -9724,17 +9588,16 @@
    "venue": "www",
    "date": "2026-12-28",
    "url": "https://www-shibuya.jp/schedule/020225.php",
-   "title": "[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流 / 鈴木真海子 — aTak 音楽大忘年会 2026",
+   "title": "[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流 — aTak 音楽大忘年会 2026",
    "open": "17:00",
    "genres": [],
    "lineup": [
     "[Live] aTak",
     "Takuya Kuroda Solo set",
     "さらさ (Duo Set)",
-    "寺久保伶矢 [Guest] 田我流",
-    "鈴木真海子"
+    "寺久保伶矢 [Guest] 田我流"
    ],
-   "text": "[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流 / 鈴木真海子 — aTak 音楽大忘年会 2026\n[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流 / 鈴木真海子",
+   "text": "[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流 — aTak 音楽大忘年会 2026\n[Live] aTak / Takuya Kuroda Solo set / さらさ (Duo Set) / 寺久保伶矢 [Guest] 田我流",
    "venue_name": "WWW X",
    "first_seen": null
   },
@@ -9775,7 +9638,7 @@
     "suikoko"
    ],
    "text": "11PM\n[B4 Z HALL]\naran / DJ Noriken / ケンモチヒデフミ / kors k / Massive New Krew / PASTEL RADIO / RoughSketch / Ryu☆ / USAO\n[B4F ENTER]\n[B3 RING]\n[B2 BOX]\nはっぱ / HiTOMi / KAYLLY / KURORO / N4Gi / NOIA / SDF / T.M.P\n[B2 R BAR]\nAlicemetix / d.j.ァネイロ / ど〜ぱみん / Hylen / YUKIYANAGI / zensen / 前澤\n[B1 TERRACE]\nBA-CHI- / Choro_Q / えあ / イヌザキ / RuuChan / 空野およぐ / suikoko\n電脳一舞踏会 -納年祭-",
-   "price": "DOOR : ￥5,000- / ADV : ￥4,000- / ※前売り券は、12月28日(月)23:00までの販売になります。 / 整列開始：10PM",
+   "price": "DOOR : ￥5,000- / ADV : ￥4,000- / 当日券の販売もございます。 / ＊ご購入ご希望のお客様は、店頭窓口にてお買い求めください。 / ＊前売り券の販売は終了しました。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
   },
@@ -10086,7 +9949,7 @@
     "8号"
    ],
    "text": "11PM\n[B4 Z HALL]\nHIROKO YAMAMURA / RISA TANIGUCHI / Tamanaramen / DJ Cony\nVJ：Photone\nDANCERS：momoMc / Lune Glitter\nCYBERJAPAN DANCERS：ENA / MIYURI / KYRIE / KURUMI\n[B4F ENTER]\n〈TECHNO / UKG〉\n綾瀬凛 / Gohlem / NOIA B2B 43 / O.Goo / sumi / MINORU / Amélie / AMANE\n[B3 RING]\n-RAMEN RAVE-\necec / SAKURA / Sci-Fi Noemi / HIMAWARI / kenchan / RAT\nRAMEN POP UP：RAMEN ICHI\n[B1 TERRACE]\n〈HOUSE〉\nmaikoo / RICECAKE / HATSUYUKI / Kenskzm / daijiro misawa / MeO / SATOSHI / POSTMAN / 8号\nESSENCE",
-   "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / ※前売り券は、12月28日(月)23:59までの販売になります。 / 整列開始：10PM",
+   "price": "DOOR：¥3,500- / FASTPASS TICKET：¥3,000-（優先入場・入場料金含む） / 当日券の販売もございます。 / ＊ご購入ご希望のお客様は、店頭窓口にてお買い求めください。 / ＊前売り券の販売は終了しました。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": null
   },
@@ -10404,15 +10267,29 @@
     "HUGH HARDIE",
     "MAKOTO",
     "M,I.O",
-    "V DUBS",
+    "V DUBZ",
     "Sci-Fi Noemi",
     "RANNA",
     "MaXXXim",
     "Miyu",
     "Ange Paradiz",
-    "MILA"
+    "MILA",
+    "UNIT",
+    "RICO",
+    "kZm – COUNTDOWN LIVE",
+    "SKIN ON SKIN",
+    "MC YALLAH",
+    "RYOTA ft. RIKO DAN",
+    "JAEL",
+    "SALOON",
+    "SAMO",
+    "YUKA MIZUHARA",
+    "YUVIE",
+    "CHEE",
+    "NOVA",
+    "歓迎"
    ],
-   "text": "LINE UP：\n-B1 FLOOR-\nALIX PEREZ\nBENNY L\nETHERWOOD\nHUGH HARDIE\nMAKOTO\nM,I.O (NEKO MAFIA)\nV DUBS\nVJ: CONOSYUNYA\n-1st FLOOR-\nSci-Fi Noemi\nRANNA\nMaXXXim\nMiyu\nAnge Paradiz\nMILA\nOPEN 22:00\nDOOR: ¥6,000\nADV: ¥5,000\nTICKET: eplus / RA",
+   "text": "LINE UP：\n-B1 FLOOR-\nALIX PEREZ\nBENNY L\nETHERWOOD\nHUGH HARDIE\nMAKOTO\nM,I.O (NEKO MAFIA)\nV DUBZ\nVJ: CONOSYUNYA\n-1st FLOOR-\nSci-Fi Noemi\nRANNA\nMaXXXim\nMiyu\nAnge Paradiz\nMILA\n► UNIT\nRICO\nkZm – COUNTDOWN LIVE-\nSKIN ON SKIN\nMC YALLAH\nRYOTA ft. RIKO DAN\nJAEL\n► SALOON\nSAMO\nYUKA MIZUHARA\nYUVIE\nCHEE\nNOVA\n歓迎\n05:00~FULLHOUSE\nOPEN 22:00\nDOOR: ¥6,000\nADV: ¥5,000\nTICKET:\nイープラス : https://eplus.jp/sf/detail/4581110001-P0030002?P6=001&P1=0402&P59=1\nRESIDENT ADVISOR : https://ja.ra.co/events/2594416\nTIME TABLE\n► UNIT\n22:00–00:00 RICO\n00:00–00:30 kZm\n00:30–01:30 SKIN ON SKIN\n01:30–02:15 MC YALLAH\n02:15–03:15 RYOTA ft. RIKO DAN\n03:15–05:00 JAEL\n► SALOON\n22:00–23:30 YUVIE × CHEE\n23:30–01:00 SAMO\n01:00–02:00 YUKA MIZUHARA\n02:00–03:00 YUVIE\n03:00–04:00 NOVA\n04:00–05:00 歓迎\n05:00~FULLHOUSE\n► CIRCUS MAIN ROOM\n22:00–23:00 M.I.O\n23:00–00:00 ETHERWOOD\n00:00–01:00 MAKOTO\n01:00–02:00 ALIX PEREZ\n02:00–03:00 HUGH HARDIE\n03:00–04:00 BENNY L\n04:00–05:00 V DUBZ\n► CIRCUS LOUNGE\n22:00–23:00 miyu\n23:00–23:55 Ange Paradiz\n23:55–00:10 NEW YEAR COUNTDOWN DOWNSTAIRS\n00:10–01:10 Sci-Fi Noemi\n01:10–02:10 MaXXXim\n02:10–03:10 ranna\n03:10–05:00 MILA B2B M.I.O\n———\n► DATE : 31 DECEMBER 2026\n► TIME : 22:00–05:00 **AFTER PARTY 05:00~\n► VENUE : CIRCUS TOKYO / UNIT / SALOON\n► ADV : ¥5,000 TICKET : LINK IN BIO",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": "2026-11-27"
   },
@@ -11575,14 +11452,16 @@
    "genres": [
     "Afro / Amapiano",
     "Bass Tech",
+    "City Pop",
     "Hip Hop",
     "Latin",
     "Pops",
+    "R&B",
     "Tech House",
     "Techno"
    ],
    "lineup": [],
-   "text": "11PM\n[OTHER]\n🎧 LINEUP\nTBA\nSYNC.\n// CONCEPT",
+   "text": "11PM\n[OTHER]\n🎧 LINEUP (A to Z)\n[ DJ ]\nand more…\n[ DANCER ]\nKIKKO / YUNA\nSYNC.\n🥃 HABUSH SUPPORTED PARTY\nTokyo’s ultimate Sunday night experience — Special Holiday Eve Edition.\n// CONCEPT\n// FLOOR DIRECTION\n🔊 B3 : RING [Global Tech Groove]\nGenre : Tech House / Bass Tech / Techno\n[EN] The purest form of groove. A cutting-edge tech floor directly connected to global festival trends.\n🥂 B2 : R BAR [International Anthem]\nGenre : Open Format (Hip Hop / Billboard Pop)\n[EN] A borderless space united by sing-along anthems. Toast with HABUSH shots and vibe to global Hip-Hop and Pop hits.\n🌙 B2 : BOX [VELVET MOON]\nGenre : R&B / City Pop\n🌴 B1 : TERRACE [Tribal Rhythm]\nGenre : Latin / Afrobeats",
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-12-22"
@@ -13288,6 +13167,12 @@
     "JURI HOSHINO",
     "HK. & WATARU",
     "Light & Laser : Akira Ishiyama",
+    "ARAKI SAYAKA",
+    "DJ SHIRO",
+    "KATSUO NAGOSHI",
+    "KEITA",
+    "KOBA☆CHI",
+    "SAEKI TAKUYA",
     "AJ",
     "PONTA",
     "PUSTER",
@@ -13310,7 +13195,7 @@
     "HTK",
     "Who-ta?"
    ],
-   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\n[B2 R BAR]\n〈HIPHOP / R&B〉\nDJ：Zen Masuta / SHINTARO / HATSUYUKI / TOMI-NORI / FUMI / SATOSHI / Simon Pop\n[B1 TERRACE]\n〈HOUSE〉\nDJ：ZIMA / Hisappi / Kousuke Tsuyuki / Osuke / m∀tthew / AMANE / HTK / Who-ta？\nINTERFACE 1st Anniversary Party",
+   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / TRANCE〉\n-INTERFACE-\nGUEST : DRUNKEN KONG / REMO-CON\nDJ : YUXI / JURI HOSHINO / HK. & WATARU\nVJ : BigBaBy\nLight & Laser : Akira Ishiyama\n[B4F ENTER]\n〈HOUSE〉\nDJ：ARAKI SAYAKA / DJ SHIRO / KATSUO NAGOSHI / KEITA / KOBA☆CHI / SAEKI TAKUYA\n[B3 RING]\n〈PSY TRANCE〉\nDJ : AJ / PONTA / PUSTER / RISE / XANA / YAGI\nVJ : Anoint / Miya\n[B2 R BAR]\n〈HIPHOP / R&B〉\nDJ：Zen Masuta / SHINTARO / HATSUYUKI / TOMI-NORI / FUMI / SATOSHI / Simon Pop\n[B1 TERRACE]\n〈HOUSE〉\nDJ：ZIMA / Hisappi / Kousuke Tsuyuki / Osuke / m∀tthew / AMANE / HTK / Who-ta？\nINTERFACE 1st Anniversary Party",
    "price": "DOOR：¥3,500- / FASTPASS TICKET：¥2,800- (優先入場・入場料金含む) / 20TH PASS (20歳の方限定)：ENTRANCE FREE / 入場無料 / ※20TH PASS / 2027年1月22日午後11時の時点で20歳の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / ※前売り券は、1月22日(金)21:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
@@ -14014,6 +13899,47 @@
    "text": "Daoko — BIRTH IN BLUE TOUR 2027\nDaoko",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "oeast:amino-acid-2",
+   "venue": "oeast",
+   "date": "2027-01-29",
+   "url": "https://shibuya-o.com/east/schedule/amino-acid-2/",
+   "title": "AMINO ACID MIDNIGHT EAST (O-EAST 3F & AZUMAYA)",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "-3F- Al Wootton (Live)",
+    "COLA REN",
+    "Melati ESP (Live)",
+    "NTsKi -AZUMAYA- COMPUMA",
+    "lostbaggage",
+    "KAMO"
+   ],
+   "text": "AMINO ACID MIDNIGHT EAST (O-EAST 3F & AZUMAYA)\n-3F- Al Wootton (Live) / COLA REN / Melati ESP (Live) / NTsKi -AZUMAYA- COMPUMA / lostbaggage / KAMO",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "tk:2027-01-29",
+   "venue": "tk",
+   "date": "2027-01-29",
+   "url": "https://tk-nightclub.com/events/1-29-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "KIYOTO",
+    "2WASTED",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nKIYOTO / 2WASTED / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "unit:15324",
@@ -17289,6 +17215,21 @@
    "first_seen": "2026-11-26"
   },
   {
+   "id": "oeast:虹のコンキスタドール-spring-tour-2027",
+   "venue": "oeast",
+   "date": "2027-03-10",
+   "url": "https://shibuya-o.com/east/schedule/%e8%99%b9%e3%81%ae%e3%82%b3%e3%83%b3%e3%82%ad%e3%82%b9%e3%82%bf%e3%83%89%e3%83%bc%e3%83%ab-spring-tour-2027/",
+   "title": "虹のコンキスタドール Spring Tour 2027",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "虹のコンキスタドール"
+   ],
+   "text": "虹のコンキスタドール Spring Tour 2027\n虹のコンキスタドール",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "unit:15790",
    "venue": "unit",
    "date": "2027-03-10",
@@ -18187,6 +18128,21 @@
    "text": "NEK! — NEK! TOUR 2027\nNEK!",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "oeast:blue-encount-future-gathering-vol-6-still-b-e-coming-延⻑戦",
+   "venue": "oeast",
+   "date": "2027-03-22",
+   "url": "https://shibuya-o.com/east/schedule/blue-encount-future-gathering-vol-6-still-b-e-coming-%e5%bb%b6%e2%bb%91%e6%88%a6/",
+   "title": "BLUE ENCOUNT future gathering vol.6 \"still B.E. coming\" 延⻑戦",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "BLUE ENCOUNT"
+   ],
+   "text": "BLUE ENCOUNT future gathering vol.6 \"still B.E. coming\" 延⻑戦\nBLUE ENCOUNT",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "www:020140",
