@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-29T12:21+09:00",
+ "updated": "2026-12-30T10:44+09:00",
  "sources": {
   "asia": {
    "ok": true,
-   "count": 17,
-   "checked": "2026-12-29T12:21+09:00"
+   "count": 18,
+   "checked": "2026-12-30T10:44+09:00"
   },
   "circus": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "zero": {
    "ok": true,
    "count": 74,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 35,
-   "checked": "2026-12-29T12:21+09:00"
+   "count": 34,
+   "checked": "2026-12-30T10:44+09:00"
   },
   "vent": {
    "ok": true,
    "count": 24,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "dommune": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "unit": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "www": {
    "ok": true,
-   "count": 182,
-   "checked": "2026-12-29T12:21+09:00"
+   "count": 183,
+   "checked": "2026-12-30T10:44+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 116,
-   "checked": "2026-12-29T12:21+09:00"
+   "count": 117,
+   "checked": "2026-12-30T10:44+09:00"
   },
   "cman": {
    "ok": true,
    "count": 147,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "tk": {
    "ok": true,
    "count": 32,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-29T12:21+09:00"
+   "checked": "2026-12-30T10:44+09:00"
   }
  },
  "follow": {
@@ -1117,228 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:party-hard-tuesday-×-mobile-spot",
-   "venue": "asia",
-   "date": "2026-11-24",
-   "url": "https://clubasia.jp/events/party-hard-tuesday-×-mobile-spot",
-   "title": "KAPPATSU DANGAN Pro. PRESENTS PARTY HARD TUESDAY × MOBILE SPOT -MOBILE SPOT 5th ANNIVERSARY-",
-   "open": "24:00",
-   "genres": [
-    "Reggae / Dancehall"
-   ],
-   "lineup": [
-    "毎週火曜心配無用",
-    "HIPHOP R&B",
-    "AFRO BEATS",
-    "DJ KIXXX from MASTERPIECE SOUND",
-    "DIAMOND NUTZ from BIG BLAZE WILDERS",
-    "RACY BULLET",
-    "DJ Kentaro",
-    "(DMC World Champion",
-    "TOMY-NT",
-    "DJ MINOYAMA",
-    "にっちよめ",
-    "DJ YMG",
-    "MANZO_NOW"
-   ],
-   "text": "KAPPATSU DANGAN Pro. PRESENTS\nPARTY HARD TUESDAY\n× MOBILE SPOT\n-MOBILE SPOT 5th ANNIVERSARY-\n毎週火曜心配無用\n11/24 (TUE)\nOPEN / START 24:00-\nDOOR：¥2,500\nDANCEHALL / REGGAE / HIPHOP R&B / AFRO BEATS\n【1F LOUNGE】\n-PARTY HARD TUESDAY-\nDJ KIXXX from MASTERPIECE SOUND @dj_kixxx\nDIAMOND NUTZ from BIG BLAZE WILDERS @djdiamondnutz\nRACY BULLET @masamatixxx @kdp405\n【2F FLOOR】\n-MOBILE SPOT 5th ANNIVERSARY-\nDJ Kentaro @djkentaro_official\n(DMC World Champion / DMC World Hall Of Fame)\nTOMY-NT (N.T.ORIGINAL) @_tomynt_\nDJ MINOYAMA @djminoyama\nにっちよめ @nicchomechome\nDJ YMG @ymg_bmj\n#MANZO_NOW\n【Food】\nマガリビ MAGHARIBI @magharibi_ @tamamikido\nラブサン @everybodylovesthesunshine__\nINFO : https://clubasia.jp/en/events/261124-pht-mbspt5th\n-———\n《ATTENTION》\n#PARTYHARDTUESDAY #毎週火曜心配無用 #MOBILESPOT",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "asia:party-hard-tuesday-mobile-spot",
-   "venue": "asia",
-   "date": "2026-11-24",
-   "url": "https://clubasia.jp/events/party-hard-tuesday-mobile-spot",
-   "title": "KAPPATSU DANGAN Pro. PRESENTS PARTY HARD TUESDAY × MOBILE SPOT -MOBILE SPOT 5th ANNIVERSARY-",
-   "open": "24:00",
-   "genres": [
-    "Reggae / Dancehall"
-   ],
-   "lineup": [
-    "毎週火曜心配無用",
-    "HIPHOP R&B",
-    "AFRO BEATS",
-    "DJ KIXXX from MASTERPIECE SOUND",
-    "DIAMOND NUTZ from BIG BLAZE WILDERS",
-    "RACY BULLET",
-    "DJ Kentaro",
-    "(DMC World Champion",
-    "TOMY-NT",
-    "DJ MINOYAMA",
-    "にっちよめ",
-    "DJ YMG",
-    "MANZO_NOW"
-   ],
-   "text": "KAPPATSU DANGAN Pro. PRESENTS\nPARTY HARD TUESDAY\n× MOBILE SPOT\n-MOBILE SPOT 5th ANNIVERSARY-\n毎週火曜心配無用\n11/24 (TUE)\nOPEN / START 24:00-\nDOOR：¥2,500\nDANCEHALL / REGGAE / HIPHOP R&B / AFRO BEATS\n【1F LOUNGE】\n-PARTY HARD TUESDAY-\nDJ KIXXX from MASTERPIECE SOUND @dj_kixxx\nDIAMOND NUTZ from BIG BLAZE WILDERS @djdiamondnutz\nRACY BULLET @masamatixxx @kdp405\n【2F FLOOR】\n-MOBILE SPOT 5th ANNIVERSARY-\nDJ Kentaro @djkentaro_official\n(DMC World Champion / DMC World Hall Of Fame)\nTOMY-NT (N.T.ORIGINAL) @_tomynt_\nDJ MINOYAMA @djminoyama\nにっちよめ @nicchomechome\nDJ YMG @ymg_bmj\n#MANZO_NOW\n【Food】\nマガリビ MAGHARIBI @magharibi_ @tamamikido\nラブサン @everybodylovesthesunshine__\nINFO : https://clubasia.jp/en/events/261124-pht-mbspt5th\n-———\n《ATTENTION》\n#PARTYHARDTUESDAY #毎週火曜心配無用 #MOBILESPOT",
-   "venue_name": "club asia",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "circus:messie-circus-tokyo-pop-up",
-   "venue": "circus",
-   "date": "2026-11-24",
-   "url": "https://circus-tokyo.jp/event/messie-circus-tokyo-pop-up/",
-   "title": "MESSIE CIRCUS TOKYO POP-UP",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "MESSIE"
-   ],
-   "text": "LINE UP：\nMESSIE\nand more\nOPEN 19:00-23:00\nADV：¥1,000\nTICKET：ITM",
-   "venue_name": "CIRCUS Tokyo",
-   "first_seen": null
-  },
-  {
-   "id": "cman:11ironmaiden-2026-11-24-神奈川",
-   "venue": "cman",
-   "date": "2026-11-24",
-   "url": "https://www.creativeman.co.jp/artist/2026/11ironmaiden/",
-   "title": "IRON MAIDEN（神奈川）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "IRON MAIDEN"
-   ],
-   "text": "IRON MAIDEN（神奈川）\nIRON MAIDEN\n当日券あり",
-   "venue_name": "神奈川（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:reytons26-2026-11-24-大阪",
-   "venue": "cman",
-   "date": "2026-11-24",
-   "url": "https://www.creativeman.co.jp/event/reytons26/",
-   "title": "REYTONS（大阪）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "REYTONS"
-   ],
-   "text": "REYTONS（大阪）\nREYTONS\n当日券あり",
-   "venue_name": "大阪（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "liquid:wienners_20261124",
-   "venue": "liquid",
-   "date": "2026-11-24",
-   "url": "https://www.liquidroom.net/schedule/wienners_20261124",
-   "title": "Wienners — OVER THE TOP TOUR 2026",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "Wienners",
-    "ゲスト:04 Limited Sazabys"
-   ],
-   "text": "Wienners — OVER THE TOP TOUR 2026\nWienners / ゲスト:04 Limited Sazabys",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:「tsubaki-birthday-live」-2",
-   "venue": "oeast",
-   "date": "2026-11-24",
-   "url": "https://shibuya-o.com/east/schedule/%e3%80%8ctsubaki-birthday-live%e3%80%8d-2/",
-   "title": "「TSUBAKI BIRTHDAY LIVE」 【XP!A公演】",
-   "open": "17:45",
-   "genres": [],
-   "lineup": [
-    "XP!A"
-   ],
-   "text": "「TSUBAKI BIRTHDAY LIVE」 【XP!A公演】\nXP!A",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:「tsubaki-birthday-live」",
-   "venue": "oeast",
-   "date": "2026-11-24",
-   "url": "https://shibuya-o.com/east/schedule/%e3%80%8ctsubaki-birthday-live%e3%80%8d/",
-   "title": "「TSUBAKI BIRTHDAY LIVE」 【夢喰NEON公演】",
-   "open": "12:00",
-   "genres": [],
-   "lineup": [
-    "夢喰NEON"
-   ],
-   "text": "「TSUBAKI BIRTHDAY LIVE」 【夢喰NEON公演】\n夢喰NEON",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15199",
-   "venue": "unit",
-   "date": "2026-11-24",
-   "url": "https://www.unit-tokyo.com/schedule/15199/",
-   "title": "\"JUST HAPPY TO BE HERE! \"",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "Kota the Friend"
-   ],
-   "text": "\"JUST HAPPY TO BE HERE! \"\nKota the Friend",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:112426",
-   "venue": "womb",
-   "date": "2026-11-24",
-   "url": "https://www.womb.co.jp/ja/events/112426",
-   "title": "ASIA TECH PRODUCED BY 2K21 RECORDS",
-   "open": "23:00",
-   "genres": [
-    "Electro House",
-    "Tech House",
-    "Techno"
-   ],
-   "lineup": [
-    "RYOTA",
-    "JUSTIN OWEN",
-    "WONDERBOI",
-    "Cody-K",
-    "S4KU",
-    "SABLEYE",
-    "MUNAGE"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥1500",
-   "price": "DOOR: ¥1500",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020216",
-   "venue": "www",
-   "date": "2026-11-24",
-   "url": "https://www-shibuya.jp/schedule/020216.php",
-   "title": "Ringwanderung / yosugala — shibuya luisant Vol.62",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "Ringwanderung",
-    "yosugala"
-   ],
-   "text": "Ringwanderung / yosugala — shibuya luisant Vol.62\nRingwanderung / yosugala",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:020143",
-   "venue": "www",
-   "date": "2026-11-24",
-   "url": "https://www-shibuya.jp/schedule/020143.php",
-   "title": "computer fight ⅲ / computer fight — 『raw machine shibuya』",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "computer fight iii",
-    "computer fight"
-   ],
-   "text": "computer fight ⅲ / computer fight — 『raw machine shibuya』\ncomputer fight iii / computer fight",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
   {
    "id": "asia:exodus-vol.260",
    "venue": "asia",
@@ -10289,7 +10067,7 @@
     "NOVA",
     "歓迎"
    ],
-   "text": "LINE UP：\n-B1 FLOOR-\nALIX PEREZ\nBENNY L\nETHERWOOD\nHUGH HARDIE\nMAKOTO\nM,I.O (NEKO MAFIA)\nV DUBZ\nVJ: CONOSYUNYA\n-1st FLOOR-\nSci-Fi Noemi\nRANNA\nMaXXXim\nMiyu\nAnge Paradiz\nMILA\n► UNIT\nRICO\nkZm – COUNTDOWN LIVE-\nSKIN ON SKIN\nMC YALLAH\nRYOTA ft. RIKO DAN\nJAEL\n► SALOON\nSAMO\nYUKA MIZUHARA\nYUVIE\nCHEE\nNOVA\n歓迎\n05:00~FULLHOUSE\nOPEN 22:00\nDOOR: ¥6,000\nADV: ¥5,000\nTICKET:\nイープラス : https://eplus.jp/sf/detail/4581110001-P0030002?P6=001&P1=0402&P59=1\nRESIDENT ADVISOR : https://ja.ra.co/events/2594416\nTIME TABLE\n► UNIT\n22:00–00:00 RICO\n00:00–00:30 kZm\n00:30–01:30 SKIN ON SKIN\n01:30–02:15 MC YALLAH\n02:15–03:15 RYOTA ft. RIKO DAN\n03:15–05:00 JAEL\n► SALOON\n22:00–23:30 YUVIE × CHEE\n23:30–01:00 SAMO\n01:00–02:00 YUKA MIZUHARA\n02:00–03:00 YUVIE\n03:00–04:00 NOVA\n04:00–05:00 歓迎\n05:00~FULLHOUSE\n► CIRCUS MAIN ROOM\n22:00–23:00 M.I.O\n23:00–00:00 ETHERWOOD\n00:00–01:00 MAKOTO\n01:00–02:00 ALIX PEREZ\n02:00–03:00 HUGH HARDIE\n03:00–04:00 BENNY L\n04:00–05:00 V DUBZ\n► CIRCUS LOUNGE\n22:00–23:00 miyu\n23:00–23:55 Ange Paradiz\n23:55–00:10 NEW YEAR COUNTDOWN DOWNSTAIRS\n00:10–01:10 Sci-Fi Noemi\n01:10–02:10 MaXXXim\n02:10–03:10 ranna\n03:10–05:00 MILA B2B M.I.O\n———\n► DATE : 31 DECEMBER 2026\n► TIME : 22:00–05:00 **AFTER PARTY 05:00~\n► VENUE : CIRCUS TOKYO / UNIT / SALOON\n► ADV : ¥5,000 TICKET : LINK IN BIO",
+   "text": "LINE UP：\n-B1 FLOOR-\nALIX PEREZ\nBENNY L\nETHERWOOD\nHUGH HARDIE\nMAKOTO\nM,I.O (NEKO MAFIA)\nV DUBZ\nVJ: CONOSYUNYA\n-1st FLOOR-\nSci-Fi Noemi\nRANNA\nMaXXXim\nMiyu\nAnge Paradiz\nMILA\n► UNIT\nRICO\nkZm – COUNTDOWN LIVE-\nSKIN ON SKIN\nMC YALLAH\nRYOTA ft. RIKO DAN\nJAEL\n► SALOON\nSAMO\nYUKA MIZUHARA\nYUVIE\nCHEE\nNOVA\n歓迎\n05:00~FULLHOUSE\nOPEN 22:00\nDOOR: ¥6,000\nADV: ¥5,000\nTICKET:\nZAIKO : https://circus.zaiko.io/ja/e/paradise-circus-nye-2026\nRESIDENT ADVISOR : https://ja.ra.co/events/2594416\nイープラス : https://eplus.jp/sf/detail/4581110001-P0030002?P6=001&P1=0402&P59=1\nTIME TABLE\n► UNIT\n22:00–00:00 RICO\n00:00–00:30 kZm\n00:30–01:30 SKIN ON SKIN\n01:30–02:15 MC YALLAH\n02:15–03:15 RYOTA ft. RIKO DAN\n03:15–05:00 JAEL\n► SALOON\n22:00–23:30 YUVIE × CHEE\n23:30–01:00 SAMO\n01:00–02:00 YUKA MIZUHARA\n02:00–03:00 YUVIE\n03:00–04:00 NOVA\n04:00–05:00 歓迎\n05:00~FULLHOUSE\n► CIRCUS MAIN ROOM\n22:00–23:00 M.I.O\n23:00–00:00 ETHERWOOD\n00:00–01:00 MAKOTO\n01:00–02:00 ALIX PEREZ\n02:00–03:00 HUGH HARDIE\n03:00–04:00 BENNY L\n04:00–05:00 V DUBZ\n► CIRCUS LOUNGE\n22:00–23:00 miyu\n23:00–23:55 Ange Paradiz\n23:55–00:10 NEW YEAR COUNTDOWN DOWNSTAIRS\n00:10–01:10 Sci-Fi Noemi\n01:10–02:10 MaXXXim\n02:10–03:10 ranna\n03:10–05:00 MILA B2B M.I.O\n———\n► DATE : 31 DECEMBER 2026\n► TIME : 22:00–05:00 **AFTER PARTY 05:00~\n► VENUE : CIRCUS TOKYO / UNIT / SALOON\n► ADV : ¥5,000 TICKET : LINK IN BIO",
    "venue_name": "CIRCUS Tokyo",
    "first_seen": "2026-11-27"
   },
@@ -10846,6 +10624,31 @@
    "text": "",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "asia:club-asia-sushi-thursday",
+   "venue": "asia",
+   "date": "2027-01-07",
+   "url": "https://clubasia.jp/events/club-asia-sushi-thursday",
+   "title": "新春 club asia SUSHI🍣 THURSDAY",
+   "open": "23:00",
+   "genres": [
+    "Sushi",
+    "Dj"
+   ],
+   "lineup": [
+    "食品まつり a.k.a foodman",
+    "FUTA YOKOYAMA",
+    "kamo",
+    "Leo Gabriel",
+    "STACK",
+    "鰤解体ショー&握り鮨",
+    "Cutting Show & Nigiri Sushi",
+    "浅草ASA虎GROUP"
+   ],
+   "text": "2027.1.7_THU\n『 新春 club asia SUSHI🍣 THURSDAY 』\n23:00-5:00\nDOOR 2000yen\n🍶 LINEUP (AtoZ)\n食品まつり a.k.a foodman\nFUTA YOKOYAMA\nkamo\nLeo Gabriel\nSTACK\n🐟 鰤解体ショー＆握り鮨\n🍣 Cutting Show & Nigiri Sushi\n浅草ASA虎GROUP",
+   "venue_name": "club asia",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "cman:kim-gordon_rosonicextra-2027-01-07-東京",
@@ -12208,16 +12011,11 @@
     "KMNZ",
     "t+pazolite",
     "YUC'e",
+    "椎乃味醂",
     "原口沙輔",
-    "前澤",
-    "DJ Heero Yuy",
-    "hara",
-    "higma",
-    "icesawder",
-    "KOTONOHOUSE",
-    "ケンモチヒデフミ"
+    "前澤"
    ],
-   "text": "11PM\n[B4 Z HALL]\nPSYQUI / KMNZ / t+pazolite / YUC’e / 原口沙輔 / 前澤\n(A to Z)\n[B3 RING]\n(A to Z)\n[B2 BOX]\n(A to Z)\n[B2 R BAR]\nDJ Heero Yuy / hara / higma / icesawder / KOTONOHOUSE / ケンモチヒデフミ\n(A to Z)\nGOLD DISC\n第二弾ラインナップ発表！\nZEROTOKYOの看板イベント、GOLD DISC開催！\n【アップグレード特典】\n・特典で限定ステッカーをエントランスにてプレゼント\n・Z LOUNGEはフリーシートあり",
+   "text": "11PM\n[B4 Z HALL]\nPSYQUI / KMNZ / t+pazolite / YUC’e / 椎乃味醂 (Aoide Set) / 原口沙輔 / 前澤\n(A to Z)\nVJ：LAKU / Syoronpo. / TAMURA Ikuho\n[B4F ENTER]\n-PUBLIC PUBLIC FLOOR-\n(A to Z)\n[B3 RING]\n(A to Z)\nVJ：naporitan / 兎賀さんね\n[B2 BOX]\n(A to Z)\n[B2 R BAR]\nDJ Heero Yuy / hara / higma / icesawder / KOTONOHOUSE / ケンモチヒデフミ / はっぱ / ヒラテマリノ(DMC champion)\n(A to Z)\nGOLD DISC\nフルラインナップ発表！\nZEROTOKYOの看板イベント、GOLD DISC開催！\n【アップグレード特典】\n・特典で限定ステッカーをエントランスにてプレゼント\n・Z LOUNGEはフリーシートあり",
    "price": "DOOR：¥4,500- / FASTPASS TICKET：¥4,000-（優先入場・入場料金含む） / アップグレード付きFASTPASS TICKET：¥6,000-（優先入場・入場料金含む） / ※前売り券は、1月14日(木)23:59までの販売になります。 / 整列開始：10PM",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-22"
@@ -14169,6 +13967,28 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "tk:2027-01-30",
+   "venue": "tk",
+   "date": "2027-01-30",
+   "url": "https://tk-nightclub.com/events/1-30-2/",
+   "title": "WEEKEND TKNIGHT CLUB",
+   "open": "22:00",
+   "genres": [],
+   "lineup": [
+    "VIVID",
+    "KIYOTO",
+    "TYIIGA",
+    "AVY",
+    "RYOSUKE",
+    "DRAGO",
+    "FTH",
+    "DAIKI"
+   ],
+   "text": "WEEKEND TKNIGHT CLUB\nVIVID / KIYOTO / TYIIGA / AVY / RYOSUKE / DRAGO / FTH / DAIKI",
+   "venue_name": "TK NIGHTCLUB",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "vent:vent_20270130",
    "venue": "vent",
    "date": "2027-01-30",
@@ -15389,6 +15209,21 @@
    "first_seen": null
   },
   {
+   "id": "oeast:nebula-x-euforia-presents-rouge",
+   "venue": "oeast",
+   "date": "2027-02-13",
+   "url": "https://shibuya-o.com/east/schedule/nebula-x-euforia-presents-rouge/",
+   "title": "NEBULA × EUFORIA presents ROÜGE",
+   "open": "23:00",
+   "genres": [],
+   "lineup": [
+    "ROÜGE"
+   ],
+   "text": "NEBULA × EUFORIA presents ROÜGE\nROÜGE",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "oeast:yosugala-new-year-band-set-live-2027年もよろしくね！東京編",
    "venue": "oeast",
    "date": "2027-02-13",
@@ -16064,6 +15899,28 @@
    "text": "e-ZUKA LIVE 2027 ギター弾こうぜ！GtHZ! 〜感謝還暦 前夜祭〜\ne-ZUKA(from GRANRODEO) / ゲスト出演:2HEARTS",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "www:020347",
+   "venue": "www",
+   "date": "2027-02-21",
+   "url": "https://www-shibuya.jp/schedule/020347.php",
+   "title": "山二つ / 台風クラブ / ゴリラ祭ーズ / 超右腕 / 座布団忍者 / 三輪二郎バンド / 工藤将也 / フー・ドゥ・ユー・ラブ — NEWFOLK - 8th Anniversary -",
+   "open": "12:30",
+   "genres": [],
+   "lineup": [
+    "山二つ",
+    "台風クラブ",
+    "ゴリラ祭ーズ",
+    "超右腕",
+    "座布団忍者",
+    "三輪二郎バンド",
+    "工藤将也",
+    "フー・ドゥ・ユー・ラブ"
+   ],
+   "text": "山二つ / 台風クラブ / ゴリラ祭ーズ / 超右腕 / 座布団忍者 / 三輪二郎バンド / 工藤将也 / フー・ドゥ・ユー・ラブ — NEWFOLK - 8th Anniversary -\n山二つ / 台風クラブ / ゴリラ祭ーズ / 超右腕 / 座布団忍者 / 三輪二郎バンド / 工藤将也 / フー・ドゥ・ユー・ラブ",
+   "venue_name": "WWW & WWW X",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "zero:tba-43",
