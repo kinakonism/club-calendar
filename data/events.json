@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-31T10:27+09:00",
+ "updated": "2027-01-01T10:45+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-31T10:27+09:00"
+   "checked": "2027-01-01T10:45+09:00"
   },
   "circus": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 14,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "zero": {
    "ok": true,
-   "count": 74,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 72,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 33,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 32,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "vent": {
    "ok": true,
    "count": 24,
-   "checked": "2026-12-31T10:27+09:00"
+   "checked": "2027-01-01T10:45+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 19,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "liquid": {
    "ok": true,
-   "count": 110,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 75,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "unit": {
    "ok": true,
-   "count": 79,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 47,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "www": {
    "ok": true,
-   "count": 183,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 123,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "oeast": {
    "ok": true,
-   "count": 117,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 83,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "cman": {
    "ok": true,
-   "count": 147,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 114,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2026-12-31T10:27+09:00"
+   "checked": "2027-01-01T10:45+09:00"
   },
   "v2": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-31T10:27+09:00"
+   "checked": "2027-01-01T10:45+09:00"
   },
   "tk": {
    "ok": true,
-   "count": 32,
-   "checked": "2026-12-31T10:27+09:00"
+   "count": 31,
+   "checked": "2027-01-01T10:45+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-31T10:27+09:00"
+   "checked": "2027-01-01T10:45+09:00"
   }
  },
  "follow": {
@@ -1117,267 +1117,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:club-asia-thursday-1126",
-   "venue": "asia",
-   "date": "2026-11-26",
-   "url": "https://clubasia.jp/events/club-asia-thursday-1126",
-   "title": "club asia THURSDAY",
-   "open": "23:00",
-   "genres": [
-    "Bass",
-    "Techno"
-   ],
-   "lineup": [
-    "MIUTE",
-    "SPRINGLING",
-    "sazy x Kanato",
-    "KotaroUchida",
-    "Acrocanthosaurus",
-    "galaxychinchilla",
-    "MoEPiKA",
-    "ryuu",
-    "編集済み · 2週間前"
-   ],
-   "text": "2026.11.26_THU 23:00\n『 𝗰𝗹𝘂𝗯𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\nVENUE：clubasia｜📍1F LOUNGE\nPRICE：OPEN-24:00 ¥1,000 / DOOR ¥2,000\n✷ LINEUP\nMIUTE @miute__\nSPRINGLING @s0undsex\nsazy x Kanato @sazablizry @kanatowishingyou\nKotaroUchida @ktrucd\n🔽2F FLOORと回遊可能🔽\n<2nd FLOOR>\nAcrocanthosaurus @taiyoyoyoyoyo\ngalaxychinchilla @galaxychinchilla\nMoEPiKA @moe____pika\nryuu @rryyuu_0910\nMIUTE\nSPRINGLING\nsazy x Kanato\nKotaroUchida\n編集済み · 2週間前",
-   "venue_name": "club asia",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "asia:club-asia-thursday-261126",
-   "venue": "asia",
-   "date": "2026-11-26",
-   "url": "https://clubasia.jp/events/club-asia-thursday-261126",
-   "title": "club asia THURSDAY",
-   "open": "23:00",
-   "genres": [
-    "Bass",
-    "Dance"
-   ],
-   "lineup": [
-    "Acrocanthosaurus",
-    "galaxychinchilla",
-    "MoEPiKA",
-    "ryuu"
-   ],
-   "text": "2026.11.26_THU 23:00\n『 𝗰𝗹𝘂𝗯𝗮𝘀𝗶𝗮 𝗧𝗛𝗨𝗥𝗦𝗗𝗔𝗬 』➤ #clubasia\nVENUE：clubasia｜2nd FLOOR\nPRICE：-24:00 ¥1,000 / door ¥2,000\n✷ LINEUP (AtoZ)\nAcrocanthosaurus\ngalaxychinchilla\nMoEPiKA\nryuu",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "circus:sbtrkt",
-   "venue": "circus",
-   "date": "2026-11-26",
-   "url": "https://circus-tokyo.jp/event/sbtrkt/",
-   "title": "SBTRKT",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "SBTRKT"
-   ],
-   "text": "LINE UP：\nSBTRKT\nOPEN 19:00\nADV: ¥3,000\nTICKET: RA",
-   "venue_name": "CIRCUS Tokyo",
-   "first_seen": null
-  },
-  {
-   "id": "cman:good-kid26-2026-11-26-東京",
-   "venue": "cman",
-   "date": "2026-11-26",
-   "url": "https://www.creativeman.co.jp/event/good-kid26/",
-   "title": "GOOD KID（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "GOOD KID"
-   ],
-   "text": "GOOD KID（東京）\nGOOD KID\nSOLD OUT",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:michael-monroe26-2026-11-26-広島",
-   "venue": "cman",
-   "date": "2026-11-26",
-   "url": "https://www.creativeman.co.jp/event/michael-monroe26/",
-   "title": "MICHAEL MONROE（広島）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "MICHAEL MONROE"
-   ],
-   "text": "MICHAEL MONROE（広島）\nMICHAEL MONROE\n当日券あり",
-   "venue_name": "広島（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:queens-of-the-stone-age_2026-2026-11-26-愛知",
-   "venue": "cman",
-   "date": "2026-11-26",
-   "url": "https://www.creativeman.co.jp/event/queens-of-the-stone-age_2026/",
-   "title": "QUEENS OF THE STONE AGE（愛知）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "QUEENS OF THE STONE AGE"
-   ],
-   "text": "QUEENS OF THE STONE AGE（愛知）\nQUEENS OF THE STONE AGE\n当日券あり",
-   "venue_name": "愛知（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:tahiti-80-live-in-tokyo_26-2026-11-26-東京",
-   "venue": "cman",
-   "date": "2026-11-26",
-   "url": "https://www.creativeman.co.jp/event/tahiti-80-live-in-tokyo_26/",
-   "title": "TAHITI 80（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "TAHITI 80"
-   ],
-   "text": "TAHITI 80（東京）\nTAHITI 80\n当日券あり",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-112601",
-   "venue": "dommune",
-   "date": "2026-11-26",
-   "url": "https://www.dommune.com/streamings/2026/112601/",
-   "title": "Yumi Hara’s GROOVE STUDY （Yumi Hara、Chris Cutler、Sudoh Toshiaki）",
-   "open": "19:30",
-   "genres": [],
-   "lineup": [
-    "ユミ・ハラ",
-    "クリス・カトラー",
-    "須藤俊明",
-    "梅津和時",
-    "多田葉子"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "liquid:knosis_20261126",
-   "venue": "liquid",
-   "date": "2026-11-26",
-   "url": "https://www.liquidroom.net/schedule/knosis_20261126",
-   "title": "Knosis — KNOSIS JAPAN TOUR 2026 FALL",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "Knosis"
-   ],
-   "text": "Knosis — KNOSIS JAPAN TOUR 2026 FALL\nKnosis",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:2026-world-tour-devils-jpn-2-grand-final",
-   "venue": "oeast",
-   "date": "2026-11-26",
-   "url": "https://shibuya-o.com/east/schedule/2026-world-tour-devils-jpn-2-grand-final/",
-   "title": "2026 WORLD TOUR “DeViLs” -JPN #2- GRAND FINAL",
-   "open": "17:45",
-   "genres": [],
-   "lineup": [
-    "JILUKA"
-   ],
-   "text": "2026 WORLD TOUR “DeViLs” -JPN #2- GRAND FINAL\nJILUKA",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:14940",
-   "venue": "unit",
-   "date": "2026-11-26",
-   "url": "https://www.unit-tokyo.com/schedule/14940/",
-   "title": "The Ravens LIVE TOUR 2026 群像劇＜振替公演＞",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "The Ravens"
-   ],
-   "text": "The Ravens LIVE TOUR 2026 群像劇＜振替公演＞\nThe Ravens",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:112626",
-   "venue": "womb",
-   "date": "2026-11-26",
-   "url": "https://www.womb.co.jp/ja/events/112626",
-   "title": "PASSION 4TH ANNIVERSARY",
-   "open": "23:00",
-   "genres": [
-    "House",
-    "Tech House"
-   ],
-   "lineup": [
-    "TONBO",
-    "NAMIMI SENSEI",
-    "LIN",
-    "TAIYONA",
-    "Ozwick",
-    "PIERO",
-    "ANJU",
-    "SAO"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥2500 *BEFORE 0:00: ¥1500 *STUDENT:  ¥1000",
-   "price": "DOOR: ¥2500 *BEFORE 0:00: ¥1500 *STUDENT:  ¥1000",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020087",
-   "venue": "www",
-   "date": "2026-11-26",
-   "url": "https://www-shibuya.jp/schedule/020087.php",
-   "title": "BABYWOODROSE / Watson ※出演者変更 — WWW & WWW X Anniversaries〈 XX 〉 BABYWOODROSE / Watson",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "BABYWOODROSE",
-    "Watson ※出演者変更"
-   ],
-   "text": "BABYWOODROSE / Watson ※出演者変更 — WWW & WWW X Anniversaries〈 XX 〉 BABYWOODROSE / Watson\nBABYWOODROSE / Watson ※出演者変更",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "www:020032",
-   "venue": "www",
-   "date": "2026-11-26",
-   "url": "https://www-shibuya.jp/schedule/020032.php",
-   "title": "座布団忍者 / 真舟とわ / Oo — NEWWW vol.36",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "座布団忍者",
-    "真舟とわ",
-    "Oo"
-   ],
-   "text": "座布団忍者 / 真舟とわ / Oo — NEWWW vol.36\n座布団忍者 / 真舟とわ / Oo",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "zero:viral_1126",
-   "venue": "zero",
-   "date": "2026-11-26",
-   "url": "https://zerotokyo.jp/event/viral_1126/",
-   "title": "VIRAL",
-   "open": "23:00",
-   "genres": [
-    "All Mix"
-   ],
-   "lineup": [],
-   "text": "11PM\n[OTHER]\n【LINEUP】\nVJ : Saina\nand more!!\nVIRAL\n第二弾ラインナップ発表！",
-   "price": "DOOR : ￥2,500- / ADV : ￥1,000-",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "asia:261127-dogear20th",
    "venue": "asia",
@@ -3767,19 +3506,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "id": "zero:tba-34",
-   "venue": "zero",
-   "date": "2026-12-06",
-   "url": "https://zerotokyo.jp/event/tba-34/",
-   "title": "TBA",
-   "open": "",
-   "genres": [],
-   "lineup": [],
-   "text": "",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
-  {
    "id": "asia:261207club",
    "venue": "asia",
    "date": "2026-12-07",
@@ -5431,19 +5157,6 @@
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-29"
-  },
-  {
-   "id": "zero:tba-42",
-   "venue": "zero",
-   "date": "2026-12-13",
-   "url": "https://zerotokyo.jp/event/tba-42/",
-   "title": "TBA",
-   "open": "",
-   "genres": [],
-   "lineup": [],
-   "text": "",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
   },
   {
    "id": "circus:glaive-tokyo-additional-show",
@@ -13953,6 +13666,27 @@
    "first_seen": null
   },
   {
+   "id": "zero:booze-friend-0131",
+   "venue": "zero",
+   "date": "2027-01-31",
+   "url": "https://zerotokyo.jp/event/booze-friend-0131/",
+   "title": "BOOZE FRIEND",
+   "open": "23:00",
+   "genres": [
+    "Hip Hop",
+    "House",
+    "Open Format",
+    "Techno"
+   ],
+   "lineup": [
+    "Itaq"
+   ],
+   "text": "11PM\n[B3 RING]\nLIVE：?????? / Itaq\n[B2 BOX]\n[B2 R BAR]\n[OTHER]\n【FOOD】\nSTEAM DOG / STREET PASTA COMPANY\nsupported by\nBOOZE FRIEND",
+   "price": "DOOR：¥2,500- / ADV：¥2,000- / ※前売り券は、1月30日(土)23:59までの販売になります。",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "zero:tba-22",
    "venue": "zero",
    "date": "2027-01-31",
@@ -15553,19 +15287,6 @@
    "price": "DOOR：¥2,500-",
    "venue_name": "ZERO TOKYO",
    "first_seen": "2026-11-23"
-  },
-  {
-   "id": "zero:tba-39",
-   "venue": "zero",
-   "date": "2027-02-18",
-   "url": "https://zerotokyo.jp/event/tba-39/",
-   "title": "TBA",
-   "open": "",
-   "genres": [],
-   "lineup": [],
-   "text": "",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
   },
   {
    "id": "liquid:caro_20270219",
@@ -18249,6 +17970,19 @@
    "first_seen": null
   },
   {
+   "id": "zero:tba-34",
+   "venue": "zero",
+   "date": "2027-04-01",
+   "url": "https://zerotokyo.jp/event/tba-34/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": null
+  },
+  {
    "id": "cman:cosmos-people27-2027-04-02-東京",
    "venue": "cman",
    "date": "2027-04-02",
@@ -18293,6 +18027,19 @@
    "text": "崎山蒼志 / ZAZEN BOYS — ningen_ryoko_2027\n崎山蒼志 / ZAZEN BOYS",
    "venue_name": "WWW X",
    "first_seen": null
+  },
+  {
+   "id": "zero:tba-35",
+   "venue": "zero",
+   "date": "2027-04-02",
+   "url": "https://zerotokyo.jp/event/tba-35/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "liquid:sakaguchiami_20270403",
@@ -18340,6 +18087,19 @@
    "first_seen": null
   },
   {
+   "id": "zero:tba-39",
+   "venue": "zero",
+   "date": "2027-04-03",
+   "url": "https://zerotokyo.jp/event/tba-39/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": null
+  },
+  {
    "id": "cman:noa-2027-tour-2027-04-04-東京",
    "venue": "cman",
    "date": "2027-04-04",
@@ -18382,6 +18142,19 @@
    ],
    "text": "",
    "venue_name": "WWW X",
+   "first_seen": null
+  },
+  {
+   "id": "zero:tba-42",
+   "venue": "zero",
+   "date": "2027-04-04",
+   "url": "https://zerotokyo.jp/event/tba-42/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
    "first_seen": null
   },
   {
@@ -18460,6 +18233,19 @@
    "first_seen": null
   },
   {
+   "id": "zero:tba-46",
+   "venue": "zero",
+   "date": "2027-04-08",
+   "url": "https://zerotokyo.jp/event/tba-46/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "cman:reiko-sugar27-2027-04-09-東京",
    "venue": "cman",
    "date": "2027-04-09",
@@ -18507,6 +18293,19 @@
    "first_seen": "2026-12-25"
   },
   {
+   "id": "zero:tba-47",
+   "venue": "zero",
+   "date": "2027-04-09",
+   "url": "https://zerotokyo.jp/event/tba-47/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "cman:starglow-arena-tour-2027-2027-04-10-東京",
    "venue": "cman",
    "date": "2027-04-10",
@@ -18533,6 +18332,19 @@
    "text": "SYNCHRONICITY'27",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "zero:tba-49",
+   "venue": "zero",
+   "date": "2027-04-10",
+   "url": "https://zerotokyo.jp/event/tba-49/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "cman:starglow-arena-tour-2027-2027-04-11-東京",
@@ -18576,6 +18388,19 @@
    "text": "SYNCHRONICITY'27",
    "venue_name": "Spotify O-EAST",
    "first_seen": null
+  },
+  {
+   "id": "zero:tba-50",
+   "venue": "zero",
+   "date": "2027-04-11",
+   "url": "https://zerotokyo.jp/event/tba-50/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "liquid:thebirthday_20270412",
@@ -18668,6 +18493,19 @@
    "first_seen": null
   },
   {
+   "id": "zero:tba-51",
+   "venue": "zero",
+   "date": "2027-04-15",
+   "url": "https://zerotokyo.jp/event/tba-51/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oeast:regardless-of-the-era-encore-tour",
    "venue": "oeast",
    "date": "2027-04-16",
@@ -18726,6 +18564,32 @@
    "text": "⼤東まみ — ⼤東まみ「交差点」Release Tour 2027 - feel you - (Band)\n大東まみ",
    "venue_name": "WWW",
    "first_seen": null
+  },
+  {
+   "id": "zero:tba-52",
+   "venue": "zero",
+   "date": "2027-04-16",
+   "url": "https://zerotokyo.jp/event/tba-52/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "zero:tba-54",
+   "venue": "zero",
+   "date": "2027-04-17",
+   "url": "https://zerotokyo.jp/event/tba-54/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "liquid:babytants_20270420",
@@ -18789,6 +18653,19 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "zero:tba-53",
+   "venue": "zero",
+   "date": "2027-04-22",
+   "url": "https://zerotokyo.jp/event/tba-53/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "oeast:dizzy-sunfist-our-dream-is-not-dead-tour-2027",
    "venue": "oeast",
    "date": "2027-04-23",
@@ -18818,6 +18695,19 @@
    "text": "Luciela 1st Full Album『蛇哭』Release Tour\nLuciela",
    "venue_name": "UNIT",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "zero:tba-55",
+   "venue": "zero",
+   "date": "2027-04-23",
+   "url": "https://zerotokyo.jp/event/tba-55/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "liquid:domico_20270424",
@@ -18866,6 +18756,19 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "zero:tba-56",
+   "venue": "zero",
+   "date": "2027-04-24",
+   "url": "https://zerotokyo.jp/event/tba-56/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "cman:skryu-live-tour-2027-2027-04-25-群馬",
    "venue": "cman",
    "date": "2027-04-25",
@@ -18879,6 +18782,19 @@
    "text": "SKRYU（群馬）\nSKRYU",
    "venue_name": "群馬（Creativeman）",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "zero:tba-57",
+   "venue": "zero",
+   "date": "2027-04-25",
+   "url": "https://zerotokyo.jp/event/tba-57/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "unit:15793",
@@ -18930,6 +18846,19 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "zero:tba-60",
+   "venue": "zero",
+   "date": "2027-04-28",
+   "url": "https://zerotokyo.jp/event/tba-60/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "liquid:flowercompanyz_20270429",
    "venue": "liquid",
    "date": "2027-04-29",
@@ -18943,6 +18872,19 @@
    "text": "フラワーカンパニーズ — フラワーカンパニーズ 38周年ツアー「38 SPECIALS」\nフラワーカンパニーズ",
    "venue_name": "LIQUIDROOM",
    "first_seen": null
+  },
+  {
+   "id": "zero:tba-58",
+   "venue": "zero",
+   "date": "2027-04-29",
+   "url": "https://zerotokyo.jp/event/tba-58/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "cman:zilqy-2027_duality-2027-04-30-東京",
@@ -19006,6 +18948,19 @@
    "first_seen": "2026-12-13"
   },
   {
+   "id": "zero:tba-59",
+   "venue": "zero",
+   "date": "2027-04-30",
+   "url": "https://zerotokyo.jp/event/tba-59/",
+   "title": "TBA",
+   "open": "",
+   "genres": [],
+   "lineup": [],
+   "text": "",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "cman:so-so-oneman-live-2027-2027-05-01-東京",
    "venue": "cman",
    "date": "2027-05-01",
@@ -19049,6 +19004,21 @@
    "text": "SHYな春ライブ2027\nSHY",
    "venue_name": "UNIT",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "www:020349",
+   "venue": "www",
+   "date": "2027-05-01",
+   "url": "https://www-shibuya.jp/schedule/020349.php",
+   "title": "SHIBUYA METAL KAI FEST 2027 — #渋谷メタル会フェス2027",
+   "open": "11:30",
+   "genres": [],
+   "lineup": [
+    "SHIBUYA METAL KAI FEST 2027"
+   ],
+   "text": "SHIBUYA METAL KAI FEST 2027 — #渋谷メタル会フェス2027\nSHIBUYA METAL KAI FEST 2027",
+   "venue_name": "WWW X",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "www:020164",
@@ -19429,6 +19399,221 @@
    "text": "BREAKERZ — BREAKERZ LIVE 2027 -VS-\nBREAKERZ",
    "venue_name": "LIQUIDROOM",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "cman:the-halo-effect_2027-2027-06-01-大阪",
+   "venue": "cman",
+   "date": "2027-06-01",
+   "url": "https://www.creativeman.co.jp/event/the-halo-effect_2027/",
+   "title": "THE HALO EFFECT（大阪）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "THE HALO EFFECT"
+   ],
+   "text": "THE HALO EFFECT（大阪）\nTHE HALO EFFECT",
+   "venue_name": "大阪（Creativeman）",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "cman:man-with-a-mission_2027-2027-06-02-群馬",
+   "venue": "cman",
+   "date": "2027-06-02",
+   "url": "https://www.creativeman.co.jp/event/man-with-a-mission_2027/",
+   "title": "MAN WITH A MISSION（群馬）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "MAN WITH A MISSION"
+   ],
+   "text": "MAN WITH A MISSION（群馬）\nMAN WITH A MISSION",
+   "venue_name": "群馬（Creativeman）",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "www:020326",
+   "venue": "www",
+   "date": "2027-06-02",
+   "url": "https://www-shibuya.jp/schedule/020326.php",
+   "title": "BILLY BOO — BILLY BOO \"GAMBIT tour 2026\"",
+   "open": "18:15",
+   "genres": [],
+   "lineup": [
+    "BILLY BOO"
+   ],
+   "text": "BILLY BOO — BILLY BOO \"GAMBIT tour 2026\"\nBILLY BOO",
+   "venue_name": "WWW",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "www:020238",
+   "venue": "www",
+   "date": "2027-06-04",
+   "url": "https://www-shibuya.jp/schedule/020238.php",
+   "title": "いまみれん — いまみれん Live Tour 2027 “終わりの始まり”",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "いまみれん"
+   ],
+   "text": "いまみれん",
+   "venue_name": "WWW X",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "cman:mulasaki-ima_2027-2027-06-05-東京",
+   "venue": "cman",
+   "date": "2027-06-05",
+   "url": "https://www.creativeman.co.jp/event/mulasaki-ima_2027/",
+   "title": "紫 今（東京）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "紫 今"
+   ],
+   "text": "紫 今（東京）\n紫 今",
+   "venue_name": "東京（Creativeman）",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "oeast:taltoナイト-2027-〜10th-anniversary～",
+   "venue": "oeast",
+   "date": "2027-06-06",
+   "url": "https://shibuya-o.com/east/schedule/talto%e3%83%8a%e3%82%a4%e3%83%88-2027-%e3%80%9c10th-anniversary%ef%bd%9e/",
+   "title": "TALTOナイト 2027 〜10th anniversary～",
+   "open": "16:00",
+   "genres": [],
+   "lineup": [
+    "東京カランコロン",
+    "SAKANAMON",
+    "マカロニえんぴつ",
+    "OA.She Side Ship"
+   ],
+   "text": "TALTOナイト 2027 〜10th anniversary～\n東京カランコロン / SAKANAMON / マカロニえんぴつ / OA.She Side Ship",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "www:020159",
+   "venue": "www",
+   "date": "2027-06-06",
+   "url": "https://www-shibuya.jp/schedule/020159.php",
+   "title": "Dé Domhnaigh — Dé Domhnaigh Special one-man LIVE -upward-",
+   "open": "17:00",
+   "genres": [],
+   "lineup": [
+    "Dé Domhnaigh"
+   ],
+   "text": "Dé Domhnaigh — Dé Domhnaigh Special one-man LIVE -upward-\nDé Domhnaigh",
+   "venue_name": "WWW",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "oeast:yatsui-festival-2027_day1",
+   "venue": "oeast",
+   "date": "2027-06-19",
+   "url": "https://shibuya-o.com/east/schedule/yatsui-festival-2027_day1/",
+   "title": "YATSUI FESTIVAL! 2027",
+   "open": "11:30",
+   "genres": [],
+   "lineup": [
+    "DJやついいちろう",
+    "and more!"
+   ],
+   "text": "YATSUI FESTIVAL! 2027",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "oeast:yatsui-festival-2027_day2",
+   "venue": "oeast",
+   "date": "2027-06-20",
+   "url": "https://shibuya-o.com/east/schedule/yatsui-festival-2027_day2/",
+   "title": "YATSUI FESTIVAL! 2027",
+   "open": "11:00",
+   "genres": [],
+   "lineup": [
+    "DJやついいちろう",
+    "and more!"
+   ],
+   "text": "YATSUI FESTIVAL! 2027",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "oeast:psychic-fever-live-tour-2027-maverick",
+   "venue": "oeast",
+   "date": "2027-06-22",
+   "url": "https://shibuya-o.com/east/schedule/psychic-fever-live-tour-2027-maverick/",
+   "title": "PSYCHIC FEVER LIVE TOUR 2027 \"MAVERICK\"",
+   "open": "17:30",
+   "genres": [],
+   "lineup": [
+    "PSYCHIC FEVER"
+   ],
+   "text": "PSYCHIC FEVER LIVE TOUR 2027 \"MAVERICK\"\nPSYCHIC FEVER",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "oeast:deca-joins-2027-world-tour-a-brief-stop-returns",
+   "venue": "oeast",
+   "date": "2027-06-25",
+   "url": "https://shibuya-o.com/east/schedule/deca-joins-2027-world-tour-a-brief-stop-returns/",
+   "title": "deca joins 2027 world tour - A Brief Stop Returns Tokyo",
+   "open": "18:00",
+   "genres": [],
+   "lineup": [
+    "deca joins"
+   ],
+   "text": "deca joins 2027 world tour - A Brief Stop Returns Tokyo\ndeca joins",
+   "venue_name": "Spotify O-EAST",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "cman:so-so-oneman-live-2027-2027-06-26-大阪",
+   "venue": "cman",
+   "date": "2027-06-26",
+   "url": "https://www.creativeman.co.jp/event/so-so-oneman-live-2027/",
+   "title": "SO-SO（大阪）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "SO-SO"
+   ],
+   "text": "SO-SO（大阪）\nSO-SO",
+   "venue_name": "大阪（Creativeman）",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "www:020343",
+   "venue": "www",
+   "date": "2027-06-26",
+   "url": "https://www-shibuya.jp/schedule/020343.php",
+   "title": "スピラ・スピカ — スピラ・スピカ One-Man Live 2027",
+   "open": "16:30",
+   "genres": [],
+   "lineup": [
+    "スピラ・スピカ"
+   ],
+   "text": "スピラ・スピカ — スピラ・スピカ One-Man Live 2027\nスピラ・スピカ",
+   "venue_name": "WWW",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "cman:man-with-a-mission_2027-2027-06-28-埼玉",
+   "venue": "cman",
+   "date": "2027-06-28",
+   "url": "https://www.creativeman.co.jp/event/man-with-a-mission_2027/",
+   "title": "MAN WITH A MISSION（埼玉）",
+   "open": "",
+   "genres": [],
+   "lineup": [
+    "MAN WITH A MISSION"
+   ],
+   "text": "MAN WITH A MISSION（埼玉）\nMAN WITH A MISSION",
+   "venue_name": "埼玉（Creativeman）",
+   "first_seen": "2027-01-01"
   }
  ]
 }
