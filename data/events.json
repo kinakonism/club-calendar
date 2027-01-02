@@ -1,80 +1,81 @@
 {
- "updated": "2027-01-01T10:45+09:00",
+ "updated": "2027-01-02T10:46+09:00",
  "sources": {
   "asia": {
    "ok": true,
    "count": 19,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "circus": {
    "ok": true,
    "count": 14,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "zero": {
    "ok": true,
    "count": 72,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "womb": {
    "ok": true,
-   "count": 32,
-   "checked": "2027-01-01T10:45+09:00"
+   "count": 31,
+   "checked": "2027-01-02T10:46+09:00"
   },
   "vent": {
    "ok": true,
-   "count": 24,
-   "checked": "2027-01-01T10:45+09:00"
+   "count": 23,
+   "checked": "2027-01-02T10:46+09:00"
   },
   "dommune": {
    "ok": true,
-   "count": 19,
-   "checked": "2027-01-01T10:45+09:00"
+   "count": 18,
+   "checked": "2027-01-02T10:46+09:00"
   },
   "liquid": {
    "ok": true,
    "count": 75,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "unit": {
    "ok": true,
    "count": 47,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "www": {
    "ok": true,
    "count": 123,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "oeast": {
    "ok": true,
    "count": 83,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "cman": {
    "ok": true,
    "count": 114,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "clubberia": {
    "ok": true,
    "count": 0,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   },
   "v2": {
-   "ok": true,
-   "count": 6,
-   "checked": "2027-01-01T10:45+09:00"
+   "ok": false,
+   "error": "0 events",
+   "checked": "2027-01-02T10:46+09:00",
+   "count": 6
   },
   "tk": {
    "ok": true,
-   "count": 31,
-   "checked": "2027-01-01T10:45+09:00"
+   "count": 30,
+   "checked": "2027-01-02T10:46+09:00"
   },
   "edm": {
    "ok": true,
    "count": 4,
-   "checked": "2027-01-01T10:45+09:00"
+   "checked": "2027-01-02T10:46+09:00"
   }
  },
  "follow": {
@@ -1117,324 +1118,6 @@
   ]
  },
  "events": [
-  {
-   "id": "asia:261127-dogear20th",
-   "venue": "asia",
-   "date": "2026-11-27",
-   "url": "https://clubasia.jp/events/261127-dogear20th",
-   "title": "DOGEAR RECORDS 20th Anniversary Party at clubasia",
-   "open": "23:00",
-   "genres": [
-    "Hip Hop",
-    "Live"
-   ],
-   "lineup": [
-    "MONJU",
-    "KID FRESINO",
-    "BES",
-    "弗猫建物",
-    "EPIC & SHINOBI",
-    "DoubleDouble",
-    "BEAT LIVE",
-    "CRAM",
-    "DJ QUIETSTORM",
-    "SCRATCH NICE",
-    "GRADIS NICE",
-    "G.O.K",
-    "MASS-HOLE",
-    "ILL-SUGI",
-    "Fitz Ambro$e",
-    "CHANGYUU",
-    "WATTER",
-    "Funktion crew"
-   ],
-   "text": "2026/11/27 (FRI)\nDOGEAR RECORDS 20th Anniversary Party at clubasia\nOpen 23:00\nClose 5:00\nAdvance ticket：¥4,000 ＋1d ¥700\nDoor：¥5,000 ＋1d ¥700\nLIVE\nMONJU\nKID FRESINO\nBES\n弗猫建物\nEPIC & SHINOBI\nDoubleDouble\nBEAT LIVE\nCRAM\nDJ\nDJ QUIETSTORM\nSCRATCH NICE\nGRADIS NICE\nG.O.K\nMASS-HOLE\nILL-SUGI\nFitz Ambro$e\nCHANGYUU\nWATTER\nTRASMUNDO DJs\nFunktion crew\nSHOP\nTREES SHOP\nFRUIT ROLL RECORDS\n1/8oz CLOTHING\nFOOD\n緩々浪漫\nTICKET\nhttps://eplus.jp/sf/detail/4626530001-P0030001\nINFO : https://clubasia.jp/en/events/261127-dogear20th\n—————\n《ATTENTION》",
-   "venue_name": "club asia",
-   "first_seen": null
-  },
-  {
-   "id": "circus:bott-x-special-guest-k-k-for-friends-by-friends",
-   "venue": "circus",
-   "date": "2026-11-27",
-   "url": "https://circus-tokyo.jp/event/bott-x-special-guest-k-k-for-friends-by-friends/",
-   "title": "BoTT × SPECIAL GUEST K.K. “FOR FRIENDS BY FRIENDS”",
-   "open": "23:00",
-   "genres": [],
-   "lineup": [
-    "BIM",
-    "FREEDOM",
-    "Yoshi T.",
-    "George Bolton",
-    "Tukasa",
-    "uin",
-    "Yujiliwada"
-   ],
-   "text": "LINE UP：\n-LIVE-\nBIM\nFREEDOM\nYoshi T.\n-DJ-\nGeorge Bolton\nTukasa\nuin\nYujiliwada\nOPEN 23:00\nADV ¥3,500 + ¥800/1D（キーチェーン付き）\nDOOR ¥4,000 + ¥800/1D\nTICKET: LIVEPOCKET",
-   "venue_name": "CIRCUS Tokyo",
-   "first_seen": null
-  },
-  {
-   "id": "cman:falilv-feeling-of-unity-2026-11-27-東京",
-   "venue": "cman",
-   "date": "2026-11-27",
-   "url": "https://www.creativeman.co.jp/event/falilv-feeling-of-unity/",
-   "title": "Fear, and Loathing in\nLas Vegas（東京）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "Fear, and Loathing in\nLas Vegas"
-   ],
-   "text": "Fear, and Loathing in\nLas Vegas（東京）\nFear, and Loathing in\nLas Vegas\nSOLD OUT",
-   "venue_name": "東京（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:loudness-45th-anniversary-chapter6-2026-11-27-大阪",
-   "venue": "cman",
-   "date": "2026-11-27",
-   "url": "https://www.creativeman.co.jp/event/loudness-45th-anniversary-chapter6/",
-   "title": "LOUDNESS（大阪）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "LOUDNESS"
-   ],
-   "text": "LOUDNESS（大阪）\nLOUDNESS\n当日券あり",
-   "venue_name": "大阪（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "cman:michael-monroe26-2026-11-27-京都",
-   "venue": "cman",
-   "date": "2026-11-27",
-   "url": "https://www.creativeman.co.jp/event/michael-monroe26/",
-   "title": "MICHAEL MONROE（京都）",
-   "open": "",
-   "genres": [],
-   "lineup": [
-    "MICHAEL MONROE"
-   ],
-   "text": "MICHAEL MONROE（京都）\nMICHAEL MONROE\nSOLD OUT",
-   "venue_name": "京都（Creativeman）",
-   "first_seen": null
-  },
-  {
-   "id": "dommune:2026-112701",
-   "venue": "dommune",
-   "date": "2026-11-27",
-   "url": "https://www.dommune.com/streamings/2026/112701/",
-   "title": "RUSH! PRODUCTION Presents HOWIE B",
-   "open": "19:00",
-   "genres": [],
-   "lineup": [
-    "Howie B",
-    "Howie Bfeat. QxQx【Dr.D／human1】",
-    "「HOWIE B × QxQx",
-    "AIと音楽表現の現在地」Howie B",
-    "QxQx",
-    "吉岡加奈",
-    "高山康志",
-    "宇川直宏"
-   ],
-   "text": "",
-   "venue_name": "DOMMUNE",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "liquid:anorak_20261127",
-   "venue": "liquid",
-   "date": "2026-11-27",
-   "url": "https://www.liquidroom.net/schedule/anorak_20261127",
-   "title": "ANORAK! — ANORAK! Presents FINGERS CROSSED Tour 2026",
-   "open": "18:45",
-   "genres": [],
-   "lineup": [
-    "ANORAK!",
-    "ANORAK!/Age Factory/Texas 3000"
-   ],
-   "text": "ANORAK! — ANORAK! Presents FINGERS CROSSED Tour 2026\nANORAK! / ANORAK!/Age Factory/Texas 3000",
-   "venue_name": "LIQUIDROOM",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:glimmer-release-tour-2026",
-   "venue": "oeast",
-   "date": "2026-11-27",
-   "url": "https://shibuya-o.com/east/schedule/glimmer-release-tour-2026/",
-   "title": "“Glimmer\" Release Tour 2026",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "Ovall"
-   ],
-   "text": "“Glimmer\" Release Tour 2026\nOvall",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "oeast:解体新書-ktsns-feat-pangaea-2",
-   "venue": "oeast",
-   "date": "2026-11-27",
-   "url": "https://shibuya-o.com/east/schedule/%e8%a7%a3%e4%bd%93%e6%96%b0%e6%9b%b8-ktsns-feat-pangaea-2/",
-   "title": "解体新書 KTSNS feat. Pangaea",
-   "open": "23:00",
-   "genres": [],
-   "lineup": [
-    "[O-EAST 3F] Pangaea (Hessle Audio, Hadal)",
-    "Big Animal Theory",
-    "Pine",
-    "Romy Mats [東間屋 Azumaya] Albino Sound",
-    "GOE",
-    "MEGURO",
-    "ryuu",
-    "S.H.V b2b 芥川 Akutagawa",
-    "〇〇〇〇s"
-   ],
-   "text": "解体新書 KTSNS feat. Pangaea",
-   "venue_name": "Spotify O-EAST",
-   "first_seen": null
-  },
-  {
-   "id": "unit:15125",
-   "venue": "unit",
-   "date": "2026-11-27",
-   "url": "https://www.unit-tokyo.com/schedule/15125/",
-   "title": "“いいんじゃない”",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "muque"
-   ],
-   "text": "muque",
-   "venue_name": "UNIT",
-   "first_seen": null
-  },
-  {
-   "id": "vent:giegling-tokyo-residency-closing-party",
-   "venue": "vent",
-   "date": "2026-11-27",
-   "url": "http://vent-tokyo.net/schedule/giegling-tokyo-residency-closing-party/",
-   "title": "Giegling Tokyo Residency Closing Party",
-   "open": "23:00",
-   "genres": [],
-   "lineup": [
-    "Edward",
-    "Lawrence",
-    "Konstantin",
-    "Yamour",
-    "Atsushi Maeda",
-    "ΛSYL",
-    "Mazlika",
-    "iulia"
-   ],
-   "text": "Edward\nLawrence\nKonstantin\nYamour\nAtsushi Maeda\nΛSYL\nMazlika\niulia",
-   "price": "¥4000",
-   "venue_name": "VENT",
-   "first_seen": null
-  },
-  {
-   "id": "womb:112726",
-   "venue": "womb",
-   "date": "2026-11-27",
-   "url": "https://www.womb.co.jp/ja/events/112726",
-   "title": "NEURON",
-   "open": "23:00",
-   "genres": [
-    "Melodic Techno",
-    "Tech House"
-   ],
-   "lineup": [
-    "Trikk",
-    "KANDARTA",
-    "RYOHEI",
-    "FALYN",
-    "ANDY DEDE",
-    "EIGHT",
-    "TenTen",
-    "AHREUM",
-    "LYOM",
-    "KRIS FUJI",
-    "TOCHAN",
-    "TONTON"
-   ],
-   "text": "23:00-4:30\nDOOR: ¥4000\nADVANCE TICKET: ¥3000",
-   "price": "DOOR: ¥4000 / ADVANCE TICKET: ¥3000",
-   "venue_name": "WOMB",
-   "first_seen": null
-  },
-  {
-   "id": "www:020000",
-   "venue": "www",
-   "date": "2026-11-27",
-   "url": "https://www-shibuya.jp/schedule/020000.php",
-   "title": "DURDN / KeNN — HIGH SYNC #3",
-   "open": "18:30",
-   "genres": [],
-   "lineup": [
-    "DURDN",
-    "KeNN"
-   ],
-   "text": "DURDN / KeNN — HIGH SYNC #3\nDURDN / KeNN",
-   "venue_name": "WWW",
-   "first_seen": null
-  },
-  {
-   "id": "www:019858",
-   "venue": "www",
-   "date": "2026-11-27",
-   "url": "https://www-shibuya.jp/schedule/019858.php",
-   "title": "愛探眼影 — 愛探眼影 ONE-MAN LIVE \"APOSTATE\"",
-   "open": "18:00",
-   "genres": [],
-   "lineup": [
-    "愛探眼影"
-   ],
-   "text": "愛探眼影 — 愛探眼影 ONE-MAN LIVE \"APOSTATE\"\n愛探眼影",
-   "venue_name": "WWW X",
-   "first_seen": null
-  },
-  {
-   "id": "zero:neon-stars-1127",
-   "venue": "zero",
-   "date": "2026-11-27",
-   "url": "https://zerotokyo.jp/event/neon-stars-1127/",
-   "title": "NEON STARS Vol.04",
-   "open": "23:00",
-   "genres": [
-    "Bass",
-    "Open Format",
-    "Techno"
-   ],
-   "lineup": [
-    "N2",
-    "OTA",
-    "Seimei B2B Carpainter",
-    "VECSILLE",
-    "WATARU",
-    "OPENING DJ:TRID3NT",
-    "Melodic Bass",
-    "Mainstream Club Sound & Global Tech House",
-    "TAKUMA",
-    "NAGISA",
-    "RYO2",
-    "HIRAGY",
-    "RION",
-    "NANAMI",
-    "MYUMYU",
-    "AOI",
-    "Zen Masuta",
-    "SHINTARO",
-    "HATSUYUKI",
-    "Kenskzm",
-    "FUMI",
-    "TGER",
-    "YOPITCH"
-   ],
-   "text": "11PM\n[B4 Z HALL]\n〈TECHNO / BASS MUSIC / HOUSE〉\n-NEON STARS-\nDJ：N² / OTA / Seimei B2B Carpainter / VECSILLE / WATARU (A to Z)\nOPENING DJ：TRID3NT\nDANCER：POLE DANCERS / CYBERJAPAN DANCERS\nVJ：BIGBABY / Jür Nishizato\n[B4F ENTER]\n〈Melodic Bass〉\n-Between Dreams-\nDJ：EPHYRA / fukuichi / ish! / Kazukino b2b kzero / knell / SLEEPY HEVD / Yakumob2b Skynap / ZI:AE (A to Z)\n[B3 RING]\n〈Mainstream Club Sound & Global Tech House〉\n-THE:ZERO-\nGUEST DJ：TAKUMA / NAGISA\nDJ：RYO2 / HIRAGY / RION / NANAMI / MYUMYU / AOI\n[B2 BOX]\n〈TECHNO〉\nDJ：綾瀬凛 / TAIYO(跳梁跋扈) / ramu / Ryuga Nomoto (Ginza member) / NOIA / ama / æ-chan / MINORU / AMANE\n[B2 R BAR]\n〈OPEN FORMAT〉\nDJ：Zen Masuta / SHINTARO / HATSUYUKI / Kenskzm / FUMI / TGER / YOPITCH\n[B1 TERRACE]\n〈HOUSE〉\nNEON STARS Vol.04\nFROM ZERO TO THE STARS\nZEROTOKYOの回遊性をフルに使ったエンターテイメントパーティー!!",
-   "price": "DOOR：¥3,500- / DOOR U-25：¥2,500- / FASTPASS TICKET：¥2,500-（優先入場・入場料金含む） / U-25 TICKET：¥2,000- (優先入場・入場料金含む) / ※U-25 TICKET / 2026年11月27日までに25歳以下の方が対象です。 / チケット受付時に生年月日が確認できる写真付き身分証をご提示いただきます。ご本人様と年齢の確認が取れない場合は一般発売価格との差額をお支払いいただきます。 / 整列開始：10PM",
-   "venue_name": "ZERO TOKYO",
-   "first_seen": null
-  },
   {
    "id": "asia:loa-tokyo-like-heaven",
    "venue": "asia",
@@ -10565,6 +10248,22 @@
    "text": "",
    "venue_name": "WWW & WWW X & WWW β",
    "first_seen": null
+  },
+  {
+   "id": "zero:saoko-0109",
+   "venue": "zero",
+   "date": "2027-01-09",
+   "url": "https://zerotokyo.jp/event/saoko-0109/",
+   "title": "SAOKO",
+   "open": "23:00",
+   "genres": [
+    "Reggaeton"
+   ],
+   "lineup": [],
+   "text": "11PM\n[B4 Z HALL]\n〈REGGAETON NEW & OLD HITS〉\nSAOKO\nSHINJUKUUU 💫💥 El 2027 empieza con SAOKO 😈\nESTE SÁBADO 9 DE ENERO NOS VEMOS EN EL NIGHTCLUB MÁS GRANDE DE TOKYO.\nSerá una noche dedicada al reggaetón, a los clásicos de los años 2000 y al perreo que definió a toda una generación.\nY para nuestra primera fiesta del año: ¡ENTRADA GRATIS! 🔥\nEsto como agradecimiento por su increíble apoyo el año pasado.\n🎟️ Asegura tu entrada consiguiendo tu boleto gratis en SAOKO (link en la bio).\nLOS ESPERAMOS A TODOS PARA COMENZAR EL 2027 BIEN CABR*N.\n【日本語】\nSHINJUKUUU 💫💥 2027年はSAOKOからスタート 😈\n1月9日（土）は東京最大級のナイトクラブに集合！\n【ENGLISH】\nSHINJUKUUU 💫💥 2027 starts with SAOKO 😈\nTHIS SATURDAY, JANUARY 9, WE’RE TAKING OVER TOKYO’S BIGGEST NIGHTCLUB!\nA night dedicated to reggaeton, the classics of the 2000s and the perreo that defined an entire generation.\nWe’re the sister party of @yonagunifiesta, with our own identity and one mission: bringing authentic perreo to Tokyo.\nOur first party of the year? FREE ENTRY! 🔥\nOur way of thanking you for all your incredible support last year.\n🎟️ Secure your entry with a free ticket at SAOKO (link in bio).\nLET’S START 2027 WITH A BANG!",
+   "price": "DOOR：FREE / ADV：FREE",
+   "venue_name": "ZERO TOKYO",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "zero:tba-6",
